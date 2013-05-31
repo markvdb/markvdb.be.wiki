@@ -1,5 +1,6 @@
-## Housing
+## Housing experiments
 
+* http://en.wikibooks.org/wiki/Straw_Bale_Construction/Techniques/Pushing_the_Limit
 * http://hexayurt.com/
 * http://www.wikihouse.cc/
 * http://punkmanufacturing.com/wiki/open-source-housing
