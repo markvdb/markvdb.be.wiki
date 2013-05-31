@@ -1,1 +1,5 @@
-Welcome to the markvdb.be wiki!
+## Housing
+
+* http://hexayurt.com/
+* http://www.wikihouse.cc/
+* http://punkmanufacturing.com/wiki/open-source-housing
