@@ -1,3 +1,6 @@
+## Economy
+* http://en.wikipedia.org/wiki/Small_Is_Beautiful
+
 ## Housing experiments
 
 * http://en.wikibooks.org/wiki/Straw_Bale_Construction/Techniques/Pushing_the_Limit
