@@ -9,6 +9,7 @@
 * http://www.wikihouse.cc/
 * http://punkmanufacturing.com/wiki/open-source-housing
 * hemp and lime "concrete"
+* Gernot Minke, prof. emeritus at Kassel University
 * http://www.cinvaram.org adobe brick press
 
 ## Music
