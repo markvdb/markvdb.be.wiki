@@ -1,5 +1,6 @@
 ## Economy
 * http://en.wikipedia.org/wiki/Small_Is_Beautiful
+* http://www.mrmoneymustache.com/
 
 ## Housing experiments
 
