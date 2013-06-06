@@ -11,7 +11,10 @@
 * hemp and lime "concrete"
 * Gernot Minke, prof. emeritus at Kassel University
 * http://www.cinvaram.org adobe brick press
-
+* low cost roofing:
+ * http://www.naturalbuildingblog.com/parallel-chord-pallet-trusses/
+ * http://www.naturalbuildingblog.com/tag/low-cost-roof/
+* http://www.grisb.org
 ## Music
 * Sükriye Tutkun, Arda Boylari
 
