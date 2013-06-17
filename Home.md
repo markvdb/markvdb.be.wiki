@@ -24,3 +24,7 @@
 
 # Series
 * Vetkoekpaleis
+
+# Computer science
+* http://arnab.org/blog/so-i-suck-24-automating-card-games-using-opencv-and-python
+* http://www.nand2tetris.org/
