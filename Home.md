@@ -1,6 +1,7 @@
 ## Economy
 * http://en.wikipedia.org/wiki/Small_Is_Beautiful
 * http://www.mrmoneymustache.com/
+* low cost airline jackets: rufus roo, scotte vest, jaktogo
 
 ## Housing experiments
 
