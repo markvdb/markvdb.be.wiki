@@ -16,16 +16,8 @@
  * http://www.naturalbuildingblog.com/parallel-chord-pallet-trusses/
  * http://www.naturalbuildingblog.com/tag/low-cost-roof/
 * http://www.grisb.org
-## Music
-* Sükriye Tutkun, Arda Boylari
 
-## Film
-* Ladri di bicicletta
-* Amici miei
-* Black cat, white cat, http://www.imdb.com/title/tt0118843/
-
-# Series
-* Vetkoekpaleis
+## [[Media]]
 
 # Computer science
 * http://arnab.org/blog/so-i-suck-24-automating-card-games-using-opencv-and-python
