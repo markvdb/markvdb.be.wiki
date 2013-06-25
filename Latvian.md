@@ -8,3 +8,5 @@
 * ģimene (gj~dj, familie) <-> džemperis (dzj,pullover)
 * hokejs (ch~h)
 
+## Kennismaking
+* Iepazīsimies
