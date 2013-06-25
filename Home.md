@@ -24,5 +24,6 @@
 * http://www.nand2tetris.org/
 
 ## Riga
+* http://www.valoda.lv/Papildus_Materiali/eapmaciba2/00/01.htm
 * http://ss.lv
 * http://salidzini.lv
