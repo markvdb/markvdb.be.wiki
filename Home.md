@@ -27,3 +27,6 @@
 * http://www.valoda.lv/Papildus_Materiali/eapmaciba2/00/01.htm
 * http://ss.lv
 * http://salidzini.lv
+
+## Various
+* http://www.ctlab.org/documents/How%20Complex%20Systems%20Fail.pdf
