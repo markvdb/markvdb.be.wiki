@@ -16,6 +16,7 @@
  * http://www.naturalbuildingblog.com/parallel-chord-pallet-trusses/
  * http://www.naturalbuildingblog.com/tag/low-cost-roof/
 * http://www.grisb.org
+* http://appropedia.org
 
 ## [[Media]]
 
