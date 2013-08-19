@@ -17,6 +17,7 @@
  * http://www.naturalbuildingblog.com/tag/low-cost-roof/
 * http://www.grisb.org
 * http://appropedia.org
+* http://www.lowtechmagazine.com/2009/10/how-to-make-everything-yourself-online-lowtech-resources.html
 
 ## [[Media]]
 
