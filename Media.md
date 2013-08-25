@@ -8,6 +8,7 @@
 ## Music
 * Sükriye Tutkun, Arda Boylari
 * Willy Glahe, Steig in das Traumboot
+* Fabrizio De André
 
 ## Film
 * Vozvrashchenie, http://www.imdb.com/title/tt0376968/
