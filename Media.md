@@ -20,3 +20,6 @@
 
 # Series
 * Vetkoekpaleis
+
+# Concentration
+* http://www.nytimes.com/2013/08/25/opinion/sunday/im-thinking-please-be-quiet.html
