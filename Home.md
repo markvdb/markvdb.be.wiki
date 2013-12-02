@@ -3,6 +3,9 @@
 * http://www.mrmoneymustache.com/
 * low cost airline jackets: rufus roo, scotte vest, jaktogo
 
+## Psychology
+* http://en.wikipedia.org/wiki/Status_quo_bias
+
 ## Housing experiments
 
 * http://en.wikibooks.org/wiki/Straw_Bale_Construction/Techniques/Pushing_the_Limit
