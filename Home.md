@@ -30,6 +30,7 @@
 # Computer science
 * http://arnab.org/blog/so-i-suck-24-automating-card-games-using-opencv-and-python
 * http://www.nand2tetris.org/
+* https://whispersystems.org/blog/contact-discovery/
 
 ## Riga
 * http://www.valoda.lv/Papildus_Materiali/eapmaciba2/00/01.htm
