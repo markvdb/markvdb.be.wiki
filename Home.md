@@ -5,6 +5,7 @@
 
 ## Psychology
 * http://en.wikipedia.org/wiki/Status_quo_bias
+* http://blog.bufferapp.com/10-scientifically-proven-ways-to-make-yourself-happier
 
 ## Housing experiments
 
