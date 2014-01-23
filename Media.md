@@ -17,6 +17,7 @@
 * Black cat, white cat, http://www.imdb.com/title/tt0118843/
 * Return, http://www.imdb.com/title/tt0376968/
 * 12 http://en.wikipedia.org/wiki/12_%282007_film%29
+* http://www.openculture.com/2010/07/tarkovksy.html
 
 # Series
 * Vetkoekpaleis
