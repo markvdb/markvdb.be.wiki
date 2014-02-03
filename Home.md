@@ -28,10 +28,11 @@
 ## [[Music]]
 * draailier, bauernleier, hurdy gurdy
 
-# Computer science
+# Computer science and friends
 * http://arnab.org/blog/so-i-suck-24-automating-card-games-using-opencv-and-python
 * http://www.nand2tetris.org/
 * https://whispersystems.org/blog/contact-discovery/
+* http://thehipperelement.com/post/75476711614/ux-crash-course-31-fundamentals
 
 ## Riga
 * http://www.valoda.lv/Papildus_Materiali/eapmaciba2/00/01.htm
