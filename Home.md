@@ -34,6 +34,9 @@
 * https://whispersystems.org/blog/contact-discovery/
 * http://thehipperelement.com/post/75476711614/ux-crash-course-31-fundamentals
 
+* http://embeddedcomputer.nl
+* http://www.luxnote-hannover.de
+
 ## Riga
 * http://www.valoda.lv/Papildus_Materiali/eapmaciba2/00/01.htm
 * http://ss.lv
