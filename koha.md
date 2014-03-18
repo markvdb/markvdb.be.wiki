@@ -16,11 +16,14 @@ add patron markvdb/markvdb
 </pre>
 
 # Configuratie
+Zie http://www.pakban.net/koha/tut/newbie.html
 <pre>
 admin -> item types
 -> itemtype bladmuziek creëren opgelet: in summary-veld: <a href="[856u]">pdf</a>
 </pre>
 ... andere types
+
+
 
 TODO:
 * een record creëren (ISMN!)
