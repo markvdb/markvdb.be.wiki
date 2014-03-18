@@ -1,3 +1,5 @@
+# Installatie
+
 <pre>apt-get install koha-common
 apache listen 8080
 a2enmod rewrite
@@ -13,8 +15,12 @@ add patron category
 add patron markvdb/markvdb
 </pre>
 
+# Configuratie
+<pre>
 admin -> item types
 -> itemtype bladmuziek creëren opgelet: in summary-veld: <a href="[856u]">pdf</a>
+</pre>
+... andere types
 
 TODO:
 * een record creëren (ISMN!)
