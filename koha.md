@@ -12,3 +12,10 @@ add library
 add patron category
 add patron markvdb/markvdb
 </pre>
+
+admin -> item types
+-> itemtype bladmuziek creëren opgelet: in summary-veld: <a href="[856u]">pdf</a>
+
+TODO:
+* een record creëren (ISMN!)
+* een 
