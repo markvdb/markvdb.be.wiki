@@ -8,4 +8,7 @@ weblogin op 8080
 gebruikersnaam te vinden in autogegenereerde /etc/koha/sites/gbergen/koha-conf.xml
 unimarc voor Europa
 alleen mandatory fields
+add library
+add patron category
+add patron markvdb/markvdb
 </pre>
