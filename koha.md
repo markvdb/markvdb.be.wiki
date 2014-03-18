@@ -4,4 +4,8 @@ a2enmod rewrite
 apt-get install mysql-server
 koha-translate -i nl-BE
 koha-create --create-db gbergen
+weblogin op 8080
+gebruikersnaam te vinden in autogegenereerde /etc/koha/sites/gbergen/koha-conf.xml
+unimarc voor Europa
+alleen mandatory fields
 </pre>
