@@ -16,6 +16,7 @@ add patron markvdb/markvdb
 </pre>
 
 # Configuratie
+http://manual.koha-community.org/3.14/en
 Zie http://www.pakban.net/koha/tut/newbie.html
 <pre>
 admin -> item types
@@ -23,8 +24,13 @@ admin -> item types
 </pre>
 ... andere types
 
+## marc framework op maat bouwen
+* zie o.a. http://manual.koha-community.org/3.14/en/catadmin.html#marcbibframeworks
+* default framework -> export-> csv -> libreoffice
+* naar beneden scrollen -> zoek op "hidden"
+* in kolom "hidden" ongewenste zaken op "-5" zetten en ze worden onzichtbaar
+ 
 
-
-TODO:
+## TODO:
 * een record creëren (ISMN!)
 * een 
