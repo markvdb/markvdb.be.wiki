@@ -29,7 +29,7 @@ admin -> item types
 * default framework -> export-> csv -> libreoffice
 * naar beneden scrollen -> zoek op "hidden"
 * in kolom "hidden" ongewenste zaken op "-5" zetten en ze worden onzichtbaar
- 
+* http://www.ifla.org/en/publications/unimarc-formats-and-related-documentation
 
 ## TODO:
 * een record creëren (ISMN!)
