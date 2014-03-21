@@ -1,3 +1,9 @@
+# Export iTunes
+* getest, werkt niet:
+ * maak afspeellijst met alle pdf
+ * selecteer alles (Cmd-a)
+ * export
+
 # Installatie
 
 <pre>apt-get install koha-common
