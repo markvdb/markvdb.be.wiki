@@ -22,6 +22,7 @@
 * http://www.grisb.org
 * http://appropedia.org
 * http://www.lowtechmagazine.com/2009/10/how-to-make-everything-yourself-online-lowtech-resources.html
+* http://www.toad.com/gnu/clifs-shade-structure.html cheap quick fast temporary shelter (to keep straw bales dry, ...)
 
 ## [[Media]]
 
