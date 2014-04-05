@@ -3,3 +3,4 @@
 * Albert Hammond, Free electric band, 1973
 * Bram Vermeulen, Onzin
 * Joop Visser en Jessica Van Noord, Onze Jan is manager geworden
+* Lianne La Havas, Age
