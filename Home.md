@@ -50,5 +50,6 @@
 * http://quicktrip.com
 
 ## Various
+* http://zulko.github.io/blog/2014/02/12/transcribing-piano-rolls
 * http://www.ctlab.org/documents/How%20Complex%20Systems%20Fail.pdf
 * http://www.shareable.net/blog/is-cuba-the-first-large-scale-maker-society
