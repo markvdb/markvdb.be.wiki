@@ -31,13 +31,14 @@ koha-create --create-db gbergen
 * add patron markvdb/markvdb
 
 # Configuratie
-http://manual.koha-community.org/3.14/en
-Zie http://www.pakban.net/koha/tut/newbie.html
-<pre>
-admin -> item types
--> itemtype bladmuziek creëren opgelet: in summary-veld: <a href="[856u]">pdf</a>
-</pre>
-... andere types
+## Documentatie
+* http://manual.koha-community.org/3.14/en
+* Zie http://www.pakban.net/koha/tut/newbie.html
+
+## Stappen
+* webadmin -> item types -> new item type "bladmuziek"
+ *  OPGELET: in summary-veld: <pre><a href="[856u]">pdf</a></pre>
+* andere types toevoegen
 
 ## marc framework op maat bouwen
 * zie o.a. http://manual.koha-community.org/3.14/en/catadmin.html#marcbibframeworks
