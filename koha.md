@@ -6,6 +6,14 @@
 
 # Installatie
 
+## Virtuele machine
+* virtualbox, 1 Gb ram, 8Gb schijf
+* network bridging adapter (vereist bedraad netwerk!)
+* <pre>ifconfig eth0 10.154.5.236</pre>
+* <pre>route add default gw 192.168.1.254</pre>
+* /etc/resolv.conf 8.8.8.8
+
+## Koha zelf
 <pre>apt-get install koha-common
 apache listen 8080
 a2enmod rewrite
