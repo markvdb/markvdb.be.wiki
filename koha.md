@@ -49,7 +49,7 @@ apt-get install libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusi
 </pre>
 
 ## Csv naar MARC-indeling converteren
-<pre>./csvtomarc.pl --input=~/metadata_itunes_geraardsbergen.csv --output=~/bib_gbergen.marc --mapping=*titel*=*title*</pre>
+<pre>./csvtomarc.pl --input=~/metadata_itunes_geraardsbergen.csv --output=~/bib_gbergen.marc --mapping=*titel*=*title* --kohaconf=/etc/koha/sites/gbergen/koha-conf.xml</pre>
 
 ## Geconverteerde bib importeren in koha
 * "Home" -> "Tools" -> "Stage MARC records for import" http://bib.kunstacademie.geraardsbergen.be:8080/cgi-bin/koha/tools/stage-marc-import.pl
