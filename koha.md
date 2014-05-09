@@ -36,7 +36,7 @@ koha-create --create-db gbergen
 * http://manual.koha-community.org/3.14/en
 * Zie http://www.pakban.net/koha/tut/newbie.html
 
-## Converteren uit iTunes
+## Conversiegereedschap csv naar MARC-indeling installeren
 * https://gitorious.org/koha-migration-toolbox
 * pakket maken voor Encoding/FixLatin.pm
 <pre>apt-get install dh-make-perl
@@ -46,10 +46,11 @@ dh-make-perl --build --cpan Encoding::FixLatin
 <pre> dpkg -i libencoding-fixlatin-perl_1.02-1_all.deb
 apt-get install libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusiness-isbn-perl libbusiness-issn-perl
 </pre>
-* csvtomarc.pl + configuratie
-* resultaat= marc-file
 
-## Bestaande bib binnentrekken
+## Conversiegereedschap csv naar MARC-indeling aanroepen
+<pre>./csvtomarc.pl --input=~/metadata_itunes_geraardsbergen.csv --output=~/bib_gbergen.marc --mapping=*titel*=*title*</pre>
+
+## Geconverteerde bib importeren in koha
 * "Home" -> "Tools" -> "Stage MARC records for import" http://bib.kunstacademie.geraardsbergen.be:8080/cgi-bin/koha/tools/stage-marc-import.pl
 
 * "Home" -> "koha administration" -> "item types" -> new item type "bladmuziek"
