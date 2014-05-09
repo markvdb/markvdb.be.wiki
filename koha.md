@@ -1,8 +1,9 @@
 # Export iTunes
 * getest, werkt niet:
- * maak afspeellijst met alle pdf
- * selecteer alles (Cmd-a)
- * export
+* alternatief: maak afspeellijst met alle pdf
+ * selecteer en kopieer alles (Cmd-a, Cmd-c)
+ * plak alles in LibreOffice (Cmd-v)
+ * resultaat in "metadata pdf itunes" (zie email)
 
 # Installatie
 
