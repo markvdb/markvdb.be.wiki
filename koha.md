@@ -36,10 +36,25 @@ koha-create --create-db gbergen
 * http://manual.koha-community.org/3.14/en
 * Zie http://www.pakban.net/koha/tut/newbie.html
 
-## Stappen
-* "koha administration" -> "item types" -> new item type "bladmuziek"
+## Converteren uit iTunes
+* https://gitorious.org/koha-migration-toolbox
+* pakket maken voor Encoding/FixLatin.pm
+<pre>apt-get install dh-make-perl
+dh-make-perl --build --cpan Encoding::FixLatin
+dpkg -i libencoding-fixlatin-perl_1.02-1_all.deb
+</pre> 
+* afhankelijkheden: libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusiness-isbn-perl libbusiness-issn-perl
+* csvtomarc.pl + configuratie
+* resultaat= marc-file
+
+## Bestaande bib binnentrekken
+* "Home" -> "Tools" -> "Stage MARC records for import" http://bib.kunstacademie.geraardsbergen.be:8080/cgi-bin/koha/tools/stage-marc-import.pl
+
+* "Home" -> "koha administration" -> "item types" -> new item type "bladmuziek"
  *  OPGELET: in summary-veld: <pre><a href="[856u]">pdf</a></pre>
 * andere types toevoegen
+
+
 
 ## marc framework op maat bouwen
 * zie o.a. http://manual.koha-community.org/3.14/en/catadmin.html#marcbibframeworks
