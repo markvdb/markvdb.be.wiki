@@ -41,9 +41,11 @@ koha-create --create-db gbergen
 * pakket maken voor Encoding/FixLatin.pm
 <pre>apt-get install dh-make-perl
 dh-make-perl --build --cpan Encoding::FixLatin
-dpkg -i libencoding-fixlatin-perl_1.02-1_all.deb
 </pre> 
-* afhankelijkheden: libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusiness-isbn-perl libbusiness-issn-perl
+* afhankelijkheden installeren
+<pre> dpkg -i libencoding-fixlatin-perl_1.02-1_all.deb
+apt-get install libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusiness-isbn-perl libbusiness-issn-perl
+</pre>
 * csvtomarc.pl + configuratie
 * resultaat= marc-file
 
