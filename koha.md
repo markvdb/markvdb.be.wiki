@@ -51,3 +51,6 @@ koha-create --create-db gbergen
 ## TODO:
 * een record creëren (ISMN!)
 * een 
+
+## Zie ook
+* https://gitorious.org/koha-migration-toolbox : gereedschap voor converteren van csv naar koha
