@@ -37,6 +37,7 @@ koha-create --create-db gbergen
 * Zie http://www.pakban.net/koha/tut/newbie.html
 
 ## Conversiegereedschap csv naar MARC-indeling installeren
+* **Dit moet op een machine met KOHA geïnstalleerd gebeuren!**
 * https://gitorious.org/koha-migration-toolbox
 * pakket maken voor Encoding/FixLatin.pm
 <pre>apt-get install dh-make-perl
