@@ -47,7 +47,7 @@ dh-make-perl --build --cpan Encoding::FixLatin
 apt-get install libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusiness-isbn-perl libbusiness-issn-perl
 </pre>
 
-## Conversiegereedschap csv naar MARC-indeling aanroepen
+## Csv naar MARC-indeling converteren
 <pre>./csvtomarc.pl --input=~/metadata_itunes_geraardsbergen.csv --output=~/bib_gbergen.marc --mapping=*titel*=*title*</pre>
 
 ## Geconverteerde bib importeren in koha
