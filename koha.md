@@ -73,3 +73,4 @@ apt-get install libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusi
 
 ## Zie ook
 * https://gitorious.org/koha-migration-toolbox : gereedschap voor converteren van csv naar koha
+* http://oclc.org/bibformats/en/0xx.html : de marc-structuur uitgelegd
