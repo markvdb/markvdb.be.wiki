@@ -18,21 +18,20 @@
 * /etc/resolv.conf 8.8.8.8
 
 ## Koha zelf
-<pre>apt-get install koha-common
-apache listen 8080
-a2enmod rewrite
-apt-get install mysql-server
-koha-translate -i nl-BE
-koha-create --create-db gbergen
+* Koha-pakketten en benodigdheden installeren: <pre>apt-get install koha-common mysql-server</pre>
+* Apache laten luisteren op poort 8080.
+<pre>
+vi /etc/apache2/ports.conf
+Listen 80
++Listen 8080
 </pre>
-
-* beheerinterface beschikbaar op http://10.154.5.236:8080
-* gebruikersnaam voor gebruiker koha_gbergen te vinden in autogegenereerde <pre>/etc/koha/sites/gbergen/koha-conf.xml</pre>
-* unimarc voor Europa
-* alleen mandatory fields
-* add library
-* add patron category
-* add patron markvdb/markvdb
+* Apache mod-rewrite inschakelen:
+<pre>a2enmod rewrite</pre>
+* Nederlandse vertalingen inschakelen:
+<pre>koha-translate -i nl-BE</pre>
+* Een koha-instance aanmaken: <pre>koha-create --create-db gbergen</pre>
+* De beheertoepassing is nu beschikbaar op http://10.154.5.236:8080 .
+* De gebruikersnaam voor gebruiker koha_gbergen is te vinden in autogegenereerde <pre>/etc/koha/sites/gbergen/koha-conf.xml</pre> .
 
 ## Apache configureren
 * Standaard apache-pagina uitschakelen: <pre>a2dissite 000-default</pre>
@@ -85,9 +84,12 @@ mysql> delete from items;
 * in kolom "hidden" ongewenste zaken op "-5" zetten en ze worden onzichtbaar
 * http://www.ifla.org/en/publications/unimarc-formats-and-related-documentation
 
-## TODO:
-* een record creëren (ISMN!)
-* een 
+## Sorteren
+* alleen mandatory fields
+* add library
+* add patron category
+* add patron markvdb/markvdb
+
 
 ## Zie ook
 * https://gitorious.org/koha-migration-toolbox : gereedschap voor converteren van csv naar koha
