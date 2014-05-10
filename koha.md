@@ -65,6 +65,12 @@ Listen 80
 
 ## Geconverteerde bib importeren in koha
 * "Home" -> "Tools" -> "Stage MARC records for import" http://bib.kunstacademie.geraardsbergen.be:8080/cgi-bin/koha/tools/stage-marc-import.pl
+* "Staged MARC record management"-> importeren met standaard instellingen
+
+## Aanpassingen taal
+* "Home"-> "Administration"-> "System preferences"->"I18N/L10N":
+ * maandag als eerste dag van de week instellen
+ * language en opaclanguages: nl-be aanzetten
 
 # TODO
 * via Annemie: communicatie over nieuwe bib naar leerkrachten
