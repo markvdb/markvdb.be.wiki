@@ -67,9 +67,14 @@ Listen 80
 * "Home" -> "Tools" -> "Stage MARC records for import" http://bib.kunstacademie.geraardsbergen.be:8080/cgi-bin/koha/tools/stage-marc-import.pl
 
 # TODO
+* opkuis slecht geconverteerde tekens
 * cover images, zie http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=1633
 * url-veld toevoegen voor pdf (856u)
 * apache-configuratie voor pdf-directory: http://koha.1045719.n5.nabble.com/URI-field-link-options-td3056466.html
+* editor-interface voor Veerle/Sylvia
+* toevoegen ISMN-nummers voor relevante boeken
+* opkuis namen componisten
+* aangeven/aanvullen ontbrekende info
 
 # Documentatie
 * https://gitorious.org/koha-migration-toolbox : gereedschap voor converteren van csv naar koha
