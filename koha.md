@@ -67,15 +67,24 @@ Listen 80
 * "Home" -> "Tools" -> "Stage MARC records for import" http://bib.kunstacademie.geraardsbergen.be:8080/cgi-bin/koha/tools/stage-marc-import.pl
 
 # TODO
-* opkuis slecht geconverteerde tekens
+* via Annemie: communicatie over nieuwe bib naar leerkrachten
+  * investering: geld (nieuwe server), tijd
+  * betrouwbaar: Mark staat erachter, het verdwijnt niet
+  * vraag tot feedback: commentaren leveren rechtstreeks bij stukken die nog niet OK zijn (dubbels, foute pdf, inconsistenties in de titel, ...)
+  * voorlopig nog minimaal (nog geen voorpagina's, ...)
+* Sylvia:
+ * opkuis inconsistenties: slecht geconverteerde tekens, dubbels, ontbrekend instrument, ...
+ * url's pdf (856u) toevoegen (csv-lijst)
+ * feedback van gebruikers verwerken
+  * email
+  * "Home"-> "Tools" -> "Comments"-> commentaren van gebruikers verwerken
+ * toevoegen ISMN-nummers voor boeken die er een hebben
 * cover images, zie http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=1633
-* url-veld toevoegen voor pdf (856u)
 * apache-configuratie voor pdf-directory: http://koha.1045719.n5.nabble.com/URI-field-link-options-td3056466.html
-* editor-interface voor Veerle/Sylvia
-* toevoegen ISMN-nummers voor relevante boeken
-* opkuis namen componisten
-* aangeven/aanvullen ontbrekende info
-* duplicaten verwijderen (Lester!)
+
+* Mark:
+ * opleiding Veerle en/of Sylvia
+ * editor-interface voor Veerle/Sylvia
 
 # Documentatie
 * https://gitorious.org/koha-migration-toolbox : gereedschap voor converteren van csv naar koha
