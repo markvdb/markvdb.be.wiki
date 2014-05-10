@@ -32,16 +32,15 @@ Listen 80
 <pre>a2enmod rewrite</pre>
 * Nederlandse vertalingen inschakelen:
 <pre>koha-translate -i nl-BE</pre>
-* Een koha-instance aanmaken: <pre>koha-create --create-db gbergen</pre>
 * Standaard apache-pagina uitschakelen (conflict met koha-gebruikerstoepassing): <pre>a2dissite 000-default</pre>
 * Apache herladen: <pre>/etc/init.d/apache2 reload</pre>
 * De beheertoepassing is nu beschikbaar op http://10.154.5.236:8080 , de gebruikerstoepassing op http://10.154.5.236 .
-* De gebruikersnaam voor gebruiker koha_gbergen is te vinden in autogegenereerde <pre>/etc/koha/sites/gbergen/koha-conf.xml</pre> .
 
 # Configuratie Koha
-## Documentatie
-* http://manual.koha-community.org/3.14/en
-* Zie http://www.pakban.net/koha/tut/newbie.html
+## Aanmaken
+* Een koha-instance aanmaken: <pre>koha-create --create-db gbergen</pre>
+* De gebruikersnaam voor gebruiker koha_gbergen is te vinden in autogegenereerde <pre>/etc/koha/sites/gbergen/koha-conf.xml</pre>:
+<pre>grep -A1 user /etc/koha/sites/gbergen/koha-conf.xml</pre>
 
 ## Conversiegereedschap csv naar MARC-indeling installeren
 * **Dit moet op een machine met KOHA geïnstalleerd gebeuren!**
@@ -95,4 +94,6 @@ mysql> delete from items;
 ## Zie ook
 * https://gitorious.org/koha-migration-toolbox : gereedschap voor converteren van csv naar koha
 * http://oclc.org/bibformats/en/0xx.html : de marc-structuur uitgelegd
+* http://manual.koha-community.org/3.14/en
+* http://www.pakban.net/koha/tut/newbie.html
 * irc.oftc.net #koha vriendelijke gebruikers: cait, jcamins, gmcharlt, talljoy, ...
