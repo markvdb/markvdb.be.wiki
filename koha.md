@@ -41,6 +41,10 @@ Listen 80
 * Een koha-instance aanmaken: <pre>koha-create --create-db gbergen</pre>
 * De gebruikersnaam voor gebruiker koha_gbergen is te vinden in autogegenereerde <pre>/etc/koha/sites/gbergen/koha-conf.xml</pre>:
 <pre>grep -A1 user /etc/koha/sites/gbergen/koha-conf.xml</pre>
+* Aanmelden op http://bib.kunstacademie.geraardsbergen.be:8080 .
+* Taal instellen op nl-BE.
+* Marc flavor instellen op marc21.
+* Standaard marc21-instellingen.
 
 ## Conversiegereedschap csv naar MARC-indeling installeren
 * **Dit moet op een machine met KOHA geïnstalleerd gebeuren!**
