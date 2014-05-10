@@ -59,7 +59,15 @@ apt-get install libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusi
 ## Geconverteerde bib importeren in koha
 * "Home" -> "Tools" -> "Stage MARC records for import" http://bib.kunstacademie.geraardsbergen.be:8080/cgi-bin/koha/tools/stage-marc-import.pl
 
-## Tag cloud in de browser opvullen
+## Bib leegmaken
+<pre>mysql -u root -p
+mysql> use koha_gbergen;
+mysql> delete from biblio;
+mysql> delete from biblioitems;
+mysql> delete from items;
+</pre>
+
+## Tag cloud in de browser opvullen (niet meer ondersteund?)
 * "Home" -> "Administration" -> "System preferences"-> OPAC preferences -> Features -> OpacBrowser -> "Allow"
 * <pre>export KOHA_CONF=/etc/koha/sites/gbergen/koha-conf.xml; /usr/share/koha/bin/cronjobs/build_browser_and_cloud.pl -b -f 200r -t 500f -c</pre>
 
