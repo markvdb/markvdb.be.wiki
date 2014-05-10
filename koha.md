@@ -22,7 +22,7 @@
 
 ## Koha zelf
 * Koha-pakketten en benodigdheden installeren: <pre>apt-get install koha-common mysql-server</pre>
-* Apache laten luisteren op poort 8080.
+* Apache ook laten luisteren op poort 8080.
 <pre>
 vi /etc/apache2/ports.conf
 Listen 80
