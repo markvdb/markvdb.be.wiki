@@ -77,9 +77,11 @@ Listen 80
 * "Home"-> "Administration"-> "MARC frameworks"
 * Default framework -> export -> ods
 * LibreOffice, tabblad marc_subfield_structure:
- * kolom "tab" alles op -1 zetten, relevante subfields (zie conversie) op 0 zetten
- * kolom "hidden" alles op -5 zetten, relevante subfields (zie conversie) op 1 zetten
+ * kolom "tab" alles op -1 zetten, relevante subvelden (zie conversie) op 0 zetten
+ * kolom "hidden" alles op -5 zetten, relevante subvelden (zie conversie) op 1 zetten
  * beschrijving relevante subfields aanpassen (Nederlands, toepasselijker)
+* LibreOffice, tabblad marc_tag_structure:
+ * beschrijving relevante tagvelden (zie conversie en subvelden) aanpassen
 * New framework "GBGN"/"kunstacademie Geraardsbergen".
 * Import gewijzigde ods.
 
