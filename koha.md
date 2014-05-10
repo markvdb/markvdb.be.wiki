@@ -79,6 +79,7 @@ Listen 80
 * LibreOffice, tabblad marc_subfield_structure:
  * kolom "tab" alles op -1 zetten, relevante subfields (zie conversie) op 0 zetten
  * kolom "hidden" alles op -5 zetten, relevante subfields (zie conversie) op 1 zetten
+ * beschrijving relevante subfields aanpassen (Nederlands, toepasselijker)
 * New framework "GBGN"/"kunstacademie Geraardsbergen".
 * Import gewijzigde ods.
 
