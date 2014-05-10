@@ -1,12 +1,15 @@
 # Voorbereiding
+
+## Bibliotheekstandaard
+* Vlaanderen gebruikt marc21 in plaats van unimarc. Zie http://www.bibnet.be/portaal/Bibnet/Open-Vlacc/Open_Vlacc .
+
 ## Export iTunes
 * propere manieren van exporteren getest, werkt niet
 * alternatief: maak afspeellijst met alle pdf
  * selecteer en kopieer alles (Cmd-a, Cmd-c)
  * plak alles in LibreOffice (Cmd-v)
  * resultaat in "metadata pdf itunes" (zie email)
-## Bibliotheekstandaard
-* Vlaanderen gebruikt marc21 in plaats van unimarc. Zie http://www.bibnet.be/portaal/Bibnet/Open-Vlacc/Open_Vlacc .
+
 
 # Installatie
 
@@ -94,3 +97,4 @@ mysql> delete from items;
 ## Zie ook
 * https://gitorious.org/koha-migration-toolbox : gereedschap voor converteren van csv naar koha
 * http://oclc.org/bibformats/en/0xx.html : de marc-structuur uitgelegd
+* irc.oftc.net #koha vriendelijke gebruikers: cait, jcamins, gmcharlt, talljoy, ...
