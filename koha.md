@@ -75,6 +75,7 @@ Listen 80
 * toevoegen ISMN-nummers voor relevante boeken
 * opkuis namen componisten
 * aangeven/aanvullen ontbrekende info
+* duplicaten verwijderen (Lester!)
 
 # Documentatie
 * https://gitorious.org/koha-migration-toolbox : gereedschap voor converteren van csv naar koha
