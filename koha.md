@@ -33,14 +33,12 @@ Listen 80
 * Nederlandse vertalingen inschakelen:
 <pre>koha-translate -i nl-BE</pre>
 * Een koha-instance aanmaken: <pre>koha-create --create-db gbergen</pre>
-* De beheertoepassing is nu beschikbaar op http://10.154.5.236:8080 .
+* Standaard apache-pagina uitschakelen (conflict met koha-gebruikerstoepassing): <pre>a2dissite 000-default</pre>
+* Apache herladen: <pre>/etc/init.d/apache2 reload</pre>
+* De beheertoepassing is nu beschikbaar op http://10.154.5.236:8080 , de gebruikerstoepassing op http://10.154.5.236 .
 * De gebruikersnaam voor gebruiker koha_gbergen is te vinden in autogegenereerde <pre>/etc/koha/sites/gbergen/koha-conf.xml</pre> .
 
-## Apache configureren
-* Standaard apache-pagina uitschakelen: <pre>a2dissite 000-default</pre>
-* Apache herladen: <pre>/etc/init.d/apache2 reload</pre>
-
-# Configuratie
+# Configuratie Koha
 ## Documentatie
 * http://manual.koha-community.org/3.14/en
 * Zie http://www.pakban.net/koha/tut/newbie.html
