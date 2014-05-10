@@ -66,6 +66,18 @@ Listen 80
 ## Geconverteerde bib importeren in koha
 * "Home" -> "Tools" -> "Stage MARC records for import" http://bib.kunstacademie.geraardsbergen.be:8080/cgi-bin/koha/tools/stage-marc-import.pl
 
+# TODO
+* cover images, zie http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=1633
+* url-veld toevoegen voor pdf (856u)
+* apache-configuratie voor pdf-directory: http://koha.1045719.n5.nabble.com/URI-field-link-options-td3056466.html
+
+# Documentatie
+* https://gitorious.org/koha-migration-toolbox : gereedschap voor converteren van csv naar koha
+* http://www.loc.gov/marc/bibliographic/ en http://oclc.org/bibformats/en/0xx.html : de marc-structuur uitgelegd
+* http://manual.koha-community.org/3.14/en
+* http://www.pakban.net/koha/tut/newbie.html
+* irc.oftc.net #koha vriendelijke gebruikers: cait, jcamins, gmcharlt, talljoy, ...
+
 # Varia
 ## Bib leegmaken
 <pre>mysql -u root -p
@@ -92,11 +104,3 @@ mysql> delete from items;
 * add library
 * add patron category
 * add patron markvdb/markvdb
-
-
-## Zie ook
-* https://gitorious.org/koha-migration-toolbox : gereedschap voor converteren van csv naar koha
-* http://www.loc.gov/marc/bibliographic/ en http://oclc.org/bibformats/en/0xx.html : de marc-structuur uitgelegd
-* http://manual.koha-community.org/3.14/en
-* http://www.pakban.net/koha/tut/newbie.html
-* irc.oftc.net #koha vriendelijke gebruikers: cait, jcamins, gmcharlt, talljoy, ...
