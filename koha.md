@@ -28,12 +28,13 @@ apt-get install libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusi
 
 # Installatie
 
-## Virtuele machine
+## Testen op virtuele machine
 * virtualbox, 1 Gb ram, 8Gb schijf
 * network bridging adapter (vereist bedraad netwerk!)
 * <pre>ifconfig eth0 10.154.5.236</pre>
 * <pre>route add default gw 192.168.1.254</pre>
 * /etc/resolv.conf 8.8.8.8
+* productie: http://bib.kunstacademie.geraardsbergen.be (enkel intern beschikbaar!)
 
 ## Koha zelf
 * Koha-pakketten en benodigdheden installeren: <pre>apt-get install koha-common mysql-server</pre>
@@ -49,7 +50,7 @@ Listen 80
 <pre>koha-translate -i nl-BE</pre>
 * Standaard apache-pagina uitschakelen (conflict met koha-gebruikerstoepassing): <pre>a2dissite 000-default</pre>
 * Apache herladen: <pre>/etc/init.d/apache2 reload</pre>
-* De beheertoepassing is nu beschikbaar op http://10.154.5.236:8080 , de gebruikerstoepassing op http://10.154.5.236 .
+* De beheertoepassing is nu beschikbaar op http://bib.kunstacademie.geraardsbergen.be:8080 , de gebruikerstoepassing op http://bib.kunstacademie.geraardsbergen.be .
 
 # Configuratie Koha
 ## Aanmaken
