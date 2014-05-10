@@ -24,7 +24,7 @@ apt-get install libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusi
 
 ## Csv naar marc21-indeling converteren
 * Om te zetten hoofdingen: code (090_n), titel (245_a), componist (100_a), instrument(382_a), graad (521_2_a), type (500_a).
-<pre>./csvtomarc.pl --input=/root/metadata_itunes_geraardsbergen.csv --output=/root/bib_gbergen.marc --mapping='titel=marc:245_a' --mapping='componist=marc:100a?' --mapping='code=marc:090_n?' --mapping='instrument=marc:382_a?' --mapping='graad=marc:521_a?' --mapping='type=marc:500_a?' --kohaconf=/etc/koha/sites/gbergen/koha-conf.xml --kohalibs=/usr/share/koha/lib --fieldsep=';'p --format=usmarc
+<pre>./csvtomarc.pl --input=/root/metadata_itunes_geraardsbergen.csv --output=/root/bib_gbergen.marc --mapping='titel=marc:245_a' --mapping='componist=marc:100_a?' --mapping='code=marc:090_n?' --mapping='instrument=marc:382_a?' --mapping='graad=marc:521_a?' --mapping='type=marc:500_a?' --kohaconf=/etc/koha/sites/gbergen/koha-conf.xml --kohalibs=/usr/share/koha/lib --fieldsep=';'p --format=usmarc
 </pre>
 
 # Installatie
