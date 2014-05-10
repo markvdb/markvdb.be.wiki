@@ -84,7 +84,7 @@ Listen 80
  * beschrijving relevante tagvelden (zie conversie en subvelden) aanpassen
 * New framework "GBGN"/"kunstacademie Geraardsbergen".
 * Import gewijzigde ods.
-* De componist rechtstreeks invoeren is standaard niet mogelijk. BiblioAddsAuthorities op "allow" zetten.
+* De componist rechtstreeks invoeren is standaard niet mogelijk. "Home"-> "Administration"-> "System preferences"-> "Authorities preferences"-> BiblioAddsAuthorities op "allow" zetten.
 
 # TODO
 * via Annemie: communicatie over nieuwe bib naar leerkrachten
