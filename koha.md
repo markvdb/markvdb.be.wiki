@@ -23,7 +23,8 @@ apt-get install libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusi
 </pre>
 
 ## Csv naar marc21-indeling converteren
-<pre>./csvtomarc.pl --input=/root/metadata_itunes_geraardsbergen.csv --output=/root/bib_gbergen.marc --mapping='titel=marc:200_a' --mapping='componist=marc:200_f?' --mapping='code=marc:500_2?' --mapping='instrument=marc:500_r?' --mapping='graad=marc:500_n?' --mapping='type=marc:500_x?' --kohaconf=/etc/koha/sites/gbergen/koha-conf.xml --kohalibs=/usr/share/koha/lib --fieldsep=';'p --format=usmarc
+* Om te zetten hoofdingen: code, titel (245a), componist (100a), instrument(382a), graad, type.
+<pre>./csvtomarc.pl --input=/root/metadata_itunes_geraardsbergen.csv --output=/root/bib_gbergen.marc --mapping='titel=marc:245_a' --mapping='componist=marc:100a?' --mapping='code=marc:500_2?' --mapping='instrument=marc:500_r?' --mapping='graad=marc:500_n?' --mapping='type=marc:500_x?' --kohaconf=/etc/koha/sites/gbergen/koha-conf.xml --kohalibs=/usr/share/koha/lib --fieldsep=';'p --format=usmarc
 </pre>
 
 # Installatie
@@ -95,7 +96,7 @@ mysql> delete from items;
 
 ## Zie ook
 * https://gitorious.org/koha-migration-toolbox : gereedschap voor converteren van csv naar koha
-* http://oclc.org/bibformats/en/0xx.html : de marc-structuur uitgelegd
+* http://www.loc.gov/marc/bibliographic/ en http://oclc.org/bibformats/en/0xx.html : de marc-structuur uitgelegd
 * http://manual.koha-community.org/3.14/en
 * http://www.pakban.net/koha/tut/newbie.html
 * irc.oftc.net #koha vriendelijke gebruikers: cait, jcamins, gmcharlt, talljoy, ...
