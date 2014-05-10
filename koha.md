@@ -73,6 +73,13 @@ Listen 80
  * maandag als eerste dag van de week instellen
  * language en opaclanguages: nl-be aanzetten
 
+## Enkel de nodige velden voor beheerders overhouden
+* "Home"-> "Administration"-> "MARC frameworks"
+* Default framework -> export -> ods
+* LibreOffice, tabblad marc_subfield_structure:
+ * kolom "tab" alles op -1 zetten, relevante subfields (zie conversie) op 0 zetten
+ * kolom "hidden" alles op -5 zetten, relevante subfields (zie conversie) op 1 zetten 
+
 # TODO
 * via Annemie: communicatie over nieuwe bib naar leerkrachten
   * investering: geld (nieuwe server), tijd
