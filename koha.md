@@ -23,13 +23,17 @@ koha-translate -i nl-BE
 koha-create --create-db gbergen
 </pre>
 
-* weblogin beschikbaar op http://10.154.5.236:8080
+* beheerinterface beschikbaar op http://10.154.5.236:8080
 * gebruikersnaam voor gebruiker koha_gbergen te vinden in autogegenereerde <pre>/etc/koha/sites/gbergen/koha-conf.xml</pre>
 * unimarc voor Europa
 * alleen mandatory fields
 * add library
 * add patron category
 * add patron markvdb/markvdb
+
+## Apache configureren
+* Standaard apache-pagina uitschakelen: <pre>a2dissite 000-default</pre>
+* Apache herladen: <pre>/etc/init.d/apache2 reload</pre>
 
 # Configuratie
 ## Documentatie
