@@ -79,7 +79,9 @@ Listen 80
   * email
   * "Home"-> "Tools" -> "Comments"-> commentaren van gebruikers verwerken
  * toevoegen ISMN-nummers voor boeken die er een hebben
-* cover images, zie http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=1633
+* cover images:
+ * http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=1633
+ * "Home"-> "Administration"->"System preferences"-> "Enhanced content preferences"
 * apache-configuratie voor pdf-directory: http://koha.1045719.n5.nabble.com/URI-field-link-options-td3056466.html
 
 * Mark:
