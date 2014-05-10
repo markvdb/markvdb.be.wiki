@@ -59,11 +59,13 @@ apt-get install libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusi
 ## Geconverteerde bib importeren in koha
 * "Home" -> "Tools" -> "Stage MARC records for import" http://bib.kunstacademie.geraardsbergen.be:8080/cgi-bin/koha/tools/stage-marc-import.pl
 
+## Tag cloud in de browser opvullen
+* "Home" -> "Administration" -> "System preferences"-> OPAC preferences -> Features -> OpacBrowser -> "Allow"
+* <pre>export KOHA_CONF=/etc/koha/sites/gbergen/koha-conf.xml; /usr/share/koha/bin/cronjobs/build_browser_and_cloud.pl -b -f 200r -t 500f -c</pre>
+
 * "Home" -> "koha administration" -> "item types" -> new item type "bladmuziek"
  *  OPGELET: in summary-veld: <pre><a href="[856u]">pdf</a></pre>
 * andere types toevoegen
-
-
 
 ## marc framework op maat bouwen
 * zie o.a. http://manual.koha-community.org/3.14/en/catadmin.html#marcbibframeworks
