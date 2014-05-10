@@ -10,6 +10,21 @@
  * plak alles in LibreOffice (Cmd-v)
  * resultaat in "metadata pdf itunes" (zie email)
 
+## Conversiegereedschap installeren
+* **Dit moet op een machine met KOHA geïnstalleerd gebeuren!**
+* https://gitorious.org/koha-migration-toolbox
+* pakket maken voor Encoding/FixLatin.pm
+<pre>apt-get install dh-make-perl
+dh-make-perl --build --cpan Encoding::FixLatin
+</pre> 
+* afhankelijkheden installeren
+<pre> dpkg -i libencoding-fixlatin-perl_1.02-1_all.deb
+apt-get install libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusiness-isbn-perl libbusiness-issn-perl
+</pre>
+
+## Csv naar marc21-indeling converteren
+<pre>./csvtomarc.pl --input=/root/metadata_itunes_geraardsbergen.csv --output=/root/bib_gbergen.marc --mapping='titel=marc:200_a' --mapping='componist=marc:200_f?' --mapping='code=marc:500_2?' --mapping='instrument=marc:500_r?' --mapping='graad=marc:500_n?' --mapping='type=marc:500_x?' --kohaconf=/etc/koha/sites/gbergen/koha-conf.xml --kohalibs=/usr/share/koha/lib --fieldsep=';'p --format=usmarc
+</pre>
 
 # Installatie
 
@@ -46,25 +61,10 @@ Listen 80
 * Marc flavor instellen op marc21.
 * Standaard marc21-instellingen.
 
-## Conversiegereedschap csv naar MARC-indeling installeren
-* **Dit moet op een machine met KOHA geïnstalleerd gebeuren!**
-* https://gitorious.org/koha-migration-toolbox
-* pakket maken voor Encoding/FixLatin.pm
-<pre>apt-get install dh-make-perl
-dh-make-perl --build --cpan Encoding::FixLatin
-</pre> 
-* afhankelijkheden installeren
-<pre> dpkg -i libencoding-fixlatin-perl_1.02-1_all.deb
-apt-get install libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusiness-isbn-perl libbusiness-issn-perl
-</pre>
-
-## Csv naar MARC-indeling converteren
-<pre>./csvtomarc.pl --input=/root/metadata_itunes_geraardsbergen.csv --output=/root/bib_gbergen.marc --mapping='titel=marc:200_a' --mapping='componist=marc:200_f?' --mapping='code=marc:500_2?' --mapping='instrument=marc:500_r?' --mapping='graad=marc:500_n?' --mapping='type=marc:500_x?' --kohaconf=/etc/koha/sites/gbergen/koha-conf.xml --kohalibs=/usr/share/koha/lib --fieldsep=';'p --format=usmarc
-</pre>
-
 ## Geconverteerde bib importeren in koha
 * "Home" -> "Tools" -> "Stage MARC records for import" http://bib.kunstacademie.geraardsbergen.be:8080/cgi-bin/koha/tools/stage-marc-import.pl
 
+# Varia
 ## Bib leegmaken
 <pre>mysql -u root -p
 mysql> use koha_gbergen;
@@ -73,10 +73,7 @@ mysql> delete from biblioitems;
 mysql> delete from items;
 </pre>
 
-## Tag cloud in de browser opvullen (niet meer ondersteund?)
-* "Home" -> "Administration" -> "System preferences"-> OPAC preferences -> Features -> OpacBrowser -> "Allow"
-* <pre>export KOHA_CONF=/etc/koha/sites/gbergen/koha-conf.xml; /usr/share/koha/bin/cronjobs/build_browser_and_cloud.pl -b -f 200r -t 500f -c</pre>
-
+## Item types
 * "Home" -> "koha administration" -> "item types" -> new item type "bladmuziek"
  *  OPGELET: in summary-veld: <pre><a href="[856u]">pdf</a></pre>
 * andere types toevoegen
