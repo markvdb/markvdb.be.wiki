@@ -65,16 +65,13 @@ page   num  type   width height color comp bpc  enc interp  object ID
    1     0 image    1664  2339  gray    1   1  jbig2  no         4  0
    2     1 image    1664  2339  gray    1   1  jbig2  no         8  0
    3     2 image    1664  2339  gray    1   1  jbig2  no        12  0
+bob@desktop$ ls -l bach.p*
+-rwxr-xr-x 1 bob bob 287032 May 11 11:22 bach.pdf
+-rw-r--r-- 1 bob bob 145258 May 11 12:19 bach.jbig2.pdf
 </pre>
-Yay! It worked!
+Yay! It worked! And it looks good too! 
 
-* pdfinfo file.pdf
-
-<pre>pdfimages -list test.pdf</pre> 
-
+## Various, to be sorted
 <pre>gs -sDEVICE=pngmono -r600 -sOutputFile=out/pg-%08d.png -dBATCH -dNOPAUSE 201402131811590910_001.pdf
 scantailor-cli --color-mode=black_and_white --despeckle=normal pg-00000002.tiff ./</pre>
-
 <pre>gem2deb pdfbeads</pre>
-See also:
-* http://unix.stackexchange.com/questions/17663/how-to-know-if-a-pdf-file-is-compressed-or-not-and-to-uncompress-it
