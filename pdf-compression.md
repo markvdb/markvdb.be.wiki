@@ -13,5 +13,8 @@ ZIP – used for grayscale or color images
 
 <pre>pdfimages -list test.pdf</pre> 
 
+<pre>gs -sDEVICE=png16m -r600 -sOutputFile=out/pg-%08d.png -dBATCH -dNOPAUSE 201402131811590910_001.pdf</pre>
+
+<pre>gem2deb pdfbeads</pre>
 See also:
 * http://unix.stackexchange.com/questions/17663/how-to-know-if-a-pdf-file-is-compressed-or-not-and-to-uncompress-it
