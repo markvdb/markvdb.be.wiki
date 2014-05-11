@@ -11,5 +11,7 @@ ZIP – used for grayscale or color images
 </pre>
 * pdfinfo file.pdf
 
+<pre>pdfimages -list test.pdf</pre> 
+
 See also:
 * http://unix.stackexchange.com/questions/17663/how-to-know-if-a-pdf-file-is-compressed-or-not-and-to-uncompress-it
