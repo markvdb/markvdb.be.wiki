@@ -101,6 +101,8 @@ Listen 80
  * toevoegen ISMN-nummers voor boeken die er een hebben
 
 * Mark:
+ * bestaande sets partituren (laten?) vergelijken (md5? handmatig?)
+ * workflow: hoe partituren toevoegen?
  * opleiding Veerle en/of Sylvia
  * editor-interface voor Veerle/Sylvia
  * cover images:
