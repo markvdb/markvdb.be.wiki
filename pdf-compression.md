@@ -13,7 +13,8 @@ ZIP – used for grayscale or color images
 
 <pre>pdfimages -list test.pdf</pre> 
 
-<pre>gs -sDEVICE=png16m -r600 -sOutputFile=out/pg-%08d.png -dBATCH -dNOPAUSE 201402131811590910_001.pdf</pre>
+<pre>gs -sDEVICE=tiffg4 -r600 -sOutputFile=out/pg-%08d.png -dBATCH -dNOPAUSE 201402131811590910_001.pdf
+scantailor-cli --color-mode=black_and_white --despeckle=normal pg-00000002.tiff ./</pre>
 
 <pre>gem2deb pdfbeads</pre>
 See also:
