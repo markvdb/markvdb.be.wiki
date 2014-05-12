@@ -27,4 +27,4 @@ for f in *.pdf; do
 ## Voordehandliggend foutgeparkeerde bestanden verwijderen
 <pre>
 find ./ -iname '*puntenlijst*'  -exec rm {} \;
-</pre
+</pre>
