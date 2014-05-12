@@ -108,6 +108,8 @@ Listen 80
  * cover images:
   * http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=1633
   * "Home"-> "Administration"->"System preferences"-> "Enhanced content preferences"
+  * paxed: > if the cover images are in a predictable URL, you could just add the image url in the xslt. just copy the stock xslt, and set the syspref to use your own version of it.
+  * jcamins: > That's way more complicated than just using the built-in cover image feature. There's an option to upload a zip file with all your cover images and an index. You'll have to do it in several batches because the maximum upload size is probably 5mb, but that shouldn't be too bad. I don't remember the exact format for the cover image index. It should be in the manual.  
  * apache-configuratie voor pdf-directory: http://koha.1045719.n5.nabble.com/URI-field-link-options-td3056466.html
 
 
