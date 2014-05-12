@@ -83,4 +83,16 @@ mv *violon* viool/
 ## Wat is er nog over?
 <pre>
 ls 200[0-9]*|wc -l
+
+mv mastering_improvisation_voorp.pdf mastering_improvisation_01.pdf
+mv mastering_improvisation_2.pdf mastering_improvisation_02.pdf
+mv mastering_improvisation_3.pdf mastering_improvisation_03.pdf
+mv mastering_improvisation_4.pdf mastering_improvisation_04.pdf
+mv mastering_improvisation_5.pdf mastering_improvisation_05.pdf
+mv mastering_improvisation_6.pdf mastering_improvisation_06.pdf
+mv mastering_improvisation_7.pdf mastering_improvisation_07.pdf
+mv mastering_improvisation_8.pdf mastering_improvisation_08.pdf
+mv mastering_improvisation_9.pdf mastering_improvisation_09.pdf
+
+pdftk mastering_improvisation* cat output mastering_improvisation.pdf
 </pre>
