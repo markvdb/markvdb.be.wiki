@@ -37,7 +37,7 @@ mv 2007* 2007/
 
 ## Op instrument in titel sorteren
 <pre>
-for instrument in 'accordeon blokfluit dwarsfluit euphonium klarinet saxofoon trompet viool zang cello gitaar harmonium orgel piano '; do
+for instrument in 'accordeon blokfluit dwarsfluit euphonium klarinet saxofoon trompet trombone viool zang cello gitaar harmonium orgel piano '; do
   mkdir -p $instrument
   find ./ -maxdepth 0 -iname "*$instrument*" -exec mv {} $instrument \;
 done
@@ -69,6 +69,7 @@ mv *flute* dwarsfluit/
 mv *recorder* blokfluit/
 mv *violin* viool/
 mv *cello* cello/
+mv *trombone* trombone/
 mv *klavier* piano/
 mv *organ* orgel/
 mv *piano* piano/
