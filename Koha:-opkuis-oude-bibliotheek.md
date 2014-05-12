@@ -29,9 +29,15 @@ for f in *.pdf; do
 find ./ -iname '*puntenlijst*'  -exec rm {} \;
 </pre>
 
+## Pdf-documenten met enkel tijdstempel in titel opzij zetten 
+<pre>
+mkdir -p 2007
+mv 2007* 2007/
+</pre>
+
 ## Op instrument in titel sorteren
 <pre>
-for instrument in 'accordeon blokfluit dwarsfluit euphonium klarinet trompet viool zang cello gitaar harmonium orgel piano '; do
+for instrument in 'accordeon blokfluit dwarsfluit euphonium klarinet saxofoon trompet viool zang cello gitaar harmonium orgel piano '; do
   mkdir -p $instrument
   find ./ -maxdepth 0 -iname "*$instrument*" -exec mv {} $instrument \;
 done
@@ -55,12 +61,11 @@ mv vio-par* viool/
 mv zan-par* zang/
 mv zan* zang/
 
-find ./ -iname '*accordion*' -exec mv {} accordeon/ \;
-find ./ -iname '*recorder*' -exec mv {} blokfluit/ \;
-find ./ -iname '*violin*' -exec mv {} viool/ \;
+mv *accordion* accordeon
+mv *recorder* blokfluit
+mv *violin* viool
+mv *clari* klarinet
 
-mkdir -p 2007
-mv 2007* 2007/
 </pre>
 
 
