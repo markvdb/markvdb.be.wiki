@@ -95,4 +95,14 @@ mv mastering_improvisation_8.pdf mastering_improvisation_08.pdf
 mv mastering_improvisation_9.pdf mastering_improvisation_09.pdf
 
 pdftk mastering_improvisation* cat output mastering_improvisation.pdf
+
+mv mastering_chordmelody_voorp.pdf mastering_chordmelody_01.pdf
+mv mastering_chordmelody_2.pdf mastering_chordmelody_02.pdf
+mv mastering_chordmelody_3.pdf mastering_chordmelody_03.pdf
+mv mastering_chordmelody_4.pdf mastering_chordmelody_04.pdf
+mv mastering_chordmelody_5.pdf mastering_chordmelody_05.pdf
+mv mastering_chordmelody_6.pdf mastering_chordmelody_06.pdf
+mv mastering_chordmelody_7.pdf mastering_chordmelody_07.pdf
+mv mastering_chordmelody_8.pdf mastering_chordmelody_08.pdf
+mv mastering_chordmelody_9.pdf mastering_chordmelody_09.pdf
 </pre>
