@@ -69,6 +69,7 @@ mv *clari* klarinet/
 mv *euphonium* euphonium/
 mv *fluit* dwarsfluit/
 mv *flute* dwarsfluit/
+mv *klarinet* klarinet/
 mv *recorder* blokfluit/
 mv *violin* viool/
 mv *cello* cello/
@@ -78,6 +79,7 @@ mv *klavier* piano/
 mv *organ* orgel/
 mv *piano* piano/
 mv *gitaar* gitaar/
+mv *gitar* gitaar/
 mv *guitar* gitaar/
 mv *violoncelle* cello/
 mv *violon* viool/
