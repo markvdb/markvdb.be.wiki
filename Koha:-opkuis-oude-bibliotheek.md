@@ -74,6 +74,8 @@ mv *organ* orgel/
 mv *piano* piano/
 mv *gitaar* gitaar/
 mv *guitar* gitaar/
+mv *violoncelle* cello/
+mv *violon* viool/
 </pre>
 
 
