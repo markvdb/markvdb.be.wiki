@@ -70,6 +70,7 @@ mv *recorder* blokfluit/
 mv *violin* viool/
 mv *cello* cello/
 mv *trombone* trombone/
+mv *trumpet* trompet/
 mv *klavier* piano/
 mv *organ* orgel/
 mv *piano* piano/
