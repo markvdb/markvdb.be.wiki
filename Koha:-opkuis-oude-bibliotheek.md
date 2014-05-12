@@ -28,3 +28,39 @@ for f in *.pdf; do
 <pre>
 find ./ -iname '*puntenlijst*'  -exec rm {} \;
 </pre>
+
+## Op instrument in titel sorteren
+<pre>
+for instrument in 'accordeon blokfluit dwarsfluit euphonium klarinet trompet viool zang cello gitaar harmonium orgel piano '; do
+  mkdir -p $instrument
+  find ./ -maxdepth 0 -iname "*$instrument*" -exec mv {} $instrument \;
+done
+
+mv acc* accordeon/
+mv acc-par* accordeon/
+mv blf* blokfluit/
+mv bfl* blokfluit/
+mv cel* cello/
+mv dfl* dwarsfluit/
+mv kop-eup* euphonium/
+mv git-par* gitaar/
+mv git* gitaar/
+mv har[0-9]* harmonium/
+mv har-par* harmonium/
+mv kla[0-9]* klarinet/
+mv org-par* orgel/
+mv pia* piano/
+mv kop-trp* trompet/
+mv vio-par* viool/
+mv zan-par* zang/
+mv zan* zang/
+
+find ./ -iname '*accordion*' -exec mv {} accordeon/ \;
+find ./ -iname '*recorder*' -exec mv {} blokfluit/ \;
+find ./ -iname '*violin*' -exec mv {} viool/ \;
+</pre>
+
+## Wat is er nog over?
+<pre>
+ls 200[0-9]*|wc -l
+</pre>
