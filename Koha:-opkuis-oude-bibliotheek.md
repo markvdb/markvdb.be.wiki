@@ -58,7 +58,11 @@ mv zan* zang/
 find ./ -iname '*accordion*' -exec mv {} accordeon/ \;
 find ./ -iname '*recorder*' -exec mv {} blokfluit/ \;
 find ./ -iname '*violin*' -exec mv {} viool/ \;
+
+mkdir -p 2007
+mv 2007* 2007/
 </pre>
+
 
 ## Wat is er nog over?
 <pre>
