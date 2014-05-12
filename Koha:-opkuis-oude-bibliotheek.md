@@ -62,8 +62,9 @@ mv zan-par* zang/
 mv zan* zang/
 
 mv *accordion* accordeon/
+mv *blokfluit* blokfluit/
 mv *clari* klarinet/
-mv *dwarsfluit* dwarsfluit/
+mv *fluit* dwarsfluit/
 mv *flute* dwarsfluit/
 mv *recorder* blokfluit/
 mv *violin* viool/
