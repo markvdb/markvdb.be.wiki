@@ -61,10 +61,15 @@ mv vio-par* viool/
 mv zan-par* zang/
 mv zan* zang/
 
-mv *accordion* accordeon
-mv *recorder* blokfluit
-mv *violin* viool
-mv *clari* klarinet
+mv *accordion* accordeon/
+mv *clari* klarinet/
+mv *dwarsfluit* dwarsfluit/
+mv *flute* dwarsfluit/
+mv *recorder* blokfluit/
+mv *violin* viool/
+mv *cello* cello/
+mv *klavier* piano/
+mv *organ* orgel/
 
 </pre>
 
