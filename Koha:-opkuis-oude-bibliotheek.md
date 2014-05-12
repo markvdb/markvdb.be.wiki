@@ -70,7 +70,9 @@ mv *violin* viool/
 mv *cello* cello/
 mv *klavier* piano/
 mv *organ* orgel/
-
+mv *piano* piano/
+mv *gitaar* gitaar/
+mv *guitar* gitaar/
 </pre>
 
 
