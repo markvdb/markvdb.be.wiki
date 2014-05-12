@@ -106,6 +106,7 @@ Listen 80
  * opleiding Veerle en/of Sylvia
  * editor-interface voor Veerle/Sylvia
  * cover images:
+  * http://manual.koha-community.org/3.14/en/catalogtools.html#uploadlocalimages
   * http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=1633
   * "Home"-> "Administration"->"System preferences"-> "Enhanced content preferences"
   * paxed: > if the cover images are in a predictable URL, you could just add the image url in the xslt. just copy the stock xslt, and set the syspref to use your own version of it.
