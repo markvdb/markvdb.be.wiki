@@ -37,9 +37,9 @@ mv 2007* 2007/
 
 ## Op instrument in titel sorteren
 <pre>
-for instrument in 'accordeon amv blokfluit dwarsfluit euphonium klarinet saxofoon trompet trombone viool zang cello gitaar harmonium orgel piano '; do
+for instrument in 'accordeon amv blokfluit dwarsfluit euphonium harp klarinet saxofoon trompet trombone viool zang cello gitaar harmonium orgel piano '; do
   mkdir -p $instrument
-  find ./ -maxdepth 0 -iname "*$instrument*" -exec mv {} $instrument \;
+  find ./ -maxdepth 0 -iname "*instrument*" -exec mv {} $instrument \;
 done
 
 mv acc* accordeon/
@@ -51,8 +51,8 @@ mv dfl* dwarsfluit/
 mv kop-eup* euphonium/
 mv git-par* gitaar/
 mv git* gitaar/
-mv har[0-9]* harmonium/
-mv har-par* harmonium/
+mv har[0-9]* harp/
+mv har-par* harp/
 mv kla[0-9]* klarinet/
 mv org-par* orgel/
 mv pia* piano/
@@ -66,19 +66,13 @@ mv *amv* amv/
 mv *blokfluit* blokfluit/
 mv *altblo* blokfluit/
 mv *clari* klarinet/
-mv *euphonium* euphonium/
 mv *fluit* dwarsfluit/
 mv *flute* dwarsfluit/
-mv *klarinet* klarinet/
 mv *recorder* blokfluit/
 mv *violin* viool/
-mv *cello* cello/
-mv *trombone* trombone/
 mv *trumpet* trompet/
 mv *klavier* piano/
 mv *organ* orgel/
-mv *piano* piano/
-mv *gitaar* gitaar/
 mv *gitar* gitaar/
 mv *guitar* gitaar/
 mv *violoncelle* cello/
