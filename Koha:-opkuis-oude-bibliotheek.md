@@ -63,6 +63,7 @@ mv zan* zang/
 
 mv *accordion* accordeon/
 mv *blokfluit* blokfluit/
+mv *altblo* blokfluit/
 mv *clari* klarinet/
 mv *euphonium* euphonium/
 mv *fluit* dwarsfluit/
