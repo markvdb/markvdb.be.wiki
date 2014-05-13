@@ -77,6 +77,17 @@ mv *gitar* gitaar/
 mv *guitar* gitaar/
 mv *violoncelle* cello/
 mv *violon* viool/
+
+# Dwaas, maar het werkt en ik ben moe
+find ./ -maxdepth 1 -iname '[0-9]???_kla*' -exec mv {} klarinet/ \;
+find ./ -maxdepth 1 -iname '[0-9]??_kla*' -exec mv {} klarinet/ \;
+
+find ./ -maxdepth 1 -iname '[0-9]???_pia*' -exec mv {} piano/ \;
+find ./ -maxdepth 1 -iname '[0-9]??_pia*' -exec mv {} piano/ \;
+
+find ./ -maxdepth 1 -iname '[0-9]??_bfl*' -exec mv {} blokfluit/ \;
+find ./ -maxdepth 1 -iname '[0-9]???_bfl*' -exec mv {} blokfluit/ \;
+
 </pre>
 
 
