@@ -5,6 +5,11 @@ BRON=~/kohamigration/oudebib
 TMP=~/kohamigration/tmp
 DOEL=~/kohamigration/nieuwebib
 
+rm -rf $TMP
+rm -rf $DOEL
+mkdir -p $TMP
+mkdir -p $DOEL
+
 cp -rux $BRON $TMP
 chmod -R 755 $TMP
 
