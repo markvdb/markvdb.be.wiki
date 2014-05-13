@@ -19,21 +19,35 @@ find ./ -type f -not -iname *.pdf -delete
 
 echo "Voordehandliggend foutgeparkeerde bestanden verwijderen..."
 cd $TMP
-find ./ -iname '*puntenlijst*'  -delete
-find ./ -iname *telefoonlijst* -delete
+find $TMP -iname '*puntenlijst*'  -delete
+find $TMP -iname *telefoonlijst* -delete
 
 echo "rdfind voorbereiden: pdf-documenten met academiebibcode in root zetten..."
 for i in acc akk amt amv bfl bfl blf cel dfl git guit har jlm.git kla klar kop org kop pia sax sla trp tro vio zan; do
-  find ./ -type f -iname "$i.sam" -exec mv {} $DOEL \;
-  find ./ -type f -iname "sam.$i" -exec mv {} $DOEL \;
-  find ./ -type f -iname "$i-*" -exec mv {}  $DOEL \;
-  find ./ -type f -iname "$i[0-9]*" -exec mv {} $DOEL \;
-  find ./ -type f -iname [0-9]??$i* -exec mv {} $DOEL \;
-  find ./ -type f -iname [0-9]???$i* -exec mv {} $DOEL \;
+  find $TMP -type f -iname "$i.sam" -exec mv {} $DOEL \;
+  find $TMP -type f -iname "sam.$i" -exec mv {} $DOEL \;
+  find $TMP -type f -iname "$i-*" -exec mv {}  $DOEL \;
+  find $TMP -type f -iname "$i[0-9]*" -exec mv {} $DOEL \;
+  find $TMP -type f -iname [0-9]??$i* -exec mv {} $DOEL \;
+  find $TMP -type f -iname [0-9]???$i* -exec mv {} $DOEL \;
 done
 
 echo "Lege mappen verwijderen..."
 find . -empty -type d -delete
+
+echo "rdfind voorbereiden: pdf-documenten met instrumentnaam in $DOEL/instrumentnaam zetten
+mkdir -p $DOEL/instrumentnaam
+for instrument in 'accordeon amv amt blokfluit dwarsfluit euphonium harp klarinet saxofoon slagwerk trompet trombone viool zang cello gitaar harmonium orgel piano '; do
+  find $TMP -maxdepth 0 -iname "*instrument*" -exec mv {} $DOEL/instrumentnaam \;
+done
+
+echo "rdfind voorbereiden: pdf-documenten met letters in de naam in $DOEL/instrumentnaam/letters zetten
+mkdir -p $DOEL/instrumentnaam/letters
+find $TMP -iname "*[A-z]*.pdf" -exec mv {} $DOEL/instrumentnaam/letters
+
+echo "rdfind voorbereiden: pdf-documenten zonder letters in de naam in $DOEL/instrumentnaam/letters/tijdstempel
+mkdir -p $DOEL/instrumentnaam/letters/tijdstempel
+find $TMP -type f -iname *.pdf -exec mv {} $DOEL/instrumentnaam/letters/tijdstempel \;
 
 echo "Duplicaten verwijderen..."
 rdfind -makeresultsfile true -deleteduplicates true .
@@ -44,10 +58,7 @@ find ./ -name '*.pdf' -exec cp {} $DOEL \;
 # Naar nieuwe bib gaan
 cd $DOEL
 
-# Verborgen bestanden verwijderen
-rm ./.??*
-
-# Bestandsnamen opkuisen voor het web
+echo "Bestandsnamen opkuisen voor het web..."
 # OK alles kleine letters
 # OK spaties vervangen door "_"
 # OK "-" vervangen door "_"
@@ -58,14 +69,16 @@ for f in *.pdf; do
   [ ! -f $file ] && mv "$f" $file;
 done
 
-# Op instrument in titel sorteren
-for instrument in 'accordeon amv blokfluit dwarsfluit euphonium harp klarinet saxofoon trompet trombone viool zang cello gitaar harmonium orgel piano '; do
+echo "Instrumentmappen aanmaken..."
+for instrument in 'accordeon amv amt blokfluit dwarsfluit euphonium harp klarinet saxofoon slagwerk trompet trombone viool zang cello gitaar harmonium orgel piano '; do
   mkdir -p $instrument
-  find ./ -maxdepth 0 -iname "*instrument*" -exec mv {} $instrument \;
 done
 
+echo "Sorteren op instrument..."
 mv acc* accordeon/
 mv acc-par* accordeon/
+mv amt* amt/
+mv amv* amv/
 mv blf* blokfluit/
 mv bfl* blokfluit/
 mv cel* cello/
@@ -84,7 +97,6 @@ mv zan-par* zang/
 mv zan* zang/
 
 mv *accordion* accordeon/
-mv *amv* amv/
 mv *blokfluit* blokfluit/
 mv *altblo* blokfluit/
 mv *clari* klarinet/
