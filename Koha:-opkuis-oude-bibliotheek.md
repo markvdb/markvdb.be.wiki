@@ -1,6 +1,21 @@
 <pre>
 #! /bin/bash
 
+BRON=~/kohamigration/oudebib
+TMP=~/kohamigration/tmp
+DOEL=~/kohamigration/nieuwebib
+
+cp -rux $BRON $TMP
+
+# Voordehandliggend foutgeparkeerde bestanden verwijderen
+cd $TMP
+find ./ -iname '*puntenlijst*'  -exec rm {} \;
+
+# TODO voorbereiding rdfind: pdf-documenten met academiebibcode dichtst bij root zetten
+
+# Duplicaten verwijderen
+rdfind -makeresultsfile true -deleteduplicates true .
+
 # Alles in zelfde dir verzamelen
 find ./ -name '*.pdf' -exec cp {} ../nieuwebib/ \;
 
@@ -9,12 +24,6 @@ cd ../nieuwebib
 
 # Verborgen bestanden verwijderen
 rm ./.??*
-
-# Voordehandliggend foutgeparkeerde bestanden verwijderen
-find ./ -iname '*puntenlijst*'  -exec rm {} \;
-
-# Duplicaten verwijderen
-rdfind -makeresultsfile true -deleteduplicates true .
 
 # Bestandsnamen opkuisen voor het web
 # OK alles kleine letters
