@@ -6,6 +6,9 @@
 ## Alles in zelfde dir dumpen
 <pre>find ./ -name '*.pdf' -exec cp {} ../nieuwebib/ \;</pre>
 
+## Verborgen bestanden wegsmijten
+<pre>cd ../nieuwebib && rm ./.??*</pre>
+
 ## Duplicaten verwijderen
 <pre>
 cd nieuwebib
