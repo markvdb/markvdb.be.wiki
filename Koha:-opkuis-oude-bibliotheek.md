@@ -32,7 +32,7 @@ for i in acc akk amt amv bfl bfl blf cel dfl git guit har jlm.git kla klar kop o
 done
 
 echo "Lege mappen verwijderen..."
-find /path/to/dir -empty -type d -delete
+find . -empty -type d -delete
 
 echo "Duplicaten verwijderen..."
 rdfind -makeresultsfile true -deleteduplicates true .
