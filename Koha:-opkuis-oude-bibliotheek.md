@@ -10,17 +10,18 @@ rm -rf $DOEL
 mkdir -p $TMP
 mkdir -p $DOEL
 
+echo "Werkkopie maken..."
 cp -rux $BRON $TMP
 chmod -R 755 $TMP
 
-# Alle bestanden die niet pdf zijn verwijderen
+echo "Alle bestanden die niet pdf zijn verwijderen..."
 find ./ -type f -not -iname *.pdf -delete
 
-# Voordehandliggend foutgeparkeerde bestanden verwijderen
+echo "Voordehandliggend foutgeparkeerde bestanden verwijderen..."
 cd $TMP
 find ./ -iname '*puntenlijst*'  -delete
 
-# TODO voorbereiding rdfind: pdf-documenten met academiebibcode dichtst bij root zetten
+echo "rdfind voorbereiden: pdf-documenten met academiebibcode in root zetten..."
 for i in acc akk bfl blf cel dfl git guit har klar kop org kop sax trp tro vio zan; do
   find ./ -type f -iname "$i-*" -exec mv {} . \;
   find ./ -type f -iname "$i[0-9]*" -exec mv {} . \;
