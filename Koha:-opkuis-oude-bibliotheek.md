@@ -17,10 +17,10 @@ find ./ -iname '*puntenlijst*'  -exec rm {} \;
 rdfind -makeresultsfile true -deleteduplicates true .
 
 # Alles in zelfde dir verzamelen
-find ./ -name '*.pdf' -exec cp {} ../nieuwebib/ \;
+find ./ -name '*.pdf' -exec cp {} $DOEL \;
 
 # Naar nieuwe bib gaan
-cd ../nieuwebib
+cd $DOEL
 
 # Verborgen bestanden verwijderen
 rm ./.??*
