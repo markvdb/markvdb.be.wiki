@@ -122,6 +122,6 @@ ls *voorp.pdf
 cd 2007
 # Sorteren op aantal pagina's
 for i in {1..10}; do
-  mkdir -p $i && pdfaveragesize . | grep "$i p" | cut -d\/ -f2| xargs -i mv '{}' $i
+  mkdir -p ../2007_$i && pdfaveragesize . | grep "$i p" | cut -d\/ -f2| xargs -i mv '{}' ../2007_$i
 done
 </pre>
