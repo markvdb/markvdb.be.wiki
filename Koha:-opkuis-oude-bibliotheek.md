@@ -6,6 +6,10 @@ TMP=~/kohamigration/tmp
 DOEL=~/kohamigration/nieuwebib
 
 cp -rux $BRON $TMP
+chmod -R u+w $TMP
+
+# Alle bestanden die niet pdf zijn verwijderen
+find ./ -type f -not -iname *.pdf -delete
 
 # Voordehandliggend foutgeparkeerde bestanden verwijderen
 cd $TMP
