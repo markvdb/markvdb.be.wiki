@@ -1,46 +1,33 @@
-## Kopie oude bib
-* Genoeg schijfruimte vrijmaken lokaal.
-* rsync
-* Gereedschap voor uitfilteren dubbels installeren: <pre>apt-get install rdfind</pre>
-
-## Alles in zelfde dir dumpen
-<pre>find ./ -name '*.pdf' -exec cp {} ../nieuwebib/ \;</pre>
-
-## Verborgen bestanden wegsmijten
-<pre>cd ../nieuwebib && rm ./.??*</pre>
-
-## Duplicaten verwijderen
 <pre>
-cd nieuwebib
+#! /bin/bash
+
+# Alles in zelfde dir verzamelen
+find ./ -name '*.pdf' -exec cp {} ../nieuwebib/ \;
+
+# Naar nieuwe bib gaan
+cd ../nieuwebib
+
+# Verborgen bestanden verwijderen
+rm ./.??*
+
+# Voordehandliggend foutgeparkeerde bestanden verwijderen
+find ./ -iname '*puntenlijst*'  -exec rm {} \;
+
+# Duplicaten verwijderen
 rdfind -makeresultsfile true -deleteduplicates true .
-</pre>
 
-## Bestandsnamen opkuisen voor het web
-* alles kleine letters
-* spaties vervangen door "_"
-* **TODO** letters met accenten (äçéèöü) vervangen door basisletter 
-* **TODO** "-" vervangen door "_"
-* andere speciale tekens en leestekens (onder andere */+-=\"'$€ &|.:;,?!°²³) verwijderen
-<pre>
+# Bestandsnamen opkuisen voor het web
+# OK alles kleine letters
+# OK spaties vervangen door "_"
+# OK "-" vervangen door "_"
+# TODO letters met accenten (äçéèöü) vervangen door basisletter 
+# TODO andere speciale tekens en leestekens (onder andere */+-=\"'$€ &|.:;,?!°²³) verwijderen
 for f in *.pdf; do
   file=$(echo $f | tr A-Z a-z | tr ' ' _| tr \' \_|tr \- \_);
   [ ! -f $file ] && mv "$f" $file;
-  done
-</pre>
+done
 
-## Voordehandliggend foutgeparkeerde bestanden verwijderen
-<pre>
-find ./ -iname '*puntenlijst*'  -exec rm {} \;
-</pre>
-
-## Pdf-documenten met enkel tijdstempel in titel opzij zetten 
-<pre>
-mkdir -p tijdstempel
-mv 20[0-1][0-9]* tijdstempel/
-</pre>
-
-## Op instrument in titel sorteren
-<pre>
+# Op instrument in titel sorteren
 for instrument in 'accordeon amv blokfluit dwarsfluit euphonium harp klarinet saxofoon trompet trombone viool zang cello gitaar harmonium orgel piano '; do
   mkdir -p $instrument
   find ./ -maxdepth 0 -iname "*instrument*" -exec mv {} $instrument \;
@@ -95,13 +82,7 @@ find ./ -maxdepth 1 -iname '[0-9]???_bfl*' -exec mv {} blokfluit/ \;
 find ./ -maxdepth 1 -iname '[0-9]???_dfl*' -exec mv {} dwarsfluit/ \;
 find ./ -maxdepth 1 -iname '[0-9]??_dfl*' -exec mv {} dwarsfluit/ \;
 
-</pre>
-
-
-## Wat is er nog over?
-<pre>
-ls 200[0-9]*|wc -l
-
+# Documenten die in stukken getrokken waren terug samenstellen
 for i in voorp 2 3 4 5 6 7 8 9; do mv mastering_improvisation_$i.pdf mastering_improvisation_0$i.pdf; done
 pdftk mastering_improvisation* cat output mastering_improvisation.pdf
 rm mastering_improvisation_*
@@ -114,14 +95,13 @@ for i in voorp 2 3 4 5 6 7 8 9; do mv 104_free_play_$i.pdf 104_free_play_0$i.pdf
 pdftk 104_free_play_* cat output 104_free_play.pdf
 rm 104_free_play_*.pdf
 
-#Inspiratie voor verdere opkuis
-ls *voorp.pdf
-</pre>
+# TODO: verdere opkuis
+# ls *voorp.pdf
 
-## Pdf-documenten met enkel tijdstempel opkuisen
-<pre>
+# Pdf-documenten met enkel tijdstempel in titel sorteren op aantal pagina's 
+mkdir -p tijdstempel
+mv 20[0-1][0-9]* tijdstempel/
 cd tijdstempel
-# Sorteren: een directory per aantal pagina's
 for i in $(pdfaveragesize . | cut -dp -f1 | sort -n | uniq|grep -v TOTAL); do
   mkdir -p ../aantalpaginas_$i && pdfaveragesize . | grep "$i p" | cut -d\/ -f2| xargs -i mv '{}' ../aantalpaginas_$i
 done
