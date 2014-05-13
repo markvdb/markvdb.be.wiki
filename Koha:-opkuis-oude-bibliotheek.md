@@ -34,8 +34,8 @@ find ./ -iname '*puntenlijst*'  -exec rm {} \;
 
 ## Pdf-documenten met enkel tijdstempel in titel opzij zetten 
 <pre>
-mkdir -p 2007
-mv 2007* 2007/
+mkdir -p tijdstempel
+mv 20[0-1][0-9]* tijdstempel/
 </pre>
 
 ## Op instrument in titel sorteren
@@ -117,11 +117,11 @@ rm 104_free_play_*.pdf
 ls *voorp.pdf
 </pre>
 
-## Manueel verder opkuisen
+## Pdf-documenten met enkel tijdstempel opkuisen
 <pre>
-cd 2007
+cd tijdstempel
 # Sorteren: een directory per aantal pagina's
 for i in $(pdfaveragesize . | cut -dp -f1 | sort -n | uniq|grep -v TOTAL); do
-  mkdir -p ../2007_$i && pdfaveragesize . | grep "$i p" | cut -d\/ -f2| xargs -i mv '{}' ../2007_$i
+  mkdir -p ../aantalpaginas_$i && pdfaveragesize . | grep "$i p" | cut -d\/ -f2| xargs -i mv '{}' ../aantalpaginas_$i
 done
 </pre>
