@@ -88,6 +88,9 @@ find ./ -maxdepth 1 -iname '[0-9]??_pia*' -exec mv {} piano/ \;
 find ./ -maxdepth 1 -iname '[0-9]??_bfl*' -exec mv {} blokfluit/ \;
 find ./ -maxdepth 1 -iname '[0-9]???_bfl*' -exec mv {} blokfluit/ \;
 
+find ./ -maxdepth 1 -iname '[0-9]???_dfl*' -exec mv {} dwarsfluit/ \;
+find ./ -maxdepth 1 -iname '[0-9]??_dfl*' -exec mv {} dwarsfluit/ \;
+
 </pre>
 
 
@@ -95,29 +98,18 @@ find ./ -maxdepth 1 -iname '[0-9]???_bfl*' -exec mv {} blokfluit/ \;
 <pre>
 ls 200[0-9]*|wc -l
 
-mv mastering_improvisation_voorp.pdf mastering_improvisation_01.pdf
-mv mastering_improvisation_2.pdf mastering_improvisation_02.pdf
-mv mastering_improvisation_3.pdf mastering_improvisation_03.pdf
-mv mastering_improvisation_4.pdf mastering_improvisation_04.pdf
-mv mastering_improvisation_5.pdf mastering_improvisation_05.pdf
-mv mastering_improvisation_6.pdf mastering_improvisation_06.pdf
-mv mastering_improvisation_7.pdf mastering_improvisation_07.pdf
-mv mastering_improvisation_8.pdf mastering_improvisation_08.pdf
-mv mastering_improvisation_9.pdf mastering_improvisation_09.pdf
-
+for i in voorp 2 3 4 5 6 7 8 9; do mv mastering_improvisation_$i.pdf mastering_improvisation_0$i.pdf; done
 pdftk mastering_improvisation* cat output mastering_improvisation.pdf
 rm mastering_improvisation_*
 
-mv mastering_chordmelody_voorp.pdf mastering_chordmelody_01.pdf
-mv mastering_chordmelody_2.pdf mastering_chordmelody_02.pdf
-mv mastering_chordmelody_3.pdf mastering_chordmelody_03.pdf
-mv mastering_chordmelody_4.pdf mastering_chordmelody_04.pdf
-mv mastering_chordmelody_5.pdf mastering_chordmelody_05.pdf
-mv mastering_chordmelody_6.pdf mastering_chordmelody_06.pdf
-mv mastering_chordmelody_7.pdf mastering_chordmelody_07.pdf
-mv mastering_chordmelody_8.pdf mastering_chordmelody_08.pdf
-mv mastering_chordmelody_9.pdf mastering_chordmelody_09.pdf
-
+for i in voorp 2 3 4 5 6 7 8 9; do mv mastering_chordmelody_$i.pdf mastering_chordmelody_0$i.pdf; done
 pdftk mastering_chordmelody_* cat output mastering_chordmelody.pdf
 rm mastering_chordmelody_*.pdf
+
+for i in voorp 2 3 4 5 6 7 8 9; do mv 104_free_play_$i.pdf 104_free_play_0$i.pdf; done
+pdftk 104_free_play_* cat output 104_free_play.pdf
+rm 104_free_play_*.pdf
+
+#Inspiratie voor verdere opkuis
+ls *voorp.pdf
 </pre>
