@@ -116,3 +116,10 @@ rm 104_free_play_*.pdf
 #Inspiratie voor verdere opkuis
 ls *voorp.pdf
 </pre>
+
+## Manueel verder opkuisen
+<pre>
+cd 2007
+# Uitvoer van onderstaande opdracht bevat veel volledige boeken met code academiebib
+ls -Sl ./| head -n50
+</pre>
