@@ -120,6 +120,8 @@ ls *voorp.pdf
 ## Manueel verder opkuisen
 <pre>
 cd 2007
-# Uitvoer van onderstaande opdracht bevat veel volledige boeken met code academiebib
-ls -Sl ./| head -n50
+# Sorteren op aantal pagina's
+for i in {1..10}; do
+  mkdir -p $i && pdfaveragesize . | grep "$i p" | cut -d\/ -f2| xargs -i mv '{}' $i
+done
 </pre>
