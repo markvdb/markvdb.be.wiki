@@ -20,6 +20,7 @@ find ./ -type f -not -iname *.pdf -delete
 echo "Voordehandliggend foutgeparkeerde bestanden verwijderen..."
 cd $TMP
 find ./ -iname '*puntenlijst*'  -delete
+find ./ -iname *telefoonlijst* -delete
 
 echo "rdfind voorbereiden: pdf-documenten met academiebibcode in root zetten..."
 for i in acc akk amt amv bfl bfl blf cel dfl git guit har jlm.git kla klar kop org kop pia sax sla trp tro vio zan; do
