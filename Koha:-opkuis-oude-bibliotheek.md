@@ -22,7 +22,9 @@ cd $TMP
 find ./ -iname '*puntenlijst*'  -delete
 
 echo "rdfind voorbereiden: pdf-documenten met academiebibcode in root zetten..."
-for i in acc akk bfl blf cel dfl git guit har klar kop org kop sax trp tro vio zan; do
+for i in acc akk amt amv bfl bfl blf cel dfl git guit har jlm.git kla klar kop org kop pia sax trp tro vio zan; do
+  find ./ -type f -iname "$i.sam" -exec mv {} . \;
+  find ./ -type f -iname "sam.$i" -exec mv {} . \;
   find ./ -type f -iname "$i-*" -exec mv {} . \;
   find ./ -type f -iname "$i[0-9]*" -exec mv {} . \;
   find ./ -type f -iname [0-9]??$i* -exec mv {} . \;
