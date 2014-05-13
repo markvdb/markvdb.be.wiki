@@ -6,16 +6,21 @@ TMP=~/kohamigration/tmp
 DOEL=~/kohamigration/nieuwebib
 
 cp -rux $BRON $TMP
-chmod -R u+w $TMP
+chmod -R 644 $TMP
 
 # Alle bestanden die niet pdf zijn verwijderen
 find ./ -type f -not -iname *.pdf -delete
 
 # Voordehandliggend foutgeparkeerde bestanden verwijderen
 cd $TMP
-find ./ -iname '*puntenlijst*'  -exec rm {} \;
+find ./ -iname '*puntenlijst*'  -delete
 
 # TODO voorbereiding rdfind: pdf-documenten met academiebibcode dichtst bij root zetten
+for i in acc akk bfl blf cel dfl git guit har klar kop org kop sax trp tro vio zan; do
+  find ./ -type f -iname $i* -exec mv {} . \;
+  find ./ -type f -iname [0-9]??$i* -exec mv {} . \;
+  find ./ -type f -iname [0-9]???$i* -exec mv {} . \;
+done
 
 # Duplicaten verwijderen
 rdfind -makeresultsfile true -deleteduplicates true .
