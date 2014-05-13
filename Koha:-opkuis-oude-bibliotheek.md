@@ -12,7 +12,10 @@ mkdir -p $DOEL
 
 echo "Werkkopie maken..."
 cp -rux $BRON $TMP
-chmod -R 755 $TMP
+chown -R mark.mark $TMP $DOEL
+chmod -R 755 $TMP $DOEL
+
+cd $TMP
 
 echo "Alle bestanden die niet pdf zijn verwijderen..."
 find ./ -type f -not -iname *.pdf -delete
@@ -35,25 +38,25 @@ done
 echo "Lege mappen verwijderen..."
 find . -empty -type d -delete
 
-echo "rdfind voorbereiden: pdf-documenten met instrumentnaam in $DOEL/instrumentnaam zetten
+echo "rdfind voorbereiden: pdf-documenten met instrumentnaam in $DOEL/instrumentnaam zetten"
 mkdir -p $DOEL/instrumentnaam
-for instrument in 'accordeon amv amt blokfluit dwarsfluit euphonium harp klarinet saxofoon slagwerk trompet trombone viool zang cello gitaar harmonium orgel piano '; do
-  find $TMP -maxdepth 0 -iname "*instrument*" -exec mv {} $DOEL/instrumentnaam \;
+for instrument in accordeon akkorrdeon amv amt blokfluit brass bratsche cello clarinet cornet drums dwarsfluit euphonium fluit flute gitaar gitar guitar harmonium harp klarinet keyboard klavier organ orgel piano sax saxofoon saxophone slagwerk streich strijk trompet trumpet trombone tuba vio viool zang; do
+  find $TMP -type f -iname "*$instrument*" -exec mv {} $DOEL/instrumentnaam/ \;
 done
 
-echo "rdfind voorbereiden: pdf-documenten met letters in de naam in $DOEL/instrumentnaam/letters zetten
+echo "rdfind voorbereiden: pdf-documenten met letters in de naam in $DOEL/instrumentnaam/letters zetten"
 mkdir -p $DOEL/instrumentnaam/letters
-find $TMP -iname "*[A-z]*.pdf" -exec mv {} $DOEL/instrumentnaam/letters
+find $TMP -iname "*[A-z]*.pdf" -exec mv {} $DOEL/instrumentnaam/letters/ \;
 
-echo "rdfind voorbereiden: pdf-documenten zonder letters in de naam in $DOEL/instrumentnaam/letters/tijdstempel
+echo "rdfind voorbereiden: pdf-documenten zonder letters in de naam in $DOEL/instrumentnaam/letters/tijdstempel"
 mkdir -p $DOEL/instrumentnaam/letters/tijdstempel
 find $TMP -type f -iname *.pdf -exec mv {} $DOEL/instrumentnaam/letters/tijdstempel \;
 
 echo "Duplicaten verwijderen..."
-rdfind -makeresultsfile true -deleteduplicates true .
+rdfind -makeresultsfile true -deleteduplicates true $DOEL
 
 # Alles in zelfde dir verzamelen
-find ./ -name '*.pdf' -exec cp {} $DOEL \;
+# find ./ -name '*.pdf' -exec cp {} $DOEL \;
 
 # Naar nieuwe bib gaan
 cd $DOEL
