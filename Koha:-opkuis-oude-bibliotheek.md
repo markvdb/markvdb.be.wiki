@@ -120,9 +120,8 @@ ls *voorp.pdf
 ## Manueel verder opkuisen
 <pre>
 cd 2007
-# Sorteren op aantal pagina's
-maxpaginas=$(pdfaveragesize . | cut -dp -f1 aantalpaginas.txt | sort| uniq)
-for i in {1..$maxpaginas}; do
+# Sorteren: een directory per aantal pagina's
+for i in $(pdfaveragesize . | cut -dp -f1 | sort -n | uniq); do
   mkdir -p ../2007_$i && pdfaveragesize . | grep "$i p" | cut -d\/ -f2| xargs -i mv '{}' ../2007_$i
 done
 </pre>
