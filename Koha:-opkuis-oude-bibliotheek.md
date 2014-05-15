@@ -55,80 +55,85 @@ find $TMP -type f -iname *.pdf -exec mv {} $DOEL/instrumentnaam/letters/tijdstem
 echo "Duplicaten verwijderen..."
 rdfind -makeresultsfile true -deleteduplicates true $DOEL
 
-# Alles in zelfde dir verzamelen
-# find ./ -name '*.pdf' -exec cp {} $DOEL \;
-
 # Naar nieuwe bib gaan
 cd $DOEL
 
+mkdir -p $DOEL/academiebibcode
+mv $DOEL/*.pdf $DOEL/academiebibcode
+mv $DOEL/instrumentnaam/letters/tijdstempel $DOEL/tijdstempel
+mv $DOEL/instrumentnaam/letters $DOEL/letters
+
 echo "Bestandsnamen opkuisen voor het web..."
-# OK alles kleine letters
-# OK spaties vervangen door "_"
-# OK "-" vervangen door "_"
-# TODO letters met accenten (äçéèöü) vervangen door basisletter 
-# TODO andere speciale tekens en leestekens (onder andere */+-=\"'$€ &|.:;,?!°²³) verwijderen
-for f in *.pdf; do
-  file=$(echo $f | tr A-Z a-z | tr ' ' _| tr \' \_|tr \- \_);
-  [ ! -f $file ] && mv "$f" $file;
+for dir in $DOEL/academiebibcode $DOEL/tijdstempel $DOEL/letters $DOEL/instrumentnaam; do
+  # OK alles kleine letters
+  # OK spaties vervangen door "_"
+  # OK "-" vervangen door "_"
+  # TODO letters met accenten (äçéèöü) vervangen door basisletter 
+  # TODO andere speciale tekens en leestekens (onder andere */+-=\"'$€ &|.:;,?!°²³) verwijderen
+  cd $dir
+  for f in *.pdf; do
+    file=$(echo $f | tr A-Z a-z | tr ' ' _| tr \' \_|tr \- \_);
+    [ ! -f $file ] && mv "$f" $file;
+  done
 done
 
 echo "Instrumentmappen aanmaken..."
-for instrument in 'accordeon amv amt blokfluit dwarsfluit euphonium harp klarinet saxofoon slagwerk trompet trombone viool zang cello gitaar harmonium orgel piano '; do
-  mkdir -p $instrument
+for instrument in 'accordeon amv amt blokfluit dwarsfluit euphonium harp klarinet saxofoon slagwerk trompet trombone tuba viool zang cello gitaar harmonium orgel piano '; do
+  mkdir -p $DOEL/instrumentnaam/$instrument
 done
 
-echo "Sorteren op instrument..."
-mv acc* accordeon/
-mv acc-par* accordeon/
-mv amt* amt/
-mv amv* amv/
-mv blf* blokfluit/
-mv bfl* blokfluit/
-mv cel* cello/
-mv dfl* dwarsfluit/
-mv kop-eup* euphonium/
-mv git-par* gitaar/
-mv git* gitaar/
-mv har[0-9]* harp/
-mv har-par* harp/
-mv kla[0-9]* klarinet/
-mv org-par* orgel/
-mv pia* piano/
-mv kop-trp* trompet/
-mv vio-par* viool/
-mv zan-par* zang/
-mv zan* zang/
+echo "Boeken met instrument in titel sorteren op instrument..."
+cd $DOEL/instrumentnaam
+mv *acc* accordeon/
+mv *acc-par* accordeon/
+mv *amt* amt/
+mv *amv* amv/
+mv *blf* blokfluit/
+mv *bfl* blokfluit/
+mv *bratsche* viool/
+mv *cel* cello/
+mv *dfl* dwarsfluit/
+mv *euphon* euphonium/
+mv *kop-eup* euphonium/
+mv *git-par* gitaar/
+mv *git* gitaar/
+mv *har[0-9]* harp/
+mv *har-par* harp/
+mv *kla[0-9]* klarinet/
+mv *org-par* orgel/
+mv *pia* piano/
+mv *kop-trp* trompet/
+mv *vio-par* viool/
+mv *zan-par* zang/
+mv *zan* zang/
 
 mv *accordion* accordeon/
 mv *blokfluit* blokfluit/
 mv *altblo* blokfluit/
 mv *clari* klarinet/
+mv *drum* slagwerk/
 mv *fluit* dwarsfluit/
 mv *flute* dwarsfluit/
-mv *recorder* blokfluit/
-mv *violin* viool/
-mv *trumpet* trompet/
-mv *klavier* piano/
-mv *organ* orgel/
 mv *gitar* gitaar/
 mv *guitar* gitaar/
+mv *keyboard* keyboard/
+mv *klari* klarinet/
+mv *klavier* piano/
+mv *organ* orgel/
+mv *piano* piano/
+mv *recorder* blokfluit/
+mv *sax* saxofoon/
+mv *slag* slagwerk/
+mv *streich* viool/
+mv *trompet* trompet/
+mv *trumpet* trompet/
+mv *tuba* tuba/
 mv *violoncelle* cello/
+mv *violin* viool/
 mv *violon* viool/
 
-# Dwaas, maar het werkt en ik ben moe
-find ./ -maxdepth 1 -iname '[0-9]???_kla*' -exec mv {} klarinet/ \;
-find ./ -maxdepth 1 -iname '[0-9]??_kla*' -exec mv {} klarinet/ \;
-
-find ./ -maxdepth 1 -iname '[0-9]???_pia*' -exec mv {} piano/ \;
-find ./ -maxdepth 1 -iname '[0-9]??_pia*' -exec mv {} piano/ \;
-
-find ./ -maxdepth 1 -iname '[0-9]??_bfl*' -exec mv {} blokfluit/ \;
-find ./ -maxdepth 1 -iname '[0-9]???_bfl*' -exec mv {} blokfluit/ \;
-
-find ./ -maxdepth 1 -iname '[0-9]???_dfl*' -exec mv {} dwarsfluit/ \;
-find ./ -maxdepth 1 -iname '[0-9]??_dfl*' -exec mv {} dwarsfluit/ \;
-
-# Documenten die in stukken getrokken waren terug samenstellen
+cd $DOEL/letters
+echo "Documenten die in stukken getrokken waren terug samenstellen..."
 for i in voorp 2 3 4 5 6 7 8 9; do mv mastering_improvisation_$i.pdf mastering_improvisation_0$i.pdf; done
 pdftk mastering_improvisation* cat output mastering_improvisation.pdf
 rm mastering_improvisation_*
@@ -145,10 +150,10 @@ rm 104_free_play_*.pdf
 # ls *voorp.pdf
 
 # Pdf-documenten met enkel tijdstempel in titel sorteren op aantal pagina's 
-mkdir -p tijdstempel
+cd $DOEL/tijdstempel
 mv 20[0-1][0-9]* tijdstempel/
 cd tijdstempel
 for i in $(pdfaveragesize . | cut -dp -f1 | sort -n | uniq|grep -v TOTAL); do
-  mkdir -p ../aantalpaginas_$i && pdfaveragesize . | grep "$i p" | cut -d\/ -f2| xargs -i mv '{}' ../aantalpaginas_$i
+  mkdir -p aantalpaginas_$i && pdfaveragesize . | grep "$i p" | cut -d\/ -f2| xargs -i mv '{}' ../aantalpaginas_$i
 done
 </pre>
