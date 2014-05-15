@@ -11,3 +11,6 @@ Je krijgt ook een **map met partituren in pdf-formaat**. Deze is onderverdeeld i
  * submap **instrumentnaam**: Deze map bevat pdf-documenten met een instrumentnaam in de titel. Zou vrij gemakkelijk te triëren moeten zijn.
  * submap **letters**: Deze map bevat pdf-documenten met letters in de titel. Dikwijls te linken aan een titel van een document in het rekenblad...
  * submap **tijdstempel**: Deze map bevat pdf-documenten met enkel een tijdstempel in de titel en bevat meer dan 5000 documenten. Ik heb ze opgedeeld in submappen op basis van het aantal pagina's in het pdf-document. De grootste documenten zijn allicht de belangrijkste.
+
+## Wat zou ik graag hebben dat jullie doen?
+TODO Het iTunes-rekenblad aanvullen met de academiebibcodes.
