@@ -13,4 +13,6 @@ Je krijgt ook een **map met partituren in pdf-formaat**. Deze is onderverdeeld i
  * submap **tijdstempel**: Deze map bevat pdf-documenten met enkel een tijdstempel in de titel en bevat meer dan 5000 documenten. Ik heb ze opgedeeld in submappen op basis van het aantal pagina's in het pdf-document. De grootste documenten zijn allicht de belangrijkste.
 
 ## Wat zou ik graag hebben dat jullie doen?
-TODO Het iTunes-rekenblad aanvullen met de academiebibcodes.
+TODO 
+* Het iTunes-rekenblad aanvullen met de documentnamen op basis van academiebibcodes.
+* ...
