@@ -14,5 +14,19 @@ Je krijgt ook een **map met partituren in pdf-formaat**. Deze is onderverdeeld i
 
 ## Wat zou ik graag hebben dat jullie doen?
 TODO 
-* Het iTunes-rekenblad aanvullen met de documentnamen op basis van de submap academiebibcodes.
+* Het rekenblad met iTunes-metadata openen.
+* De stukken afgaan die waarvoor de kolom "academiebibcode" ingevuld is.
+* De het veld academiebibcode aanpassen: kleine letters, "-" vervangen door "_". Voorbeeld: "dfl-sam-par-028" wordt "dfl_sam_par_028".
+* Kijken of het pdf-document met de bijhorende code in de map "academiebibcode" staat.
+* Hoort er één pdf-document bij de academiebibcode? Dan:
+ * de bestandsnaam van het pdf-document aanpassen: kleine letters, "-" vervangen door "_". Voorbeeld: "dfl_sam_par_028.pdf"
+ * het pdf-document 
+* Horen er meerdere pdf-documenten bij de academiebibcode? Dan 
+<pre>
+  dfl-sam-par-028;After Hokusai;;Stukken;Dwarsfluit;Carey Blyton;
+</pre>
+Dit wordt:
+<pre>
+  dfl_sam_par_028;After Hokusai;;Stukken;Dwarsfluit;Carey Blyton;dfl_sam_par_028.pdf
+</pre>
 * ...
