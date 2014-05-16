@@ -20,6 +20,9 @@ cd $TMP
 echo "Alle bestanden die niet pdf zijn verwijderen..."
 find ./ -type f -not -iname *.pdf -delete
 
+echo "Alle verborgen bestanden verwijderen..."
+find ./ -iname "\.*" -exec rm -rf {} \;
+
 echo "Voordehandliggend foutgeparkeerde bestanden verwijderen..."
 cd $TMP
 find $TMP -iname '*puntenlijst*'  -delete
@@ -151,9 +154,11 @@ rm 104_free_play_*.pdf
 
 # Pdf-documenten met enkel tijdstempel in titel sorteren op aantal pagina's 
 cd $DOEL/tijdstempel
-mv 20[0-1][0-9]* tijdstempel/
-cd tijdstempel
+echo "Pdf-documenten met tijdstempel sorteren op aantal bladzijden..."
 for i in $(pdfaveragesize . | cut -dp -f1 | sort -n | uniq|grep -v TOTAL); do
-  mkdir -p aantalpaginas_$i && pdfaveragesize . | grep "$i p" | cut -d\/ -f2| xargs -i mv '{}' ../aantalpaginas_$i
+  echo "Submap aanmaken voor pdf-documenten met $i bladzijden..." 
+  mkdir -p aantalpaginas_$i
+  echo "Alle pdf-documenten met $i bladzijden verplaatsen naar map aantalpaginas_$i"
+  pdfaveragesize . | grep "$i p" | cut -d\/ -f2| xargs -i mv '{}' aantalpaginas_$i/
 done
 </pre>
