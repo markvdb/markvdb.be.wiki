@@ -14,5 +14,5 @@ Je krijgt ook een **map met partituren in pdf-formaat**. Deze is onderverdeeld i
 
 ## Wat zou ik graag hebben dat jullie doen?
 TODO 
-* Het iTunes-rekenblad aanvullen met de documentnamen op basis van academiebibcodes.
+* Het iTunes-rekenblad aanvullen met de documentnamen op basis van de submap academiebibcodes.
 * ...
