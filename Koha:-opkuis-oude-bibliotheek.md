@@ -157,8 +157,8 @@ cd $DOEL/tijdstempel
 echo "Pdf-documenten met tijdstempel sorteren op aantal bladzijden..."
 for i in $(pdfaveragesize . | cut -dp -f1 | sort -n | uniq|grep -v TOTAL); do
   echo "Submap aanmaken voor pdf-documenten met $i bladzijden..." 
-  mkdir -p aantalpaginas_$i
+  mkdir -p $DOEL/aantalpaginas_$i
   echo "Alle pdf-documenten met $i bladzijden verplaatsen naar map aantalpaginas_$i"
-  pdfaveragesize . | grep "$i p" | cut -d\/ -f2| xargs -i mv '{}' aantalpaginas_$i/
+  pdfaveragesize . | grep "$i p" | cut -d\/ -f2| xargs -i mv '{}' $DOEL/aantalpaginas_$i/
 done
 </pre>
