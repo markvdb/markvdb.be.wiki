@@ -1,6 +1,7 @@
 # Voorbereiding
 
 ## DNS-aanpassingen
+* via Luc systeem
 * A bib.kunstacademie.geraardsbergen.be 10.154.5.2 
 * A bib-admin.kunstacademie.geraardsbergen.be intern 10.154.5.2
 
