@@ -57,7 +57,9 @@ Listen 80
 +Listen 8080
 </pre>
 * Apache mod-rewrite inschakelen:
-<pre>a2enmod rewrite</pre>
+<pre>
+cd /etc/apache2/mods-available
+a2enmod rewrite</pre>
 * Nederlandse vertalingen inschakelen:
 <pre>koha-translate -i nl-BE</pre>
 * Standaard apache-pagina uitschakelen (conflict met koha-gebruikerstoepassing): <pre>a2dissite 000-default</pre>
