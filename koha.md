@@ -56,6 +56,21 @@ Listen 80
 
 # Configuratie Koha
 ## Aanmaken
+* Algemene instellingen koha (los van specifieke instance) aanpassen in /etc/koha/koha-sites.conf:
+<pre>
+## Apache virtual hosts creation variables
+#
+# Please note that the URLs are built like this:
+# OPAC:  http://<OPACPREFIX><INSTANCE NAME><OPACSUFFIX><DOMAIN>:<OPACPORT>
+# STAFF: http://<INTRAPREFIX><INSTANCE NAME><INTRASUFFIX><DOMAIN>:<INTRAPORT>
+DOMAIN=".kunstacademie.geraardsbergen.be"
+INTRAPORT="8080"
+INTRAPREFIX=""
+INTRASUFFIX="-admin"
+OPACPORT="80"
+OPACPREFIX=""
+OPACSUFFIX=""
+</pre> 
 * Een koha-instance aanmaken: <pre>koha-create --create-db gbergen</pre>
 * De gebruikersnaam voor gebruiker koha_gbergen is te vinden in autogegenereerde <pre>/etc/koha/sites/gbergen/koha-conf.xml</pre>:
 <pre>grep -A1 user /etc/koha/sites/gbergen/koha-conf.xml</pre>
