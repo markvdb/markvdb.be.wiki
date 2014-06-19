@@ -111,6 +111,18 @@ OPACSUFFIX=""
 * Import gewijzigde ods.
 * De componist rechtstreeks invoeren is standaard niet mogelijk. "Home"-> "Administration"-> "System preferences"-> "Authorities preferences"-> BiblioAddsAuthorities op "allow" zetten.
 
+# Partituren overpompen
+* manuele triage op oude academiebibcode door Reinoud aan balie (10.154.5.22).
+* Apache-config aanpassen in /etc/apache2/sites-enabled/bib.conf :
+<pre><VirtualHost *:80>
+
+   Alias /media /var/www/partituren/koha
+</pre>
+* rsyncen naar bibserver (in screen-sessie!):
+<pre>
+rsync -avz balie@10.154.5.22:/Users/balie/reinoud_koha/koha /var/www/partituren
+</pre>
+
 # TODO
 * via Annemie: communicatie over nieuwe bib naar leerkrachten
   * investering: geld (nieuwe server), tijd
