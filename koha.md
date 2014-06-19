@@ -1,5 +1,9 @@
 # Voorbereiding
 
+## DNS-aanpassingen
+* A bib.kunstacademie.geraardsbergen.be 10.154.5.2 
+* A bib-admin.kunstacademie.geraardsbergen.be intern 10.154.5.2
+
 ## Bibliotheekstandaard
 * Vlaanderen gebruikt marc21 in plaats van unimarc. Zie http://www.bibnet.be/portaal/Bibnet/Open-Vlacc/Open_Vlacc .
 
