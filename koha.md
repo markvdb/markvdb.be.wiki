@@ -61,7 +61,7 @@ Listen 80
 <pre>koha-translate -i nl-BE</pre>
 * Standaard apache-pagina uitschakelen (conflict met koha-gebruikerstoepassing): <pre>a2dissite 000-default</pre>
 * Apache herladen: <pre>/etc/init.d/apache2 reload</pre>
-* De beheertoepassing is nu beschikbaar op http://bib.kunstacademie.geraardsbergen.be:8080 , de gebruikerstoepassing op http://bib.kunstacademie.geraardsbergen.be .
+* De beheertoepassing is nu beschikbaar op http://bib-admin.kunstacademie.geraardsbergen.be , de gebruikerstoepassing op http://bib.kunstacademie.geraardsbergen.be .
 
 # Configuratie Koha
 ## Aanmaken
@@ -83,13 +83,13 @@ OPACSUFFIX=""
 * Een koha-instance aanmaken: <pre>koha-create --create-db gbergen</pre>
 * De gebruikersnaam voor gebruiker koha_gbergen is te vinden in autogegenereerde <pre>/etc/koha/sites/gbergen/koha-conf.xml</pre>:
 <pre>grep -A1 user /etc/koha/sites/gbergen/koha-conf.xml</pre>
-* Aanmelden op http://bib.kunstacademie.geraardsbergen.be:8080 .
+* Aanmelden op http://bib-admin.kunstacademie.geraardsbergen.be .
 * Taal instellen op nl-BE.
 * Marc flavor instellen op marc21.
 * Standaard marc21-instellingen.
 
 ## Geconverteerde bib importeren in koha
-* "Home" -> "Tools" -> "Stage MARC records for import" http://bib.kunstacademie.geraardsbergen.be:8080/cgi-bin/koha/tools/stage-marc-import.pl
+* "Home" -> "Tools" -> "Stage MARC records for import" http://bib-admin.kunstacademie.geraardsbergen.be/cgi-bin/koha/tools/stage-marc-import.pl
 * "Staged MARC record management"-> importeren met standaard instellingen
 
 ## Aanpassingen taal
