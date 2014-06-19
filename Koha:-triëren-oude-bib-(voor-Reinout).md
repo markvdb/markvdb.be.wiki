@@ -36,3 +36,13 @@ Dit wordt:
 /koha/dfl_sam_par_028/dfl_sam_par_028a.pdf
 /koha/dfl_sam_par_028/dfl_sam_par_028b.pdf
 </pre>
+
+### STAP 2
+Je krijgt van mij een bijgewerkt rekenblad met iTunes-metadata. De bedoeling is nu dit te sorteren per instrument.
+* Het rekenblad met de iTunes-metadata openen. Onderaan starten bij de eerste rij waar geen academiebibcode aangegeven staat.
+* Staat er geen instrument aangegeven? Open dan iTunes. Zoek deze rij op aan de hand van de gegevens die er wel instaan (titel, componist, ...).
+* Open het bijhorend pdf-bestand vanuit iTunes. Krijg je het niet open, vul dan academiebibcode "rot" in.
+* Kijk in het pdf-bestand voor welk instrument het is, en welke academiebibcode er bijhoort.
+* Vind je geen academiebibcode, vul dan academiebibcode aan als "geen".
+* Vul het rekenblad aan met academiebibcode en het instrument. Is er geen instrument(groep)? vul dan "nvt" in bij instrument.
+* Sla het document op bij de andere partituren in de map "/Users/balie/koha_reinoud/koha/koha" met als naam de academiebibcode.pdf. Voorbeeld "git_par_029.pdf".
