@@ -38,6 +38,11 @@ apt-get install libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusi
 * /etc/resolv.conf 8.8.8.8
 * productie: http://bib.kunstacademie.geraardsbergen.be (enkel intern beschikbaar!)
 
+## Productiemachine
+* minimale Debian 7.5-installatie
+* <pre>apt-get install vim-scripts</pre>
+* <pre>/etc/vim/vimrc</pre> <pre>syntax on</pre>
+
 ## Koha zelf
 * Koha-pakketten en benodigdheden installeren: <pre>apt-get install koha-common mysql-server</pre>
 * Apache ook laten luisteren op poort 8080.
