@@ -28,9 +28,10 @@ apt-get install libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusi
 </pre>
 
 ## Csv naar marc21-indeling converteren
+* <pre>root@bib:~/koha-migration-toolbox/old3/migration/Generic/csvtomarc.pl</pre>
 * Om te zetten hoofdingen: code (090_n), titel (245_a), componist (100_a), instrument(382_a), graad (521_2_a), type (500_a).
 * TODO: toevoegen ISBN (020_a), ISMN (024_a), uitgeversnummer (028_a), uitgever (260b)  
-<pre>./csvtomarc.pl --input=/root/metadata_itunes_geraardsbergen.csv --output=/root/bib_gbergen.marc --mapping='titel=marc:245_a' --mapping='componist=marc:100_a?' --mapping='code=marc:090_n?' --mapping='instrument=marc:382_a?' --mapping='graad=marc:521_a?' --mapping='type=marc:500_a?' --mapping='url=marc:856_u?' --kohaconf=/etc/koha/sites/gbergen/koha-conf.xml --kohalibs=/usr/share/koha/lib --fieldsep=';'p --format=usmarc
+<pre>./csvtomarc.pl --input=/root/metadata_itunes_geraardsbergen.csv --output=/root/bib_gbergen.marc --mapping='titel=marc:245_a' --mapping='componist=marc:100_a?' --mapping='code=marc:090_n?' --mapping='instrument=marc:382_a?' --mapping='graad=marc:521_a?' --mapping='type=marc:500_a?' --mapping='url=marc:856_u?' --kohaconf=/etc/koha/sites/gbergen/koha-conf.xml --kohalibs=/usr/share/koha/lib --fieldsep=';' --format=usmarc
 </pre>
 * Volledige url toevoegen aan academiebibcode in url-veld:
 <pre>sed -e 's/\(.*,\)\(.*$\)/\1http:\/\/bib.kunstacademie.geraardsbergen.be\/media\/\2.pdf/g' <bestandsnaam></pre>
