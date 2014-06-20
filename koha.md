@@ -17,7 +17,7 @@
 
 ## Conversiegereedschap installeren
 * **Dit moet op een machine met KOHA geïnstalleerd gebeuren!**
-* https://gitorious.org/koha-migration-toolbox
+* <pre>git clone https://git.gitorious.org/koha-toolbox/koha-migration-toolbox.git</pre>
 * pakket maken voor Encoding/FixLatin.pm
 <pre>apt-get install dh-make-perl
 dh-make-perl --build --cpan Encoding::FixLatin
