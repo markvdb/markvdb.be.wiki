@@ -125,6 +125,12 @@ OPACSUFFIX=""
 rsync -avz balie@10.154.5.22:/Users/balie/reinoud_koha/koha /var/www/partituren
 </pre>
 
+# Overzichtsblad per partituur maken
+Soms heeft een partituur verschillende partijen in aparte documenten. Soms hoort er een begeleiding bij, ...
+
+Eerste aanzet:
+<pre>for f in $(ls -f1); do touch ${f%.*}.html; done</pre>
+
 # TODO
 * via Annemie: communicatie over nieuwe bib naar leerkrachten
   * investering: geld (nieuwe server), tijd
