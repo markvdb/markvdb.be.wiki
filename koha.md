@@ -33,7 +33,7 @@ apt-get install libtext-csv-xs-perl libmarc-record-perl libmarc-xml-perl libbusi
 <pre>./csvtomarc.pl --input=/root/metadata_itunes_geraardsbergen.csv --output=/root/bib_gbergen.marc --mapping='titel=marc:245_a' --mapping='componist=marc:100_a?' --mapping='code=marc:090_n?' --mapping='instrument=marc:382_a?' --mapping='graad=marc:521_a?' --mapping='type=marc:500_a?' --mapping='url=marc:856_u?' --kohaconf=/etc/koha/sites/gbergen/koha-conf.xml --kohalibs=/usr/share/koha/lib --fieldsep=';'p --format=usmarc
 </pre>
 * Volledige url toevoegen aan academiebibcode in url-veld:
-<pre>sed -e 's/\(.*;\)\(\)/\1http\:\/\/bib.kunstacademie.geraardsbergen.be\/media\/\2/g' <bestandsnaam></pre>
+<pre>sed -e 's/\(.*,\)\(.*$\)/\1http:\/\/bib.kunstacademie.geraardsbergen.be\/media\/\2.pdf/g' <bestandsnaam></pre>
 
 
 # Installatie
