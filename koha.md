@@ -98,6 +98,8 @@ OPACSUFFIX=""
 ## Geconverteerde bib importeren in koha
 * "Home" -> "Tools" -> "Stage MARC records for import" http://bib-admin.kunstacademie.geraardsbergen.be/cgi-bin/koha/tools/stage-marc-import.pl
 * "Staged MARC record management"-> importeren met standaard instellingen
+* Zoekinfo herindexeren:
+<pre>time koha-rebuild-zebra -v --full $(/usr/sbin/koha-list)</pre>
 
 ## Aanpassingen taal
 * "Home"-> "Administration"-> "System preferences"->"I18N/L10N":
