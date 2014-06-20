@@ -125,7 +125,7 @@ OPACSUFFIX=""
 </pre>
 * rsyncen naar bibserver (in screen-sessie!):
 <pre>
-rsync -avz balie@10.154.5.22:/Users/balie/reinoud_koha/koha /var/www/partituren
+rsync -avz balie@10.154.5.22:/Users/balie/koha_reinoud/koha/koha /var/www/partituren
 </pre>
 
 # Overzichtsblad per partituur maken
