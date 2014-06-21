@@ -101,10 +101,11 @@ OPACSUFFIX=""
 * Zoekinfo herindexeren:
 <pre>time koha-rebuild-zebra -v --full $(/usr/sbin/koha-list)</pre>
 
-## Aanpassingen taal
+## Aanpassingen taal en andere
 * "Home"-> "Administration"-> "System preferences"->"I18N/L10N":
  * maandag als eerste dag van de week instellen
  * language en opaclanguages: nl-be aanzetten
+* "Tagsinputonlist" aanzetten.
 
 ## Enkel de nodige velden voor beheerders overhouden
 * "Home"-> "Administration"-> "MARC frameworks"
