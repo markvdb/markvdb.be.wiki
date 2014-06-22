@@ -131,7 +131,9 @@ OPACSUFFIX=""
 <pre>
 rsync -avz balie@10.154.5.22:/Users/balie/koha_reinoud/koha/koha /var/www/partituren
 </pre>
-* Voorsmaakjes maken: <pre>/usr/bin/pdf2jpgthumb</pre>
+
+# Voorsmaakjes maken
+* Bestand `/usr/bin/pdf2jpgthumb` aanmaken:
 <pre>
 #! /bin/bash
 for infile in "$@"; do
@@ -139,10 +141,15 @@ for infile in "$@"; do
   gs -q -o $(basename "${infile}" .pdf).jpg  -sDEVICE=jpeg -dFirstPage=1 -dLastPage=1 "${infile}"
 done
 </pre>
-* Lijst met paren biblionumber, bestandsnaam voorsmaakje maken (MySQL):
+* Uitvoerbaar maken: `chmod a+x /usr/bin/pdf2jpgthumb` .
+* Voorsmaakjes aanmaken: `cd /var/www/partituren/koha && pdf2jpgthumb`
+* Aparte dir voor voorsmaakjes aanmaken: `mkdir -p coverimages`.
+* Voorsmaakjes verhuizen: `mv *.jpg coverimages`.
+* Nieuw rapport met paren biblionumber, bestandsnaam voorsmaakje aanmaken: Admin -> Reports -> Guided reports -> Create from SQL http://bib-admin.kunstacademie.geraardsbergen.be/cgi-bin/koha/reports/guided_reports.pl?phase=Create%20report%20from%20SQL
 <pre>
 SELECT biblionumber, concat(ExtractValue(marcxml,'//datafield[@tag="090"]/*'),".jpg") AS ITEM FROM biblioitems;
 </pre>
+* Voorsmaakjes zichtbaar maken in admin- en gebruikersmodus: Administration -> System Preferences -> Enhanced Content Preferences -> LocalCoverImages , OPACLocalCoverImages -> "Display"
 
 # Overzichtsblad per partituur maken
 Soms heeft een partituur verschillende partijen in aparte documenten. Soms hoort er een begeleiding bij, ...
@@ -167,43 +174,17 @@ Eerste aanzet:
 * Mark:
  * bestaande sets partituren (laten?) vergelijken (md5? handmatig?)
  * workflow: hoe partituren toevoegen?
- * opleiding Veerle en/of Sylvia
- * editor-interface voor Veerle/Sylvia
- * cover images:
-  * http://manual.koha-community.org/3.14/en/catalogtools.html#uploadlocalimages
-  * http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=1633
-  * "Home"-> "Administration"->"System preferences"-> "Enhanced content preferences"
-  * paxed: > if the cover images are in a predictable URL, you could just add the image url in the xslt. just copy the stock xslt, and set the syspref to use your own version of it.
-  * jcamins: > That's way more complicated than just using the built-in cover image feature. There's an option to upload a zip file with all your cover images and an index. You'll have to do it in several batches because the maximum upload size is probably 5mb, but that shouldn't be too bad. I don't remember the exact format for the cover image index. It should be in the manual.
-  * <pre>
-add a patron with admin access
-create a csv profile with biblio.number and 090n
-create a list with all media in it
-export this list
-set my apache max file upload size to a really high number
-auto create first page thumbnails of all pdf documents in the catalog 
-add some .jpg extension to the 090n field in the csv list exported from koha
-zip this list together with the auto generated image files and upload a batch of cover images into koha                     
-</pre>  
- * apache-configuratie voor pdf-directory: http://koha.1045719.n5.nabble.com/URI-field-link-options-td3056466.html
-
+ * opleiding Sylvia
+ * editor-interface voor Sylvia
 
 # Documentatie
 * https://gitorious.org/koha-migration-toolbox : gereedschap voor converteren van csv naar koha
 * http://www.loc.gov/marc/bibliographic/ en http://oclc.org/bibformats/en/0xx.html : de marc-structuur uitgelegd
-* http://manual.koha-community.org/3.14/en
+* http://manual.koha-community.org/3.16/en
 * http://www.pakban.net/koha/tut/newbie.html
 * irc.oftc.net #koha vriendelijke gebruikers: cait, jcamins, gmcharlt, talljoy, ...
 
 # Varia
-## Bib leegmaken
-<pre>mysql -u root -p
-mysql> use koha_gbergen;
-mysql> delete from biblio;
-mysql> delete from biblioitems;
-mysql> delete from items;
-</pre>
-
 ## Item types
 * "Home" -> "koha administration" -> "item types" -> new item type "bladmuziek"
  *  OPGELET: in summary-veld: <pre><a href="[856u]">pdf</a></pre>
