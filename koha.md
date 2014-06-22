@@ -141,7 +141,7 @@ done
 </pre>
 * Lijst met paren biblionumber, academiebibcode maken (MySQL):
 <pre>
-SELECT biblionumber, ExtractValue(marcxml,'//datafield[@tag="090"]/*') AS ITEM FROM biblioitems;
+SELECT biblionumber, concat(ExtractValue(marcxml,'//datafield[@tag="090"]/*'),".jpg") AS ITEM FROM biblioitems;
 </pre>
 
 # Overzichtsblad per partituur maken
