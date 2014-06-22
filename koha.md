@@ -151,7 +151,9 @@ SELECT biblionumber, concat(ExtractValue(marcxml,'//datafield[@tag="090"]/*'),".
 </pre>
 * Rapport genereren: [Admin -> Reports -> Guided reports wizard ->  Use saved](http://bib-admin.kunstacademie.geraardsbergen.be/cgi-bin/koha/reports/guided_reports.pl?phase=Use%20saved)
 * Download the report -> Tab separated text.
-* Bovenste lijn rapport verwijderen, hernoemen tot datalink.txt.
+* Bovenste lijn rapport verwijderen, hernoemen tot datalink.txt en in map coverimages zetten.
+* Map coverimages comprimeren tot zip-document: `cd coverimages && zip covers.zip *`
+* Covers downloaden: `scp bib:/var/partituren/koha/coverimages/covers.zip /tmp`
 * Batch-upload van cover images: [Admin -> Tools -> Catalog -> Upload cover image](http://bib-admin.kunstacademie.geraardsbergen.be/cgi-bin/koha/tools/upload-cover-image.pl)
 * Voorsmaakjes zichtbaar maken in admin- en gebruikersmodus: Administration -> System Preferences -> Enhanced Content Preferences -> LocalCoverImages , OPACLocalCoverImages -> "Display"
 
