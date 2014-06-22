@@ -131,6 +131,14 @@ OPACSUFFIX=""
 <pre>
 rsync -avz balie@10.154.5.22:/Users/balie/koha_reinoud/koha/koha /var/www/partituren
 </pre>
+* Voorsmaakjes maken: <pre>/usr/bin/pdf2jpgthumb</pre>
+<pre>
+#! /bin/bash
+for infile in "$@"; do
+  echo $infile
+  gs -q -o $(basename "${infile}" .pdf).jpg  -sDEVICE=jpeg -dFirstPage=1 -dLastPage=1 "${infile}"
+done
+</pre>
 
 # Overzichtsblad per partituur maken
 Soms heeft een partituur verschillende partijen in aparte documenten. Soms hoort er een begeleiding bij, ...
