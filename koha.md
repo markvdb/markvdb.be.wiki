@@ -164,21 +164,21 @@ Eerste aanzet:
 <pre>for f in $(ls -f1); do touch ${f%.*}.html; done</pre>
 
 # TODO
+* gitaar: partituren 055, 135, 141, 146, 160, 161, 162, 172 bijwerken
 * via Annemie: communicatie over nieuwe bib naar leerkrachten
   * investering: geld (nieuwe server), tijd
   * betrouwbaar: Mark staat erachter, het verdwijnt niet
   * vraag tot feedback: commentaren leveren rechtstreeks bij stukken die nog niet OK zijn (dubbels, foute pdf, inconsistenties in de titel, ...)
-  * voorlopig nog minimaal (nog geen voorpagina's, ...)
-* Sylvia:
+  * voorlopig nog minimaal
+
+* Reinoud:
  * opkuis inconsistenties: slecht geconverteerde tekens, dubbels, ontbrekend instrument, ...
- * url's pdf (856u) toevoegen (csv-lijst)
  * feedback van gebruikers verwerken
   * email
   * "Home"-> "Tools" -> "Comments"-> commentaren van gebruikers verwerken
- * toevoegen ISMN-nummers voor boeken die er een hebben
+ * (toekomst) toevoegen ISMN-nummers voor boeken die er een hebben
 
 * Mark:
- * bestaande sets partituren (laten?) vergelijken (md5? handmatig?)
  * workflow: hoe partituren toevoegen?
  * opleiding Sylvia
  * editor-interface voor Sylvia
