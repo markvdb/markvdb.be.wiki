@@ -139,6 +139,10 @@ for infile in "$@"; do
   gs -q -o $(basename "${infile}" .pdf).jpg  -sDEVICE=jpeg -dFirstPage=1 -dLastPage=1 "${infile}"
 done
 </pre>
+* Lijst met paren biblionumber, academiebibcode maken (MySQL):
+<pre>
+SELECT biblionumber, ExtractValue(marcxml,'//datafield[@tag="090"]/*') AS ITEM FROM biblioitems;
+</pre>
 
 # Overzichtsblad per partituur maken
 Soms heeft een partituur verschillende partijen in aparte documenten. Soms hoort er een begeleiding bij, ...
