@@ -145,10 +145,14 @@ done
 * Voorsmaakjes aanmaken: `cd /var/www/partituren/koha && pdf2jpgthumb`
 * Aparte dir voor voorsmaakjes aanmaken: `mkdir -p coverimages`.
 * Voorsmaakjes verhuizen: `mv *.jpg coverimages`.
-* Nieuw rapport met paren biblionumber, bestandsnaam voorsmaakje aanmaken: Admin -> Reports -> Guided reports -> Create from SQL http://bib-admin.kunstacademie.geraardsbergen.be/cgi-bin/koha/reports/guided_reports.pl?phase=Create%20report%20from%20SQL
+* Nieuw rapport met paren biblionumber, bestandsnaam voorsmaakje aanmaken: [Admin -> Reports -> Guided reports -> Create from SQL](http://bib-admin.kunstacademie.geraardsbergen.be/cgi-bin/koha/reports/guided_reports.pl?phase=Create%20report%20from%20SQL)
 <pre>
 SELECT biblionumber, concat(ExtractValue(marcxml,'//datafield[@tag="090"]/*'),".jpg") AS ITEM FROM biblioitems;
 </pre>
+* Rapport genereren: [Admin -> Reports -> Guided reports wizard ->  Use saved](http://bib-admin.kunstacademie.geraardsbergen.be/cgi-bin/koha/reports/guided_reports.pl?phase=Use%20saved)
+* Download the report -> Tab separated text.
+* Bovenste lijn rapport verwijderen, hernoemen tot datalink.txt.
+* Batch-upload van cover images: [Admin -> Tools -> Catalog -> Upload cover image](http://bib-admin.kunstacademie.geraardsbergen.be/cgi-bin/koha/tools/upload-cover-image.pl)
 * Voorsmaakjes zichtbaar maken in admin- en gebruikersmodus: Administration -> System Preferences -> Enhanced Content Preferences -> LocalCoverImages , OPACLocalCoverImages -> "Display"
 
 # Overzichtsblad per partituur maken
