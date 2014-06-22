@@ -94,6 +94,15 @@ OPACSUFFIX=""
 * Taal instellen op nl-BE.
 * Marc flavor instellen op marc21.
 * Standaard marc21-instellingen.
+* Admin -> More-> Administration -> Global System Preferences -> OPAC:
+ * LibraryName "Kunstacademie Geraardsbergen"
+ * OpacKohaUrl -> Don't show
+ * OpacNav -> leegmaken
+ * OpacNavBottom -> leegmaken
+ * OpacShowUnusedAuthorities -> Don't show
+ * OpacAuthorities -> Don't allow
+ * opacsmallimage -> bib.kunstacademie.geraardsbergen.be/media/leeg.png
+ * LocalCoverImages, OPACLocalCoverImages -> Display
 
 ## Geconverteerde bib importeren in koha
 * "Home" -> "Tools" -> "Stage MARC records for import" http://bib-admin.kunstacademie.geraardsbergen.be/cgi-bin/koha/tools/stage-marc-import.pl
