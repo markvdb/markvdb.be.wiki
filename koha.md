@@ -139,7 +139,7 @@ for infile in "$@"; do
   gs -q -o $(basename "${infile}" .pdf).jpg  -sDEVICE=jpeg -dFirstPage=1 -dLastPage=1 "${infile}"
 done
 </pre>
-* Lijst met paren biblionumber, academiebibcode maken (MySQL):
+* Lijst met paren biblionumber, bestandsnaam voorsmaakje maken (MySQL):
 <pre>
 SELECT biblionumber, concat(ExtractValue(marcxml,'//datafield[@tag="090"]/*'),".jpg") AS ITEM FROM biblioitems;
 </pre>
