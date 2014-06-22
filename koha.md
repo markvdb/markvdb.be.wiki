@@ -162,7 +162,17 @@ Eerste aanzet:
   * http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=1633
   * "Home"-> "Administration"->"System preferences"-> "Enhanced content preferences"
   * paxed: > if the cover images are in a predictable URL, you could just add the image url in the xslt. just copy the stock xslt, and set the syspref to use your own version of it.
-  * jcamins: > That's way more complicated than just using the built-in cover image feature. There's an option to upload a zip file with all your cover images and an index. You'll have to do it in several batches because the maximum upload size is probably 5mb, but that shouldn't be too bad. I don't remember the exact format for the cover image index. It should be in the manual.  
+  * jcamins: > That's way more complicated than just using the built-in cover image feature. There's an option to upload a zip file with all your cover images and an index. You'll have to do it in several batches because the maximum upload size is probably 5mb, but that shouldn't be too bad. I don't remember the exact format for the cover image index. It should be in the manual.
+  * <pre>
+add a patron with admin access
+create a csv profile with biblio.number and 090n
+create a list with all media in it
+export this list
+set my apache max file upload size to a really high number
+auto create first page thumbnails of all pdf documents in the catalog 
+add some .jpg extension to the 090n field in the csv list exported from koha
+zip this list together with the auto generated image files and upload a batch of cover images into koha                     
+</pre>  
  * apache-configuratie voor pdf-directory: http://koha.1045719.n5.nabble.com/URI-field-link-options-td3056466.html
 
 
