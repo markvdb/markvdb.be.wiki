@@ -19,6 +19,7 @@ bit for the hole in the equipment bay wall).
 * 6" or 8" ducting, elbow connectors, panel connectors.
 * air-assist pump (suggest Airbrush compressor)
 * sturdy/heavy table (we should add instructions for building one yourself - it's easy!)
+* (optional) rubber floor decoupling mat 1800x1200x20mm (for sound dampening)
 
 ## tools to help safely operate the lasersaur
 * (optional, not really needed) laser safety glasses
