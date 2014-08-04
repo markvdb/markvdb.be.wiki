@@ -43,3 +43,7 @@ bit for the hole in the equipment bay wall).
 a sheet of plywood when we're laser-cutting cloth or paper to avoid it
 getting sucked into the vent system or popping up and sticking to the
 cutting head)
+
+## Various links
+* Steve Baker speaking about his lasersaur:
+https://d2pq0u4uni88oo.cloudfront.net/assets/002/059/061/9ce0d37938ea5e621cb916338f60b4b2_webm.webm
