@@ -44,6 +44,8 @@
 * http://www.valoda.lv/Papildus_Materiali/eapmaciba2/00/01.htm
 * http://ss.lv
 * http://salidzini.lv
+* bicycle paths and roads - http://www.skyscrapercity.com/showthread.php?p=116510428
+* funcrional cycling in Riga - http://divritenis.lv
 
 ## Flying
 * http://matrix.itasoftware.com
