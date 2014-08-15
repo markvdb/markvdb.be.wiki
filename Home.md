@@ -49,6 +49,7 @@
 * Tom Kokins advises the city council:
   * http://fineyoungurbanists.tumblr.com/we
   * http://www.baltictimes.com/news/articles/33189/#.U-3p2K7X3Hp
+  * https://twitter.com/TKokins
 
 ## Flying
 * http://matrix.itasoftware.com
