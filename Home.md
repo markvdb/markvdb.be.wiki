@@ -52,6 +52,8 @@
   * https://twitter.com/TKokins
   * http://vimeo.com/64073646
   * http://www.veloriga.lv/?ct=velo_satiksme&fu=read&id=1914
+  * http://www.scribd.com/doc/176817276/Social-Entrepreneurship-Forum-in-Riga-2013
+  * http://www.florence-expo.com/show/project.asp?idut=370
 
 ## Flying
 * http://matrix.itasoftware.com
