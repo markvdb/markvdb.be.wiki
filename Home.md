@@ -45,7 +45,10 @@
 * http://ss.lv
 * http://salidzini.lv
 * bicycle paths and roads - http://www.skyscrapercity.com/showthread.php?p=116510428
-* funcrional cycling in Riga - http://divritenis.lv
+* funcrional cycling in Riga - http://divritenis.lv (Maruta)
+* Tom Kokins advises the city council:
+  * http://fineyoungurbanists.tumblr.com/we
+  * http://www.baltictimes.com/news/articles/33189/#.U-3p2K7X3Hp
 
 ## Flying
 * http://matrix.itasoftware.com
