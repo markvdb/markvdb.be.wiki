@@ -50,6 +50,8 @@
   * http://fineyoungurbanists.tumblr.com/we
   * http://www.baltictimes.com/news/articles/33189/#.U-3p2K7X3Hp
   * https://twitter.com/TKokins
+  * http://vimeo.com/64073646
+  * http://www.veloriga.lv/?ct=velo_satiksme&fu=read&id=1914
 
 ## Flying
 * http://matrix.itasoftware.com
