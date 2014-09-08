@@ -1,7 +1,7 @@
 ## Economy
 * http://en.wikipedia.org/wiki/Small_Is_Beautiful
 * http://www.mrmoneymustache.com/
-* low cost airline jackets: rufus roo, scotte vest, jaktogo
+* "If work is to become play, then tools must become toys.", Lee Felsenstein.
 
 ## Psychology
 * http://en.wikipedia.org/wiki/Status_quo_bias
