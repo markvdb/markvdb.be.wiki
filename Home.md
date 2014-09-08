@@ -39,6 +39,7 @@
 * http://embeddedcomputer.nl
 * http://www.luxnote-hannover.de
 * http://cloudatcost.com/
+* http://www.allaboutcircuits.com/
 
 ## Riga
 * http://www.valoda.lv/Papildus_Materiali/eapmaciba2/00/01.htm
