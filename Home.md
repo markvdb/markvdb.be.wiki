@@ -2,6 +2,7 @@
 * http://en.wikipedia.org/wiki/Small_Is_Beautiful
 * http://www.mrmoneymustache.com/
 * "If work is to become play, then tools must become toys.", Lee Felsenstein.
+* http://startupclass.samaltman.com/ - YC CEO startup class at Stanford
 
 ## Psychology
 * http://en.wikipedia.org/wiki/Status_quo_bias
@@ -65,3 +66,4 @@
 * http://zulko.github.io/blog/2014/02/12/transcribing-piano-rolls
 * http://www.ctlab.org/documents/How%20Complex%20Systems%20Fail.pdf
 * http://www.shareable.net/blog/is-cuba-the-first-large-scale-maker-society
+* http://ecorner.stanford.edu/podcasts.html - Stanford university podcasts - especially http://ecorner.stanford.edu/authorMaterialInfo.html?mid=1573
