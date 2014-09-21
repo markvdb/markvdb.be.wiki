@@ -6,6 +6,7 @@ http://nautil.us - science magazine
 * http://www.mrmoneymustache.com/
 * "If work is to become play, then tools must become toys.", Lee Felsenstein.
 * http://startupclass.samaltman.com/ - YC CEO startup class at Stanford
+* http://www.entrepreneurship.org/Founders-School.aspx - Kauffman foundation videos
 
 ## Psychology
 * http://en.wikipedia.org/wiki/Status_quo_bias
