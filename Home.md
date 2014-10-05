@@ -31,6 +31,7 @@ http://nautil.us - science magazine
 * http://www.toad.com/gnu/clifs-shade-structure.html cheap quick fast temporary shelter (to keep straw bales dry, ...)
 * fire proofing straw bales quickly with borax http://greenbuilder.com/GSBNarchives/msg03053.html
 * straw bales: lime render sufficient, optional rain screen carfrae.com/downloads/files/Rainscreen.pdf
+* http://thelaststraw.org/finishing-bale-walls-with-siding/
 ## [[Media]]
 
 ## [[Music]]
