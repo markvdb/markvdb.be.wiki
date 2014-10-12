@@ -8,6 +8,7 @@ http://nautil.us - science magazine
 * http://startupclass.samaltman.com/ - YC CEO startup class at Stanford
 * http://www.entrepreneurship.org/Founders-School.aspx - Kauffman foundation videos
 * https://www.jacobinmag.com - US socialist left magazine
+* http://www.morningstar.be/be/news/58159/cursus-portefeuillebeheer.aspx - Cursus portefeuillebeheer (NL)
 
 ## Psychology
 * http://en.wikipedia.org/wiki/Status_quo_bias
