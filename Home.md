@@ -33,6 +33,9 @@ http://nautil.us - science magazine
 * fire proofing straw bales quickly with borax http://greenbuilder.com/GSBNarchives/msg03053.html
 * straw bales: lime render sufficient, optional rain screen carfrae.com/downloads/files/Rainscreen.pdf
 * http://thelaststraw.org/finishing-bale-walls-with-siding/
+* foamglas floor insulation
+* http://thatroundhouse.info - Tony Wrench about roundwood construction
+
 ## [[Media]]
 
 ## [[Music]]
