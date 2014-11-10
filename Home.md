@@ -74,6 +74,7 @@ http://nautil.us - science magazine
 ## Flying
 * http://matrix.itasoftware.com
 * http://quicktrip.com
+* How to book using matrix airfare codes - http://maphappy.org/2013/10/book-google-ita-matrix-flights-using-hipmunk/
 
 ## Various
 * http://zulko.github.io/blog/2014/02/12/transcribing-piano-rolls
