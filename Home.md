@@ -54,11 +54,13 @@ http://nautil.us - science magazine
 * http://www.allaboutcircuits.com/
 
 ## Riga
+* news in English: http://bnn-news.com http://baltictimes.com
+* news in Latvian: http://diena.lv
 * http://www.valoda.lv/Papildus_Materiali/eapmaciba2/00/01.htm
 * http://ss.lv
 * http://salidzini.lv
 * bicycle paths and roads - http://www.skyscrapercity.com/showthread.php?p=116510428
-* funcrional cycling in Riga - http://divritenis.lv (Maruta)
+* functional cycling in Riga - http://divritenis.lv (Maruta)
 * Tom Kokins advises the city council:
   * http://fineyoungurbanists.tumblr.com/we
   * http://www.baltictimes.com/news/articles/33189/#.U-3p2K7X3Hp
