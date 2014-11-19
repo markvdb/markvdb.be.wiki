@@ -1,5 +1,5 @@
-* Debian Jessie
-* audacity flashplugin-nonfree gstreamer0.10-plugins-ugly gtick libdvdread4 musescore playitslowly 
+* Debian Jessie, gnome desktop, ssh server, print server
+* adblock-plus audacity chromium flashplugin-nonfree gstreamer0.10-plugins-ugly gtick libdvdread4 musescore playitslowly solfege sound-juicer tinyeartrainer
 * startpagina: online metronoom (=recycleerbaar in andere academie)
 * autologin (op vraag van directie): System->Administration->Login Window -> "security"-tab, aanvinken
 * codecs:
