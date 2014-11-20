@@ -1,3 +1,6 @@
+## Philosophy
+* https://en.wikipedia.org/wiki/John_Rawls#The_Original_Position - John Rawls, the original position 
+
 ## Science
 http://nautil.us - science magazine
 
