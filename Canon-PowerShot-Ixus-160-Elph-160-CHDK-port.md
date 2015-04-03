@@ -20,4 +20,8 @@ Now we dump the camera firmware.
 
 ## Set up build environment
 
+### Some prerequisites
 <pre>apt-get install build-essential ed gcc make subversion subversion-tools termcap-dev texinfo</pre>
+
+### Build the cross compiler env
+http://pastebin.com/hvG5nkQj
