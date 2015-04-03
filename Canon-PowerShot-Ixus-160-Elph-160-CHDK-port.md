@@ -27,3 +27,9 @@ Now we dump the camera firmware.
 <pre>mkdir ~mark/crosscompiler</pre>
 Get the raw file from http://pastebin.com/hvG5nkQj (raw-> select all -> copy into build_chain.sh)
 <pre>./build_chain.sh /home/mark/crosscompiler arm-elf</pre>
+
+### Test firmware build
+<pre>
+export PATH=${HOME}/crosscompiler/arm-elf/bin:$PATH
+cd ~/chdk/chdk/
+make PLATFORM=sx200is PLATFORMSUB=100c fir</pre>
