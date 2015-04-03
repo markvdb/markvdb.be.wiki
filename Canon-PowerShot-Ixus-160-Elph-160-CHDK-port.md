@@ -24,4 +24,6 @@ Now we dump the camera firmware.
 <pre>apt-get install build-essential ed gcc make subversion subversion-tools termcap-dev texinfo</pre>
 
 ### Build the cross compiler env
-http://pastebin.com/hvG5nkQj
+<pre>mkdir ~mark/crosscompiler</pre>
+* Get the raw file from http://pastebin.com/hvG5nkQj (raw-> select all -> copy into build_chain.sh)
+<pre>./build_chain.sh /home/mark/crosscompiler arm-elf</pre>
