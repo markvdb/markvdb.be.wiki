@@ -20,4 +20,4 @@ Now we dump the camera firmware.
 
 ## Set up build environment
 
-<pre>apt-get install build-essential ed gcc make subversion subversion-tools texinfo</pre>
+<pre>apt-get install build-essential ed gcc make subversion subversion-tools termcap-dev texinfo</pre>
