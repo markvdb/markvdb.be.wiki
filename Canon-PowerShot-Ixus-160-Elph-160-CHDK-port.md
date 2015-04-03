@@ -25,5 +25,5 @@ Now we dump the camera firmware.
 
 ### Build the cross compiler env
 <pre>mkdir ~mark/crosscompiler</pre>
-* Get the raw file from http://pastebin.com/hvG5nkQj (raw-> select all -> copy into build_chain.sh)
+Get the raw file from http://pastebin.com/hvG5nkQj (raw-> select all -> copy into build_chain.sh)
 <pre>./build_chain.sh /home/mark/crosscompiler arm-elf</pre>
