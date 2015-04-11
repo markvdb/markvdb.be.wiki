@@ -35,12 +35,70 @@ cd ~/chdk/chdk/
 make PLATFORM=sx200is PLATFORMSUB=100c fir</pre>
 
 ### Create new directories for the new camera (by copying a current camera that is 'close' )
-* TODO how to find an architecturally close camera? Check processor class (DIGIC IV, IV+, V, VI, ?) first, but then?
-* create loader/ixus160_elph160  and copy the files from loader/ixus140_elph130 (for example)
+* You can choose a 'close' camera by check the [P-ID table][pid], and selecting a camera with the same DryOS revision.
+* create loader/ixus160_elph160 and copy the files from loader/ixus140_elph130 (for example)
 * create platform/ixus160_elph160 and copy the files and subdirectories from platform/ixus140_elph130 (for example)
-* modify the platform/ixus160_elph160/sub so that only know firmware versions have directories there
+* modify the platform/ixus160_elph160/sub so that only known firmware versions have directories there (if firmware version is unknown we can find it later on)
 * perform a test build of the new camera  (which of course won't actually work)
 
-### Copy the PRIMARY.BIN rom dump file for the camera to the platform/ixus160_elph160/sub/100a directory
-* rebuild - this will create a new stubs_entry.S file for the new camera - the first step.
+[pid]: http://chdk.wikia.com/wiki/P-ID_%28Table%29
 
+### Copy the PRIMARY.BIN rom dump file for the camera to the platform/ixus160_elph160/sub/100a directory
+* edit the makefile.inc file, and change PLATFORMOS and ROMBASEADDR accordingly. For new cameras, this will most likely be `dryos` and `0xFF000000`, `0xFF810000` or `0xFFC00000` (check the `CBDUMPER.LOG` file).
+* rebuild using `make rebuild-stubs` - this will create a new stubs_entry.S (or `stubs_entry.S.err` if there were errors) file for the new camera - the first step.
+
+### First files
+* `stubs_min.S` is supposed to be any `DEF` overrides, while `stubs_entry_2.S` contains `NHSTUB` overrides.
+* edit the entries file. At the beginning there is a bunch of useful information, and it tells where to put them.
+* If your didn't know your firmware version, you can find it in the "Camera Info" section.
+* Do not hesitate to fill the CHDK [P-ID table][pid].
+
+The files referenced are as such:
+<pre>
+PLATFORMSUB:
+	makefile.inc
+	stubs_entry_2.S
+	stubs_min.S
+
+PLATFORM:
+	kbd.c
+	lib.c // these two are actually firmware dependant and should go to the PLATFORMSUB folder, but we'll make do with it for now
+	shooting.c
+	platform_camera.h
+	platform_palette.h
+</pre>
+
+TODO: is wrappers.c referenced ? (or any other file)
+
+Now search for the stubs that were not found. Here is an example with the IXUS160:
+
+```
+// Stubs below should be checked. Stub not matched 100%, or difference found to current 'stubs_entry_2.S'
+//    Name                                     Address      Rule  %  Comp to stubs_entry_2.S
+//NHSTUB(DeleteFile_Fut                       ,0xff8274a4) //  1 90%
+//NHSTUB(GetFocusLensSubjectDistanceFromLens  ,0xff98df94) //  3 90%
+// ERROR: MakeDirectory_Fut is not found.                  //--- ---
+// ERROR: RefreshPhysicalScreen is not found.              //--- ---
+// ERROR: _log10 is not found.                             //--- ---
+// ERROR: time is not found.                               //--- ---
+```
+
+Let's start with these. Create `stubs_entry_2.S`, and define everything that's missing.
+
+```
+#include "stubs_asm.h"
+
+NHSTUB(DeleteFile_fut, 0xff8274a4)
+NHSTUB(GetFocusLensSubjectDistanceFromLens, 0xff98d94)
+NHSTUB(MakeDirectory_Fut, )
+NHSTUB(RefreshPhysicalScreen, )
+NHSTUB(_log10, )
+NHSTUB(time, )
+```
+
+Where do you find these addresses ? Always compare with other ports, preferably ones with the same DRYOS revision as yours (check [the P-ID table][pid]).
+In our case, we quickly learn that `MakeDirectory_Fut` is commonly replaced with `mkdir`, so we find in the stubs `mkdir` and change the `MakeDirectory_Fut` to its address. Add `#define MKDIR_RETURN_ONE_ON_SUCCESS` to the `platform_camera.h` to end the patch.
+
+Sometimes, the functions simply don't exist (anymore). A common way to fix it is to point the function to a null sub instead of the null pointer.
+
+Use your favourite ARM disassembler to find a nullsub. The first one in the IXUS160 firmware is at `0xff83441c`, so we add to the `stubs_entry_2.S` `#define NULL_SUB 0xff83441c`, and we put it for the deprecated functions.
