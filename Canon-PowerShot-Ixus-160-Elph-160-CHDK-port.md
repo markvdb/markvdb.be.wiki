@@ -54,7 +54,7 @@ make PLATFORM=sx200is PLATFORMSUB=100c fir</pre>
 * Do not hesitate to fill the CHDK [P-ID table][pid].
 
 The files referenced are as such:
-<pre>
+```
 PLATFORMSUB:
 	makefile.inc
 	stubs_entry_2.S
@@ -66,7 +66,7 @@ PLATFORM:
 	shooting.c
 	platform_camera.h
 	platform_palette.h
-</pre>
+```
 
 TODO: is wrappers.c referenced ? (or any other file)
 
