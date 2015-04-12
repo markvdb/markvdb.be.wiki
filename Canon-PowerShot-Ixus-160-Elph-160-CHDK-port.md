@@ -102,3 +102,18 @@ In our case, we quickly learn that `MakeDirectory_Fut` is commonly replaced with
 Sometimes, the functions simply don't exist (anymore). A common way to fix it is to point the function to a null sub instead of the null pointer.
 
 Use your favourite ARM disassembler to find a nullsub. The first one in the IXUS160 firmware is at `0xff83441c`, so we add to the `stubs_entry_2.S` `#define NULL_SUB 0xff83441c`, and we put it for the deprecated functions.
+
+### Dancingbits and keysys
+New Canon cameras suually only run encoded DISKBOOT.bins, so we have to find what is called _dancing bits_. Known dancing bits are automatically recognised by `finsig`, but in our case, the fi keys and dancing bits were new (they are usually consistent across dryos revisions).
+
+The `stubs_entry.S` file tells us:
+
+```
+//   KEYSYS = ? Not found, possible new firmware encryption key.              // Found @ 0xff81296c
+```
+
+So go to this address, and you'll immediately find the `FI2KEY` (16 bytes long), followed by the dancing bits. In our case, the `FI2KEY`starts with `0x216EA8C8`, and the dancing bits are `{6,5,3,7,0,2,4,1}`.
+
+Open up `tools/dancingbits.h` and `tools/firmware_load.c`, make appropriate edits. What CHDK calls keysys follows the following convention: `d` for DryOS, then the digic version, then increment the letter. (TODO: is this true ?)
+
+Rebuild the stubs, now it should find the KEYSYS and indicate what you should put in NEED_ENCODED_DISKBOOT.
