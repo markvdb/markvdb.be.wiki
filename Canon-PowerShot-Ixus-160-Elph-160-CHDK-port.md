@@ -104,7 +104,7 @@ Sometimes, the functions simply don't exist (anymore). A common way to fix it is
 Use your favourite ARM disassembler to find a nullsub. A 'nullsub' is any subroutine in the firmware that does nothing - it consist of just a 'BX LR' return instruction, or is just a branch to a 'BX LR'.  The first one in the IXUS160 firmware is at `0xff83441c`, so we add to the `stubs_entry_2.S` `#define NULL_SUB 0xff83441c`, and we put it for the deprecated functions.
 
 ### Dancingbits and keysys
-New Canon cameras suually only run encoded DISKBOOT.bins, so we have to find what is called _dancing bits_. Known dancing bits are automatically recognised by `finsig`, but in our case, the fi keys and dancing bits were new (they are usually consistent across dryos revisions).
+New Canon cameras uually only run encoded DISKBOOT.bins, so we have to find what is called _dancing bits_. Known dancing bits are automatically recognized by `finsig`, but in our case, the fi keys and dancing bits were new (they are usually consistent across dryos revisions).
 
 The `stubs_entry.S` file tells us:
 
