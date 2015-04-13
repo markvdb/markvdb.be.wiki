@@ -112,7 +112,7 @@ The `stubs_entry.S` file tells us:
 //   KEYSYS = ? Not found, possible new firmware encryption key.              // Found @ 0xff81296c
 ```
 
-So go to this address, and you'll immediately find the `FI2KEY` (16 bytes long), followed by the dancing bits. In our case, the `FI2KEY`starts with `0x216EA8C8`, and the dancing bits are `{6,5,3,7,0,2,4,1}`.  If finsig does not provide a "hint" about where the dancing bits are located, you will need to study the known patterns for existing dancing bits and then search the camera's ROM image for something similar (which is essentially what finsig does but it does not find a close enough match).
+So go to this address, and you'll immediately find the `FI2KEY` (16 bytes long), followed by the dancing bits. In our case, the `FI2KEY`starts with `0x216EA8C8`, and the dancing bits are `{6,5,3,7,0,2,4,1}`.  If finsig does not provide a "hint" about where the dancing bits are located, you will need to study the known patterns for existing dancing bits and then search the camera's ROM image for something similar (which is essentially what finsig does but it might not find a close enough match to satisfy its search criteria).
 
 
 Open up `tools/dancingbits.h` and `tools/firmware_load.c`, make appropriate edits. What CHDK calls keysys follows the following convention: `d` for DryOS, then the digic version, then increment the letter. (TODO: is this true ?)
