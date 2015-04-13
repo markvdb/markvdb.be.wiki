@@ -117,4 +117,4 @@ So go to this address, and you'll immediately find the `FI2KEY` (16 bytes long),
 
 Open up `tools/dancingbits.h` and `tools/firmware_load.c`, make appropriate edits. What CHDK calls keysys follows the following convention: `d` for DryOS, then the digic version, then increment the letter. (TODO: is this true ?)
 
-Rebuild the stubs, now it should find the KEYSYS and indicate what you should put in NEED_ENCODED_DISKBOOT.
+Rebuild the stubs, now it should find the KEYSYS and indicate what you should put in NEED_ENCODED_DISKBOOT. If this works, please post the results on the CHDK forum so that they can be included in the svn source repository.
