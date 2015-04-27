@@ -152,3 +152,25 @@ Now connect to the camera using chdkptp and execute the script.
 <pre>
 =loadfile('A/CHDK/SCRIPTS/dump_8MB.lua')()
 </pre>
+
+### Troubleshooting double triggering
+For some reason, using **shoot** or **remoteshoot** on the chdkptp command line triggered the camera twice.
+
+Let's investigate what happens. First, we create a lua script named shoot_test.lua.
+<pre>
+press("shoot_half")
+repeat
+     sleep(50)
+     until get_shooting() == true
+click("shoot_full")
+</pre>
+
+Now we upload it to the camera:
+<pre>con 3> upload /home/mark/shoot_test.lua CHDK/SCRIPTS
+/home/mark/shoot_test.lua->A/CHDK/SCRIPTS/shoot_test.lua
+</pre>
+
+Let's test it now we have it on the camera:
+<pre>con 10> luar loadfile('A/CHDK/SCRIPTS/shoot_test.lua')()</pre>
+
+Hm, this triggers the camera only once!
