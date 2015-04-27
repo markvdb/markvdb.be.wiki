@@ -33,7 +33,7 @@ export PATH=${HOME}/crosscompiler/arm-elf/bin:$PATH
 cd ~/chdk/chdk/
 make PLATFORM=sx200is PLATFORMSUB=100c fir</pre>
 
-### Create new directories for the new camera (by copying a current camera that is 'close' )
+### Create new directories for the new camera by copying a current camera that is close
 * You can choose a 'close' camera by check the [P-ID table][pid], and selecting a camera with the same DryOS revision.  Another neat trick is to use the Canon compact camera timeline on the dpreview web site to find a camera releases at the same time (or as close as possible) to yours : http://www.dpreview.com/products/timeline?year=2015&brand=canon&category=compacts
 * create loader/ixus160_elph160 and copy the files from loader/ixus140_elph130 (for example)
 * create platform/ixus160_elph160 and copy the files and subdirectories from platform/ixus140_elph130 (for example)
