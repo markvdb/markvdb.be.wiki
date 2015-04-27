@@ -120,6 +120,7 @@ Open up `tools/dancingbits.h` and `tools/firmware_load.c`, make appropriate edit
 Rebuild the stubs, now it should find the KEYSYS and indicate what you should put in NEED_ENCODED_DISKBOOT. If this works, please post the results on the CHDK forum so that they can be included in the svn source repository.
 
 ### RAM dumps
+
 Once either some basic menu or chdkptp is working, it makes sense to start doing RAM dumps to be able to find buffers.
 
 First save the below script as dump_8MB.lua in CHDK/SCRIPTS on the sd card.
