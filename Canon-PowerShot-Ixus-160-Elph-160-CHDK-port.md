@@ -123,7 +123,6 @@ Rebuild the stubs, now it should find the KEYSYS and indicate what you should pu
 Once either some basic menu or chdkptp is working, it makes sense to start doing RAM dumps to be able to find buffers.
 
 First save the below script as dump_8MB.lua in CHDK/SCRIPTS on the sd card.
-
 <pre>
 if (call_event_proc("SystemEventInit") == -1) then
     -- Newest cams (DryOS rel 43 and later) only have System.Create()
@@ -145,4 +144,11 @@ if (r ~= 1) then
     printf("Fwrite_Fut return %d expect 1",size)
 end
 call_event_proc("Fclose_Fut",f)
+</pre>
+
+Make sure to have at least one picture saved on the camera, and preferably have the normal Canon firmware active. That will yield more useful information in the RAM dump.
+
+Now connect to the camera using chdkptp and execute the script.
+<pre>
+=loadfile('A/CHDK/SCRIPTS/dump_8MB.lua')()
 </pre>
