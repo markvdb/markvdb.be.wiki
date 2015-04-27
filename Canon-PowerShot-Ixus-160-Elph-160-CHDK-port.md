@@ -15,7 +15,6 @@ Now we dump the camera firmware.
 ### Create CHDKBasic card
 
 ### Firmware dumper script
-
 ### Run firmware dumper script
 
 ## Set up build environment
@@ -119,3 +118,37 @@ Open up `tools/dancingbits.h` and `tools/firmware_load.c`, make appropriate edit
 
 Rebuild the stubs, now it should find the KEYSYS and indicate what you should put in NEED_ENCODED_DISKBOOT. If this works, please post the results on the CHDK forum so that they can be included in the svn source repository.
 
+
+### Dumping RAM
+Once either some basic menu or chdkptp is working, it makes sense to start doing RAM dumps to be able to find buffers.
+
+First save the below script as dump_8MB.lua in CHDK/SCRIPTS on the sd card.
+<pre>
+if (call_event_proc("SystemEventInit") == -1) then
+    -- Newest cams (DryOS rel 43 and later) only have System.Create()
+    -- on older dryos cams SystemEventInit is an alias for System.Create()
+    if (call_event_proc("System.Create") == -1) then
+        error("ERROR: SystemEventInit and System.Create failed")
+    end
+end
+
+DUMPFILE="A/LIVE.BIN"
+addr=0x00000000
+size=8388608
+f=call_event_proc("Fopen_Fut",DUMPFILE,"wb")
+if (f==0 or f==-1) then
+    errf("Fopen_Fut %s failed %d",DUMPFILE,f)
+end
+r=call_event_proc("Fwrite_Fut",addr,size,1,f)
+if (r ~= 1) then
+    printf("Fwrite_Fut return %d expect 1",size)
+end
+call_event_proc("Fclose_Fut",f)
+</pre>
+
+Make sure to have at least one picture saved on the camera, and preferably have the normal Canon firmware active. That will yield more useful information in the RAM dump.
+
+Now connect to the camera using chdkptp and execute the script.
+<pre>
+=loadfile('A/CHDK/SCRIPTS/dump_8MB.lua')()
+</pre>
