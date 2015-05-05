@@ -3,10 +3,10 @@
 ## USB ID
 
 First, we get the device's USB ID
-<pre>
+```
 mark@looksaus:~$ lsusb|grep Canon
 Bus 002 Device 006: ID 04a9:32aa Canon, Inc.
-</pre>
+```
 
 ## Dump firmware
 
@@ -20,20 +20,22 @@ Now we dump the camera firmware.
 ## Set up build environment
 
 ### Some prerequisites
-<pre>apt-get install build-essential ed gcc make subversion subversion-tools termcap-dev texinfo</pre>
+```apt-get install build-essential ed gcc make subversion subversion-tools termcap-dev texinfo```
 
 ### Build the cross compiler env
-<pre>mkdir ~mark/crosscompiler</pre>
+```mkdir ~mark/crosscompiler```
 Get the raw file from http://pastebin.com/hvG5nkQj (raw-> select all -> copy into build_chain.sh)
-<pre>./build_chain.sh /home/mark/crosscompiler arm-elf</pre>
+```./build_chain.sh /home/mark/crosscompiler arm-elf```
 
 ### Test firmware build
-<pre>
+```
 export PATH=${HOME}/crosscompiler/arm-elf/bin:$PATH
 cd ~/chdk/chdk/
-make PLATFORM=sx200is PLATFORMSUB=100c fir</pre>
+make PLATFORM=sx200is PLATFORMSUB=100c fir
+```
 
 ### Create new directories for the new camera by copying a current camera that is close
+
 * You can choose a 'close' camera by check the [P-ID table][pid], and selecting a camera with the same DryOS revision.  Another neat trick is to use the Canon compact camera timeline on the dpreview web site to find a camera releases at the same time (or as close as possible) to yours : http://www.dpreview.com/products/timeline?year=2015&brand=canon&category=compacts
 * create loader/ixus160_elph160 and copy the files from loader/ixus140_elph130 (for example)
 * create platform/ixus160_elph160 and copy the files and subdirectories from platform/ixus140_elph130 (for example)
@@ -53,6 +55,7 @@ make PLATFORM=sx200is PLATFORMSUB=100c fir</pre>
 * Do not hesitate to fill the CHDK [P-ID table][pid].
 
 The files referenced are as such:
+
 ```
 PLATFORMSUB:
 	makefile.inc
@@ -123,7 +126,7 @@ Rebuild the stubs, now it should find the KEYSYS and indicate what you should pu
 Once either some basic menu or chdkptp is working, it makes sense to start doing RAM dumps to be able to find buffers.
 
 First save the below script as dump_8MB.lua in CHDK/SCRIPTS on the sd card.
-<pre>
+```
 if (call_event_proc("SystemEventInit") == -1) then
     -- Newest cams (DryOS rel 43 and later) only have System.Create()
     -- on older dryos cams SystemEventInit is an alias for System.Create()
@@ -144,33 +147,34 @@ if (r ~= 1) then
     printf("Fwrite_Fut return %d expect 1",size)
 end
 call_event_proc("Fclose_Fut",f)
-</pre>
+```
 
 Make sure to have at least one picture saved on the camera, and preferably have the normal Canon firmware active. That will yield more useful information in the RAM dump.
 
 Now connect to the camera using chdkptp and execute the script.
-<pre>
+```
 =loadfile('A/CHDK/SCRIPTS/dump_8MB.lua')()
-</pre>
+```
 
 ### Troubleshooting double triggering
 For some reason, using **shoot** or **remoteshoot** on the chdkptp command line triggered the camera twice.
 
 Let's investigate what happens. First, we create a lua script named shoot_test.lua.
-<pre>
+```
 press("shoot_half")
 repeat
      sleep(50)
      until get_shooting() == true
 click("shoot_full")
-</pre>
+```
 
 Now we upload it to the camera:
-<pre>con 3> upload /home/mark/shoot_test.lua CHDK/SCRIPTS
+```
+con 3> upload /home/mark/shoot_test.lua CHDK/SCRIPTS
 /home/mark/shoot_test.lua->A/CHDK/SCRIPTS/shoot_test.lua
-</pre>
+```
 
 Let's test it now we have it on the camera:
-<pre>con 10> luar loadfile('A/CHDK/SCRIPTS/shoot_test.lua')()</pre>
+```con 10> luar loadfile('A/CHDK/SCRIPTS/shoot_test.lua')()```
 
 Hm, this triggers the camera only once!
