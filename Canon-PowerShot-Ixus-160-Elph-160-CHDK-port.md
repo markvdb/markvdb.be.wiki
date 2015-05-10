@@ -8,6 +8,10 @@ mark@looksaus:~$ lsusb|grep Canon
 Bus 002 Device 006: ID 04a9:32aa Canon, Inc.
 ```
 
+### Disable gphoto
+
+Todo: udev filter
+
 ## Dump firmware
 
 Now we dump the camera firmware.
