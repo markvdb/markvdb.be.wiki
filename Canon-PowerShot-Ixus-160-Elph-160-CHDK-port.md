@@ -129,6 +129,8 @@ Rebuild the stubs, now it should find the KEYSYS and indicate what you should pu
 ### Dumping RAM
 Once either some basic menu or chdkptp is working, it makes sense to start doing RAM dumps to be able to find buffers.
 
+#### Using a script
+
 First save the below script as dump_8MB.lua in CHDK/SCRIPTS on the sd card.
 ```
 if (call_event_proc("SystemEventInit") == -1) then
@@ -158,6 +160,14 @@ Make sure to have at least one picture saved on the camera, and preferably have 
 Now connect to the camera using chdkptp and execute the script.
 ```
 =loadfile('A/CHDK/SCRIPTS/dump_8MB.lua')()
+```
+
+#### Using chdkptp
+
+An easier version uses chdkptp. Simply connect to the camera using `chdkptp -i -c` and adapt the following command:
+
+```
+!s=con:getmem(offset,size) f=io.open('mydump.bin', 'w') f:write(s) f:close()
 ```
 
 ### Troubleshooting double triggering
