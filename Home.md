@@ -74,6 +74,13 @@ http://nautil.us - science magazine
   * http://www.florence-expo.com/show/project.asp?idut=370
   * https://www.facebook.com/toms.kokins
 
+## Career advice
+* https://80000hours.org
+
+## The greater good
+* https://en.wikipedia.org/wiki/GiveWell
+* http://www.theatlantic.com/business/archive/2015/06/what-is-the-greatest-good/395768/?single_page=true
+
 ## Flying
 * http://matrix.itasoftware.com
 * http://quicktrip.com
