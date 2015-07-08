@@ -14,3 +14,4 @@
 
 ## Inspiration
 * http://www.bikesatwork.com/store/product/plywood-rack
+* http://www.bikesatwork.com/help/manuals
