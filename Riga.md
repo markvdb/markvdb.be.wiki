@@ -48,3 +48,4 @@ and Purvciems on the other hand is missing;
      In the planned bicycle a connection from Plavnieki to t
 he network is missing."
 * http://rdsd.lv/velosatiksme-riga
+* http://rdsd.lv/uploads/media/557550c430e1f.pdf
