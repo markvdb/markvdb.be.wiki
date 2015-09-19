@@ -19,6 +19,7 @@ http://nautil.us - science magazine
 
 ## Housing experiments
 
+* https://en.wikipedia.org/wiki/Walter_Segal
 * http://en.wikibooks.org/wiki/Straw_Bale_Construction/Techniques/Pushing_the_Limit
 * http://hexayurt.com/
 * http://www.wikihouse.cc/
