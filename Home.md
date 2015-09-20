@@ -17,7 +17,7 @@ http://nautil.us - science magazine
 * http://en.wikipedia.org/wiki/Status_quo_bias
 * http://blog.bufferapp.com/10-scientifically-proven-ways-to-make-yourself-happier
 
-## Housing experiments
+## [Housing experiments](Housing)
 
 * https://en.wikipedia.org/wiki/Walter_Segal
 * http://www.selfbuild-central.co.uk/construction/main-structure/post-and-beam/
