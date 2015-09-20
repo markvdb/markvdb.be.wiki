@@ -13,6 +13,8 @@
 * (related) http://www.amazon.co.uk/The-Green-Self-build-Book-Eco-home/dp/1903998735
 
 ## Straw
+* straw panels: stramentech, stramit
+* straw sip panels: agriboard
 * http://en.wikibooks.org/wiki/Straw_Bale_Construction/Techniques/Pushing_the_Limit
 * fire proofing straw bales quickly with borax http://greenbuilder.com/GSBNarchives/msg03053.html
 * straw bales: lime render sufficient, optional rain screen carfrae.com/downloads/files/Rainscreen.pdf
