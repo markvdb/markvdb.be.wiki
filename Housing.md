@@ -7,6 +7,7 @@
 * http://www.jonbroome.co.uk/
 * The House that Mum and Dad Built, BBC Open Door 1982, http://genome.ch.bbc.co.uk/0022ef778bb5451598e6c0f109e573b6 
 * http://waltersegal.org
+* http://www.segalselfbuild.co.uk/home.html
 
 ## Straw
 * http://en.wikibooks.org/wiki/Straw_Bale_Construction/Techniques/Pushing_the_Limit
