@@ -1,0 +1,21 @@
+* https://en.wikipedia.org/wiki/Walter_Segal
+* http://www.selfbuild-central.co.uk/construction/main-structure/post-and-beam/
+* http://en.wikibooks.org/wiki/Straw_Bale_Construction/Techniques/Pushing_the_Limit
+* http://hexayurt.com/
+* http://www.wikihouse.cc/
+* http://punkmanufacturing.com/wiki/open-source-housing
+* hemp and lime "concrete"
+* Gernot Minke, prof. emeritus at Kassel University
+* http://www.cinvaram.org adobe brick press
+* low cost roofing:
+ * http://www.naturalbuildingblog.com/parallel-chord-pallet-trusses/
+ * http://www.naturalbuildingblog.com/tag/low-cost-roof/
+* http://www.grisb.org
+* http://appropedia.org
+* http://www.lowtechmagazine.com/2009/10/how-to-make-everything-yourself-online-lowtech-resources.html
+* http://www.toad.com/gnu/clifs-shade-structure.html cheap quick fast temporary shelter (to keep straw bales dry, ...)
+* fire proofing straw bales quickly with borax http://greenbuilder.com/GSBNarchives/msg03053.html
+* straw bales: lime render sufficient, optional rain screen carfrae.com/downloads/files/Rainscreen.pdf
+* http://thelaststraw.org/finishing-bale-walls-with-siding/
+* foamglas floor insulation
+* http://thatroundhouse.info - Tony Wrench about roundwood construction
