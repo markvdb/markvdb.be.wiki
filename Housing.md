@@ -2,6 +2,11 @@
 * https://en.wikipedia.org/wiki/Walter_Segal
 * http://www.selfbuild-central.co.uk/construction/main-structure/post-and-beam/
 * http://www.ianwhite.info/walter_segal_buildings.html
+* https://selfbuildproject.wordpress.com/2015/03/05/why-it-is-time-to-revisit-segal/
+* http://courses.cat.org.uk/tutor-profiles/34-geoff-stow
+* http://www.jonbroome.co.uk/
+* The House that Mum and Dad Built, BBC Open Door 1982, http://genome.ch.bbc.co.uk/0022ef778bb5451598e6c0f109e573b6 
+
 
 ## Straw
 * http://en.wikibooks.org/wiki/Straw_Bale_Construction/Techniques/Pushing_the_Limit
