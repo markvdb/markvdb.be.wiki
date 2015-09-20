@@ -9,6 +9,8 @@
 * http://waltersegal.org
 * http://www.segalselfbuild.co.uk/home.html
 * http://www.themodernhouse.net/journal/what-were-seeing-celebrating-segal
+* http://www.amazon.co.uk/The-Self-build-Book-Designing-Building/dp/1900322005
+* (related) http://www.amazon.co.uk/The-Green-Self-build-Book-Eco-home/dp/1903998735
 
 ## Straw
 * http://en.wikibooks.org/wiki/Straw_Bale_Construction/Techniques/Pushing_the_Limit
