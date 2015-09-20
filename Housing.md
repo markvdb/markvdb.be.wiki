@@ -9,6 +9,7 @@
 * http://waltersegal.org
 * http://www.segalselfbuild.co.uk/home.html
 * http://www.themodernhouse.net/journal/what-were-seeing-celebrating-segal
+* https://unofficialculture.wordpress.com/2015/06/01/self-build-ii-the-segal-method-in-lewisham/
 * http://www.amazon.co.uk/The-Self-build-Book-Designing-Building/dp/1900322005
 * http://irishvernacular.com : recent derivative
  * panelvent successor: timbervent
