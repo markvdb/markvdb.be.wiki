@@ -22,6 +22,9 @@
 * straw bales: lime render sufficient, optional rain screen carfrae.com/downloads/files/Rainscreen.pdf
 * http://thelaststraw.org/finishing-bale-walls-with-siding/
 
+## Windows
+* direct glazing onto a wooden frame: http://sessile-oak.co.uk/Resources/Glazing
+
 ## Roundhouse
 * http://thatroundhouse.info - Tony Wrench about roundwood construction
 
