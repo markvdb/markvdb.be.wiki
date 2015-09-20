@@ -14,6 +14,7 @@
 
 ## Straw
 * straw panels: stramentech, stramit
+* http://ecococon.lt
 * straw sip panels: agriboard
 * http://en.wikibooks.org/wiki/Straw_Bale_Construction/Techniques/Pushing_the_Limit
 * fire proofing straw bales quickly with borax http://greenbuilder.com/GSBNarchives/msg03053.html
