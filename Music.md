@@ -4,3 +4,4 @@
 * Bram Vermeulen, Onzin
 * Joop Visser en Jessica Van Noord, Onze Jan is manager geworden
 * Lianne La Havas, Age
+* Fikret Kızılok, Gönül
