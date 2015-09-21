@@ -16,6 +16,7 @@
 * (related) http://www.amazon.co.uk/The-Green-Self-build-Book-Eco-home/dp/1903998735
 
 ## Straw
+* wrapping an existing structure: http://thewoodlouse.blogspot.co.uk/2015/02/how-to-wrap-house-in-strawbales.html
 * straw panels: stramentech, stramit
 * http://ecococon.lt
 * straw sip panels: agriboard
