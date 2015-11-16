@@ -16,6 +16,7 @@
  * panelvent successor: timbervent
 * (related) http://www.amazon.co.uk/The-Green-Self-build-Book-Eco-home/dp/1903998735
 * Out of the Woods, Pat Borer and Cindy Harris, ISBN 1898049122
+* https://www.selfbuild-central.co.uk/first-ideas/examples/11a-b-and-c-allerton-park-leeds/
 
 ## Straw
 * wrapping an existing structure: http://thewoodlouse.blogspot.co.uk/2015/02/how-to-wrap-house-in-strawbales.html
