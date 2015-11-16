@@ -5,7 +5,8 @@
 * https://selfbuildproject.wordpress.com/2015/03/05/why-it-is-time-to-revisit-segal/
 * http://courses.cat.org.uk/tutor-profiles/34-geoff-stow
 * http://www.jonbroome.co.uk/
-* The House that Mum and Dad Built, BBC Open Door 1982, http://genome.ch.bbc.co.uk/0022ef778bb5451598e6c0f109e573b6 
+* The House that Mum and Dad Built, BBC Open Door 1982, http://genome.ch.bbc.co.uk/0022ef778bb5451598e6c0f109e573b6
+* Grand Designs S01E03 (+revisited): Brighton Hedgehog development
 * http://waltersegal.org
 * http://www.segalselfbuild.co.uk/home.html
 * http://www.themodernhouse.net/journal/what-were-seeing-celebrating-segal
