@@ -13,6 +13,9 @@ http://nautil.us - science magazine
 * https://www.jacobinmag.com - US socialist left magazine
 * http://www.morningstar.be/be/news/58159/cursus-portefeuillebeheer.aspx - Cursus portefeuillebeheer (NL)
 
+## Maker economy
+* https://github.com/carlosgs/Cyclone-PCB-Factory
+
 ## Psychology
 * http://en.wikipedia.org/wiki/Status_quo_bias
 * http://blog.bufferapp.com/10-scientifically-proven-ways-to-make-yourself-happier
