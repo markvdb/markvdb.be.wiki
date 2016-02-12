@@ -40,6 +40,10 @@ http://nautil.us - science magazine
 * http://www.allaboutcircuits.com/
 
 ## Riga
+### Food
+* Himalaju Āzijas virtuve, Blaumaņa iela 14/Brīvības iela 102, Rīga, +371 66102336, npasiankitchen.com
+* Singhs, Ģertrūdes iela 32, Rīga
+### Other
 * news in English: http://bnn-news.com http://baltictimes.com
 * news in Latvian: http://diena.lv
 * http://www.valoda.lv/Papildus_Materiali/eapmaciba2/00/01.htm
