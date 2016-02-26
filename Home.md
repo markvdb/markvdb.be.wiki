@@ -1,3 +1,7 @@
+## Poetry
+* Gust Gils
+* https://bloemlezingilonka.wordpress.com/het-eigenzinnige-kind/de-blauwbilgorgel/
+
 ## Philosophy
 * https://en.wikipedia.org/wiki/John_Rawls#The_Original_Position - John Rawls, the original position 
 
