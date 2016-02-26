@@ -40,12 +40,16 @@ http://nautil.us - science magazine
 * http://www.allaboutcircuits.com/
 
 ## Riga
-### Food
+### Veggie food
 * Himalaju Āzijas virtuve, Blaumaņa iela 14/Brīvības iela 102, Rīga, +371 66102336, npasiankitchen.com
 * Singhs, Ģertrūdes iela 32, Rīga
-### Other
+* Krishna, Barona iela near crossing with Ģertrūdes iela (also has a small veggie shop) 
+### News
 * news in English: http://bnn-news.com http://baltictimes.com
-* news in Latvian: http://diena.lv
+* daily news in Latvian: http://diena.lv (low quality, like almost all media in .lv)
+* sewer "press" in Latvian: Kas Jauns, delfi, tvnet
+* weekly news in Latvian: http://ir.lv (only high quality and research journalism medium I know about) 
+### Other
 * http://www.valoda.lv/Papildus_Materiali/eapmaciba2/00/01.htm
 * http://ss.lv
 * http://salidzini.lv
