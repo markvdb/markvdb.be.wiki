@@ -22,4 +22,4 @@
 * Activate the python virtual environment. `. bin/activate`. If successful, your prompt will change to something like `(speeltuin):~$`.
 * Follow the django tutorial. Some hints:
   * Remember to use Ctrl-C to stop a running process/test server in the terminal.
-  * Database user name and password are speeltuin/speeltuin.
+  * Database user name and password are speeltuin/speeltuin. `127.0.0.1` should work fine for database host. 
