@@ -17,6 +17,7 @@
 * (related) http://www.amazon.co.uk/The-Green-Self-build-Book-Eco-home/dp/1903998735
 * Out of the Woods, Pat Borer and Cindy Harris, ISBN 1898049122
 * https://www.selfbuild-central.co.uk/first-ideas/examples/11a-b-and-c-allerton-park-leeds/ , designed by http://www.leda.coop/
+* Assemble collective (Turner prize winners) recently built a Segal inspired house
 
 ## Straw
 * wrapping an existing structure: http://thewoodlouse.blogspot.co.uk/2015/02/how-to-wrap-house-in-strawbales.html
