@@ -61,6 +61,7 @@ http://nautil.us - science magazine
 
 ## Career advice
 * https://80000hours.org
+* https://www.1843magazine.com/features/why-do-we-work-so-hard
 
 ## The greater good
 * https://en.wikipedia.org/wiki/GiveWell
