@@ -4,6 +4,8 @@
 
 ## Philosophy
 * https://en.wikipedia.org/wiki/John_Rawls#The_Original_Position - John Rawls, the original position 
+* Theory of Justice, John Rawls, 1971
+* Anarchy, the State, and Utopia, Robert Nozick, 1974
 
 ## Science
 http://nautil.us - science magazine
