@@ -4,6 +4,7 @@
 
 ## Philosophy
 * https://en.wikipedia.org/wiki/John_Rawls#The_Original_Position - John Rawls, the original position 
+* http://lu.is/blog/2016/03/23/free-as-in-my-libreplanet-2016-talk/
 * Theory of Justice, John Rawls, 1971
 * Anarchy, the State, and Utopia, Robert Nozick, 1974
 * Amartya Sen & Martha Nussbaum: capability theory
