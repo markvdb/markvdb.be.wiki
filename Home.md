@@ -2,6 +2,9 @@
 * Gust Gils
 * https://bloemlezingilonka.wordpress.com/het-eigenzinnige-kind/de-blauwbilgorgel/
 
+## Read this
+* https://en.wikipedia.org/wiki/Bohumil_Hrabal
+
 ## Philosophy
 * https://en.wikipedia.org/wiki/John_Rawls#The_Original_Position - John Rawls, the original position 
 * http://lu.is/blog/2016/03/23/free-as-in-my-libreplanet-2016-talk/
@@ -42,11 +45,14 @@ http://nautil.us - science magazine
 * Himalaju Āzijas virtuve, Blaumaņa iela 14/Brīvības iela 102, Rīga, +371 66102336, npasiankitchen.com
 * Singhs, Ģertrūdes iela 32, Rīga
 * Krishna, Barona iela near crossing with Ģertrūdes iela (also has a small veggie shop) 
+
 ### News
 * news in English: http://bnn-news.com http://baltictimes.com
 * daily news in Latvian: http://diena.lv (low quality, like almost all media in .lv)
 * sewer "press" in Latvian: Kas Jauns, delfi, tvnet
-* weekly news in Latvian: http://ir.lv (only high quality and research journalism medium I know about) 
+* weekly news in Latvian: http://ir.lv (high quality and research journalism)
+* research journalism: http://rebaltica.lv
+ 
 ### Other
 * http://www.valoda.lv/Papildus_Materiali/eapmaciba2/00/01.htm
 * http://ss.lv
