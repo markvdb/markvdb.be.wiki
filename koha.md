@@ -193,6 +193,10 @@ Eerste aanzet:
 
 * Mark:
  * workflow: hoe partituren toevoegen?
+   * fast add framework toevoegen op sql-niveau: http://git.koha-community.org/gitweb/?p=koha.git;a=blob;f=installer/data/mysql/en/marcflavour/marc21/optional/marc21_fastadd_framework.sql;h=bccbfffe00eacb46e095648a8fa41611ec8a2458;hb=refs/heads/3.16.x
+   * fast add framework aanpassen
+   * bladwijzer toevoegen: /cgi-bin/koha/cataloguing/addbiblio.pl?frameworkcode=FA
+   * _enkel_ nieuwe items toevoegen op deze manier!!! (anders verdwijnt er mogelijk info van!)
  * opleiding Sylvia
  * editor-interface voor Sylvia
 
