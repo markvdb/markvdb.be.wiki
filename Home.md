@@ -23,6 +23,7 @@ http://nautil.us - science magazine
 * http://startupclass.samaltman.com/ - YC CEO startup class at Stanford
 * http://www.entrepreneurship.org/Founders-School.aspx - Kauffman foundation videos
 * https://www.jacobinmag.com - US socialist left magazine
+* Matt Levine @ Bloomberg, excellent financial journalist
 * http://www.morningstar.be/be/news/58159/cursus-portefeuillebeheer.aspx - Cursus portefeuillebeheer (NL)
 
 ## Maker economy
