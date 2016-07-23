@@ -39,6 +39,7 @@
 * http://hexayurt.com/
 * http://www.wikihouse.cc/
 * http://punkmanufacturing.com/wiki/open-source-housing
+* diy cellulose insulation http://www.motherearthnews.com/diy/how-to-make-and-install-your-own-insulation-zmaz77ndzgoe.aspx
 * hemp and lime "concrete"
 * Gernot Minke, prof. emeritus at Kassel University
 * http://www.cinvaram.org adobe brick press
