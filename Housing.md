@@ -19,6 +19,9 @@
 * https://www.selfbuild-central.co.uk/first-ideas/examples/11a-b-and-c-allerton-park-leeds/ , designed by http://www.leda.coop/
 * Assemble collective (Turner prize winners) recently built a Segal inspired house
 
+## Wooden buildings
+* diy I-beams: http://housatonicrr.com/ibeam.html , http://housatonicrr.com/ibeam2003.html
+
 ## Straw
 * wrapping an existing structure: http://thewoodlouse.blogspot.co.uk/2015/02/how-to-wrap-house-in-strawbales.html
 * straw panels: stramentech, stramit
