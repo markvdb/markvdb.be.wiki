@@ -26,8 +26,10 @@ http://nautil.us - science magazine
 * Matt Levine @ Bloomberg, excellent financial journalist
 * http://www.morningstar.be/be/news/58159/cursus-portefeuillebeheer.aspx - Cursus portefeuillebeheer (NL)
 
-## Maker economy
+## Maker economy & design
 * https://github.com/carlosgs/Cyclone-PCB-Factory
+* http://www.re-do-studio.com/re-done-bicycle.html
+* http://www.re-do-studio.com/re-done-appliances.html
 
 ## Psychology
 * http://en.wikipedia.org/wiki/Status_quo_bias
