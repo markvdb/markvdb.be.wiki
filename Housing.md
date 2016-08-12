@@ -32,6 +32,7 @@
 * fire proofing straw bales quickly with borax http://greenbuilder.com/GSBNarchives/msg03053.html
 * straw bales: lime render sufficient, optional rain screen carfrae.com/downloads/files/Rainscreen.pdf
 * http://thelaststraw.org/finishing-bale-walls-with-siding/
+* http://www.pindropclub.co.uk/strawdio/journal.htm (check the roofing layer techniques!)
 
 ## Windows
 * direct glazing onto a wooden frame: http://sessile-oak.co.uk/Resources/Glazing
