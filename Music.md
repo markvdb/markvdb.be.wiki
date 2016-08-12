@@ -7,3 +7,4 @@
 * Johny Turbo, Slekke
 * Bram Vermeulen, Onzin
 * Joop Visser en Jessica Van Noord, Onze Jan is manager geworden
+* Bhundu Boys (hint from Reinis)
