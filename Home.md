@@ -26,7 +26,13 @@ http://nautil.us - science magazine
 * Matt Levine @ Bloomberg, excellent financial journalist
 * http://www.morningstar.be/be/news/58159/cursus-portefeuillebeheer.aspx - Cursus portefeuillebeheer (NL)
 
+### Entrepreneur
 * https://www.reddit.com/r/Entrepreneur/
+* https://www.reddit.com/r/Entrepreneur/comments/4xead3/woodies_1_million_revenue_0_employees_every_tool/
+* https://speedybarcodes.com/
+* https://www.flexport.com
+
+### FI
 * https://www.reddit.com/r/financialindependence/
 
 ## Maker economy & design
