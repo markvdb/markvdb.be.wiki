@@ -10,7 +10,7 @@
 * http://cloudatcost.com/
 * http://www.allaboutcircuits.com/
 
-* colored man pages in bash
+* colored man pages in bash. Put this in ~/.bashrc. See https://gist.github.com/cocoalabs/2fb7dc2199b0d4bf160364b8e557eb66
 <pre>
 man() {
 	env \
