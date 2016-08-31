@@ -25,6 +25,8 @@ http://nautil.us - science magazine
 * https://www.jacobinmag.com - US socialist left magazine
 * Matt Levine @ Bloomberg, excellent financial journalist
 * http://www.morningstar.be/be/news/58159/cursus-portefeuillebeheer.aspx - Cursus portefeuillebeheer (NL)
+* https://priceonomics.com/how-do-mathematicians-cut-cake/
+* http://www.nytimes.com/interactive/2014/science/rent-division-calculator.html
 
 ### Entrepreneur
 * https://www.reddit.com/r/Entrepreneur/
