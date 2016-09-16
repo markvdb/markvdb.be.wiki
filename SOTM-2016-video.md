@@ -6,8 +6,11 @@
 
 ## QA
 * network:
+  * room: dhcp, guest accounts, TODO: check with Rob who is taking care of this
   * producer room Q2.07/6/18: fixed ip, TODO: more info
   * producer room Q2.07/6/20: fixed ip, TODO: more info
 
 ## QC
-* network?
+* network:
+  * unknown
+  * TODO: recheck link to QA with VUB IT helpdesk
