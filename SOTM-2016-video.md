@@ -44,6 +44,6 @@ Room E3.10
   * helpdesk@vub.ac.be, +32 2 6293737
   * Robert Jansen, +32 2 6503729
 * fosdem:
-  * Vasil Kolev, vasil@fosdem.org
-  * Gerry Demaret, gerry@fosdem.org
-  * Mark Van den Borre, mvandenborre@fosdem.org
+  * Vasil Kolev, vasil@fosdem.org, + 359 888 508044
+  * Gerry Demaret, gerry@fosdem.org, (mobile withheld for privacy reasons - ask Mark or Gerry)
+  * Mark Van den Borre, mvandenborre@fosdem.org, +32 486 961726
