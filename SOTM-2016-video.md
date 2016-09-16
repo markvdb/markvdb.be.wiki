@@ -29,3 +29,9 @@
 * network:
   * unknown
   * TODO: recheck link to QA with VUB IT helpdesk
+
+## Contacts
+* audio: Marijn: +32 2 6292798
+* network:
+  * helpdesk@vub.ac.be, +32 2 6293737
+  * Robert Jansen, +32 2 6503729
