@@ -5,6 +5,21 @@
 * https://www.google.be/maps/place/Vrije+Universiteit+Brussel/@50.8210442,4.3946754,21z/data=!4m5!3m4!1s0x47c3c4c8e0471a2b:0x34a700e47f2f7fc5!8m2!3d50.821658!4d4.394886?hl=nl
 
 ## QA
+* speaker:
+  * big screen
+    * laptop VGA -> box VGA in -> box VGA out -> VGA-HDMI adapter -> HDMI-SDI adapter -> screen 
+      * gear:
+       * FOSDEM speaker box
+       * FOSDEM speaker box power supply cable
+       * VGA cable male-male
+       * VGA cable -> VGA HDMI adapter(?)
+       * VGA->HDMI adapter (?)
+       * HDMI cable (sex?)
+       * HDMI-> SDI adapter + spare (Vasil)
+  * laptop audio:
+    * 3.5mm male mini jack
+* camera:
+  * 
 * network:
   * room: dhcp, guest accounts, TODO: check with Rob who is taking care of this
   * producer room Q2.07/6/18: fixed ip, TODO: more info
