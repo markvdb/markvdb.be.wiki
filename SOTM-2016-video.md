@@ -18,6 +18,10 @@
        * HDMI-> SDI adapter + spare (Vasil)
   * laptop audio:
     * 3.5mm male mini jack
+* microphones:
+  * speaker headset microphone ("madonna")
+  * mix panel (male XLR out)
+  * camera XLR in
 * camera:
   * 
 * network:
@@ -26,6 +30,8 @@
   * producer room Q2.07/6/20: fixed ip, TODO: more info
 
 ## QC
+* speaker:
+  * 
 * network:
   * unknown
   * TODO: recheck link to QA with VUB IT helpdesk
@@ -47,3 +53,12 @@ Room E3.10
   * Vasil Kolev, vasil@fosdem.org, + 359 888 508044
   * Gerry Demaret, gerry@fosdem.org, (mobile withheld for privacy reasons - ask Mark or Gerry)
   * Mark Van den Borre, mvandenborre@fosdem.org, +32 486 961726
+
+## Rentals & purchases
+* car
+* fosdem video boxes (2 @Mark, 4@Tigron)
+* 2x Sony HXR-NX100
+* 2x Manfrotto MVH-502 statief
+* ? XLR cabling
+* audio & video adapters & cables
+* electric cabling?
