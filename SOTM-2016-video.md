@@ -48,7 +48,9 @@ Room E3.10
 +32 2 629 16 05
 (mobile withheld for privacy reasons- ask Mark)
 </pre>
-* audio: Marijn: +32 2 6292798
+* audio:
+  * aulatech@vub.ac.be
+  * Marijn, +32 2 6292798
 * network:
   * helpdesk@vub.ac.be, +32 2 6293737
   * Robert Jansen, +32 2 6503729
