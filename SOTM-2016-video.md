@@ -31,7 +31,10 @@
 
 ## QC
 * speaker:
-  * 
+  * screen: laptop VGA -> VGA male-male -> fosdem video box -> VGA male/male -> screen
+  * laptop audio: laptop 3.5mm mini jack hole -> fosdem video box -> mini jack male/male -> room mix panel
+* audio:
+  * mix panel: balanced jack out
 * network:
   * unknown
   * TODO: recheck link to QA with VUB IT helpdesk
