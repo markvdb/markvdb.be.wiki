@@ -48,8 +48,8 @@ Room E3.10
 +32 2 629 16 05
 (mobile withheld for privacy reasons- ask Mark)
 </pre>
-* audio:
-  * aulatech@vub.ac.be
+* audio and room technicians:
+  * aulatech@vub.ac.be , (infradesk@vub.ac.be)
   * Marijn, +32 2 6292798
 * network:
   * helpdesk@vub.ac.be, +32 2 6293737
@@ -58,6 +58,9 @@ Room E3.10
   * Vasil Kolev, vasil@fosdem.org, + 359 888 508044
   * Gerry Demaret, gerry@fosdem.org, (mobile withheld for privacy reasons - ask Mark or Gerry)
   * Mark Van den Borre, mvandenborre@fosdem.org, +32 486 961726
+* SOTM:
+  * Ben Abelshausen, ben.abelshausen@gmail.com
+  * Rob Nickerson, 
 
 ## Rentals & purchases
 * car
