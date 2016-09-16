@@ -62,3 +62,5 @@ Room E3.10
 * ? XLR cabling
 * audio & video adapters & cables
 * electric cabling?
+* spare batteries for microphones
+* ?
