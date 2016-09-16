@@ -31,6 +31,14 @@
   * TODO: recheck link to QA with VUB IT helpdesk
 
 ## Contacts
+* main:
+<pre>Yorgos Patsis
+Vrije Universiteit Brussel
+AV Services – Sound & Streaming Services
+Room E3.10
++32 2 629 16 05
+(mobile withheld for privacy reasons- ask Mark)
+</pre>
 * audio: Marijn: +32 2 6292798
 * network:
   * helpdesk@vub.ac.be, +32 2 6293737
