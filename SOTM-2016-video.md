@@ -72,3 +72,6 @@ Room E3.10
 * electric cabling?
 * spare batteries for microphones
 * ?
+
+## Various
+* https://obsproject.com/estimator
