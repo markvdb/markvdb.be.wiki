@@ -73,5 +73,11 @@ Room E3.10
 * spare batteries for microphones
 * ?
 
+## Vasil brings
+
+* 2 x HDMI->VGA converters
+* 1 x HDMI->SDI adapter
+* 2 x laptops with OBS
+
 ## Various
 * https://obsproject.com/estimator
