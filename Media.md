@@ -6,9 +6,21 @@
 * http://mg.co.za
 
 ## Music
-* Sükriye Tutkun, Arda Boylari
-* Willy Glahe, Steig in das Traumboot
+
+* Adriano Banchieri, Barca di Venezia per Padova, 1605
+* Bhundu Boys (hint from Reinis)
 * Fabrizio De André
+* Willy Glahe, Steig in das Traumboot
+* Albert Hammond, Free electric band, 1973
+* Kamiel, Me wuf es weg
+* Fikret Kızılok, Gönül
+* Lianne La Havas, Age
+* The Move, Flowers in the rain, 1967
+* Johny Turbo, Slekke
+* Sükriye Tutkun, Arda Boylari
+* Bram Vermeulen, Onzin
+* Joop Visser en Jessica Van Noord, Onze Jan is manager geworden
+
 
 ## Film
 * Vozvrashchenie, http://www.imdb.com/title/tt0376968/
