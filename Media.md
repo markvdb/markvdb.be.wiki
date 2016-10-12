@@ -9,6 +9,7 @@
 
 * Adriano Banchieri, Barca di Venezia per Padova, 1605
 * Bhundu Boys (hint from Reinis)
+* Sergio Bruni, Gondolì gondolà
 * Fabrizio De André
 * Willy Glahe, Steig in das Traumboot
 * Albert Hammond, Free electric band, 1973
