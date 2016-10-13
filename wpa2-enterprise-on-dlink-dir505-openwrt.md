@@ -79,7 +79,7 @@ Installing wpa-supplicant (2015-03-25-1) to root...
 Configuring wpa-supplicant.
 </pre>
 
-Now let's configure the wireless network.
+Now let's configure the wireless network. More info at https://wiki.openwrt.org/doc/uci/wireless .
 
 This is a wpa2 network:
 <pre>
