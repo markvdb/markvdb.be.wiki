@@ -54,7 +54,7 @@ wlan0     Link encap:Ethernet  HWaddr C0:A0:BB:F0:F6:E2
           RX bytes:0 (0.0 B)  TX bytes:2689 (2.6 KiB)
 </pre>
 
-This device has an Atheros chipset. That requires the wpa_supplicant package for wpa2 enterprise support. Let's get locally on our workstation and copy it across.... Since we have an ar71xx device, we need to get it from the right tree. We found this out from looking at https://wiki.openwrt.org/toh/d-link/dir-505 and verifying in http://downloads.openwrt.org/chaos_calmer/15.05.1 .
+This device has an Atheros chipset. That requires the wpa_supplicant package for wpa2 enterprise support. We learned that from https://wiki.openwrt.org/doc/uci/wireless/encryption#atheros_and_generic_mac80211_wifi . Let's get the wpa_supplicant package locally on our workstation and copy it across.... Since we have an ar71xx device, we need to get it from the right tree. We found this out from looking at https://wiki.openwrt.org/toh/d-link/dir-505 and verifying in http://downloads.openwrt.org/chaos_calmer/15.05.1 .
 <pre>
 user@workstation:/tmp$ wget http://downloads.openwrt.org/chaos_calmer/15.05.1/ar71xx/generic/packages/base/wpa-supplicant_2015-03-25-1_ar71xx.ipk
 user@workstation:/tmp$ scp wpa-supplicant_2015-03-25-1_ar71xx.ipk root@192.168.1.1:~/
