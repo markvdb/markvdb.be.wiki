@@ -95,3 +95,8 @@ We want this device to connect to the "Lede-Intern" network:
 </pre>
 root@OpenWrt:~# uci set wireless.@wifi-iface[0].ssid="Lede-Intern"
 </pre>
+
+We want secure EAP connection:
+<pre>
+root@OpenWrt:~# uci set wireless.@wifi-iface[0].eap_type=peap
+</pre>
