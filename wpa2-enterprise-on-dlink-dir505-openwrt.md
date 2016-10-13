@@ -54,3 +54,27 @@ wlan0     Link encap:Ethernet  HWaddr C0:A0:BB:F0:F6:E2
           RX bytes:0 (0.0 B)  TX bytes:2689 (2.6 KiB)
 </pre>
 
+This device has an Atheros chipset. That requires the wpa_supplicant package for wpa2 enterprise support. Let's get locally on our workstation and copy it across.... Since we have an ar71xx device, we need to get it from the right tree. We found this out from looking at https://wiki.openwrt.org/toh/d-link/dir-505 and verifying in http://downloads.openwrt.org/chaos_calmer/15.05.1 .
+<pre>
+user@workstation:/tmp$ wget http://downloads.openwrt.org/chaos_calmer/15.05.1/ar71xx/generic/packages/base/wpa-supplicant_2015-03-25-1_ar71xx.ipk
+user@workstation:/tmp$ scp wpa-supplicant_2015-03-25-1_ar71xx.ipk root@192.168.1.1:~/
+</pre>
+
+Now let's try to install the wpa-supplicant package. https://wiki.openwrt.org/doc/techref/opkg will tell you more about this.
+<pre>
+root@OpenWrt:~# opkg install wpa-supplicant_2015-03-25-1_ar71xx.ipk 
+Installing wpa-supplicant (2015-03-25-1) to root...
+Collected errors:
+ * check_conflicts_for: The following packages conflict with wpa-supplicant:
+ * check_conflicts_for: 	wpad-mini * 
+ * opkg_install_cmd: Cannot install package wpa-supplicant.
+</pre>
+
+Ah, we need to remove the wpad-mini package first:
+<pre>
+root@OpenWrt:~# opkg remove wpad-mini
+Removing package wpad-mini from root...
+root@OpenWrt:~# opkg install wpa-supplicant_2015-03-25-1_ar71xx.ipk 
+Installing wpa-supplicant (2015-03-25-1) to root...
+Configuring wpa-supplicant.
+</pre>
