@@ -127,3 +127,13 @@ Let's configure our password:
 <pre>
 root@OpenWrt:~# uci set wireless.@wifi-iface[0].password="hahanottellingyouthisone"
 </pre>
+
+We don't want to lose our config, so let's save it:
+<pre>
+root@OpenWrt:~# uci commit wireless
+</pre>
+
+Let's see what happens:
+<pre>
+root@OpenWrt:~# wifi
+</pre>
