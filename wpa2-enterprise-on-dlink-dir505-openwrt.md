@@ -80,6 +80,13 @@ Configuring wpa-supplicant.
 </pre>
 
 Now let's configure the wireless network.
+
+This is a wpa2 network:
 <pre>
 root@OpenWrt:~# uci set wireless.@wifi-iface[0].encryption=wpa2
+</pre>
+
+We want this device to be a client:
+<pre>
+root@OpenWrt:~# uci set wireless.@wifi-iface[0].mode="sta"
 </pre>
