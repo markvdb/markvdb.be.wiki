@@ -90,3 +90,8 @@ We want this device to be a client:
 <pre>
 root@OpenWrt:~# uci set wireless.@wifi-iface[0].mode="sta"
 </pre>
+
+We want this device to connect to the "Lede-Intern" network:
+</pre>
+root@OpenWrt:~# uci set wireless.@wifi-iface[0].ssid="Lede-Intern"
+</pre>
