@@ -105,3 +105,25 @@ We want MS CHAP v2 authentication:
 <pre>
 root@OpenWrt:~# uci set wireless.@wifi-iface[0].auth=MSCHAPV2
 </pre>
+
+We need to copy the CA certificate:
+<pre>
+user@workstation:/tmp$ scp wlan2008r2-ca.cer root@192.168.1.1:~/
+root@192.168.1.1's password: 
+wlan2008r2-ca.cer                                                                                                   100%  894    62.0KB/s   00:00 
+</pre>
+
+...and configure it:
+<pre>
+root@OpenWrt:~# uci set wireless.@wifi-iface[0].ca_cert="/root/wlan2008r2-ca.cer"
+</pre>
+
+Let's configure our user name:
+<pre>
+root@OpenWrt:~# uci set wireless.@wifi-iface[0].identity="leerkracht"
+</pre>
+
+Let's configure our password:
+<pre>
+root@OpenWrt:~# uci set wireless.@wifi-iface[0].password="hahanottellingyouthisone"
+</pre>
