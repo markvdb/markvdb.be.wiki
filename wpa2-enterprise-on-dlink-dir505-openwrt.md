@@ -100,3 +100,8 @@ We want secure EAP connection:
 <pre>
 root@OpenWrt:~# uci set wireless.@wifi-iface[0].eap_type=peap
 </pre>
+
+We want MS CHAP v2 authentication:
+<pre>
+root@OpenWrt:~# uci set wireless.@wifi-iface[0].auth=MSCHAPV2
+</pre>
