@@ -1,0 +1,56 @@
+I'm assuming openwrt already flashed to the device. Default ip configuration is 192.168.1.1, static, on the first ethernet device. Let's connect to it.
+<pre>
+root@workstation:~# systemctl stop network-manager
+root@workstation:~# ifconfig eth0 192.168.1.2
+root@workstation:~# exit
+user@workstation:~$ ssh root@192.168.1.1
+root@OpenWrt:~#
+</pre>
+
+Now we are inside the openwrt flashed device, but the wireless is still off.
+<pre>
+root@OpenWrt:~# ifconfig
+br-lan    Link encap:Ethernet  HWaddr C0:A0:BB:F0:F6:E3  
+          inet addr:192.168.1.1  Bcast:192.168.1.255  Mask:255.255.255.0
+          inet6 addr: fd02:4225:3ca0::1/60 Scope:Global
+          inet6 addr: fe80::c2a0:bbff:fef0:f6e3/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:497 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:332 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:51793 (50.5 KiB)  TX bytes:45416 (44.3 KiB)
+
+eth1      Link encap:Ethernet  HWaddr C0:A0:BB:F0:F6:E3  
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:610 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:306 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:75053 (73.2 KiB)  TX bytes:42060 (41.0 KiB)
+          Interrupt:4 
+
+lo        Link encap:Local Loopback  
+          inet addr:127.0.0.1  Mask:255.0.0.0
+          inet6 addr: ::1/128 Scope:Host
+          UP LOOPBACK RUNNING  MTU:65536  Metric:1
+          RX packets:1057 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:1057 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:72040 (70.3 KiB)  TX bytes:72040 (70.3 KiB)
+</pre>
+
+So let's enable wireless:
+<pre>
+uci set wireless.@wifi-device[0].disabled=0; uci commit wireless; wifi
+</pre>
+
+Now we have the wireless adapter available. Note I'm leaving out the br-lan, eth1 and lo devices here for brevity.:
+<pre>
+wlan0     Link encap:Ethernet  HWaddr C0:A0:BB:F0:F6:E2  
+          inet6 addr: fe80::c2a0:bbff:fef0:f6e2/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:20 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:2689 (2.6 KiB)
+</pre>
+
