@@ -137,3 +137,27 @@ Let's see what happens:
 <pre>
 root@OpenWrt:~# wifi
 </pre>
+
+This makes for the following config in /etc/config/wireless:
+<pre>
+
+config wifi-device 'radio0'
+        option type 'mac80211'
+        option channel '11'
+        option hwmode '11g'
+        option path 'platform/ar933x_wmac'
+        option htmode 'HT20'
+        option disabled '0'
+
+config wifi-iface
+        option device 'radio0'
+        option network 'lan'
+        option ssid 'Lede-Intern'
+        option encryption 'wpa2'
+        option mode 'sta'
+        option eap_type 'peap'
+        option auth 'MSCHAPV2'
+        option ca_cert '/root/wlan2008r2-ca.cer'
+        option identity 'leerkracht'
+        option password 'hahanottellingyouthisone'
+</pre>
