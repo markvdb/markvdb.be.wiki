@@ -70,11 +70,16 @@ Collected errors:
  * opkg_install_cmd: Cannot install package wpa-supplicant.
 </pre>
 
-Ah, we need to remove the wpad-mini package first:
+Ah, we needed to remove the wpad-mini package first, then install wpa-supplicant:
 <pre>
 root@OpenWrt:~# opkg remove wpad-mini
 Removing package wpad-mini from root...
 root@OpenWrt:~# opkg install wpa-supplicant_2015-03-25-1_ar71xx.ipk 
 Installing wpa-supplicant (2015-03-25-1) to root...
 Configuring wpa-supplicant.
+</pre>
+
+Now let's configure the wireless network.
+<pre>
+root@OpenWrt:~# uci set wireless.@wifi-iface[0].encryption=wpa2
 </pre>
