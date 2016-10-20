@@ -18,7 +18,7 @@ network={
 Now let's bring the wireless interface up:
 <pre>service networking restart</pre>
 
-In ´´´/etc/network/interfaces´´´, modify the line reading ´´´auto lo´´´ to say ´´´auto lo wlan0´´´. This will make the wireless lan come up on boot.
+In '''/etc/network/interfaces''', modify the line reading '''auto lo''' to say '''auto lo wlan0'''. This will make the wireless lan come up on boot.
 
 Reboot and check.
 <pre>/sbin/ifconfig</pre>
