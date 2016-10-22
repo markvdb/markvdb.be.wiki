@@ -62,7 +62,10 @@ http://nautil.us - science magazine
 * Krishna, Barona iela near crossing with Ģertrūdes iela (also has a small veggie shop) 
 
 ### News
-* news in English: http://bnn-news.com http://baltictimes.com
+* news in English:
+  * http://bnn-news.com
+  * http://baltictimes.com
+  * http://www.baltic-course.com
 * daily news in Latvian: http://diena.lv (low quality, like almost all media in .lv)
 * sewer "press" in Latvian: Kas Jauns, delfi, tvnet
 * weekly news in Latvian: http://ir.lv (high quality and research journalism)
