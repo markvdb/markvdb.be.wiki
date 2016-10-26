@@ -1,0 +1,54 @@
+# Wpa2 enterprise client configuration
+
+Let's set the wpa_supplicant configuration in ´´´/etc/wpa_supplicant/wpa_supplicant.conf´´´:
+<pre>
+country=BE
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+network={
+	scan_ssid=1
+	ssid="Lede-Intern"
+	identity="leerkracht"
+	password="hahanottellingyoureplacethiswithyourown"
+	key_mgmt=WPA-EAP
+	phase2="MSCHAPV2"
+	eap=PEAP
+	proto=RSN
+}
+</pre>
+
+(Note that using certificates is best practice from a security point of view. Feel free to ignore that at your own peril.) 
+
+Now let's bring the wireless interface up:
+<pre>service networking restart</pre>
+
+In '''/etc/network/interfaces''', modify the line reading '''auto lo''' to say '''auto lo wlan0'''. This will make the wireless lan come up on boot.
+
+Reboot and check.
+<pre>/sbin/ifconfig</pre>
+
+# Ip forwarding
+We need to enable ip forwarding at the kernel level.
+<pre>
+root@raspberry:~# echo 'net.ipv4.ip_forward=1' > /etc/sysctl.conf
+</pre>
+
+Ip forwarding is now active on the next boot. To avoid having to reboot:
+<pre>
+root@raspberry:~# service procps restart
+</pre>
+
+# Enable masquerading
+On IPv4, you will probably only get one IP-address from your ISP. All your clients share this one address when interacting with systems on the internet. Masquerading takes care of everything to handle this sharing of an IP-address. Here's how we tell iptables when to apply masquerading:
+<pre>
+root@raspberry:~# iptables -t nat -A POSTROUTING -s 192.168.2.0/24 ! -d 192.168.2.0/24 -j MASQUERADE
+</pre>
+
+We want the pi to use these iptables rules every time it boots. Let's first save this:
+
+<pre>
+root@raspberry:~# iptables-save > /etc/network/iptables
+</pre>
+
+Now we can add a line to '''/etc/network/interfaces''' so these rules will be set on every boot:
+<pre>pre-up iptables-restore < /etc/network/iptables</pre>
