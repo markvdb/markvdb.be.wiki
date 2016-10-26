@@ -90,3 +90,27 @@ root@raspberry:~# iptables-save > /etc/network/iptables
 
 Now we can add a line to '''/etc/network/interfaces''' so these rules will be set on every boot:
 <pre>pre-up iptables-restore < /etc/network/iptables</pre>
+
+# DHCP server
+Let's install a dhcp server:
+<pre>root@raspberry:~# apt-get install isc-dhcp-server</pre>
+
+Our dhcp server config goes into /etc/dhcp/dhcpd.conf:
+<pre>
+ddns-update-style none;
+option domain-name "lede.be";
+option domain-name-servers 8.8.8.8, 8.8.4.4;
+default-lease-time 600;
+max-lease-time 7200;
+authoritative;
+log-facility local7;
+
+subnet 192.168.2.0 netmask 255.255.255.0 {
+  range 192.168.2.101 192.168.2.254;
+  option subnet-mask 255.255.255.0;
+  option broadcast-address 192.168.2.255;
+  option routers 192.168.2.100;
+}
+Fairly standard. Note that:
+* We use the google public dns servers as the dns servers to share with our dhcp clients.
+* We use eth0 as our router address.
