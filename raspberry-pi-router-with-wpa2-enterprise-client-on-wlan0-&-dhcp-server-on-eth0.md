@@ -1,10 +1,15 @@
+Executive summary: We want web access on some device. It has an ethernet port, and it expects a dhcp lease. No wired network nearby, but there is a wpa2 enterprise wireless network available. Here's a raspberry pi 3. Make it work. 
+
+# Flash raspbian
+The latest stable version of raspbian seems to be 8.0. Flashing is out of scope for this one.
+
 # General network interfaces config
 We have three important ip addresses:
  * eth0 has 192.168.2.100
  * wlan0 in our case gets a dhcp lease, so no static ip. It gets configured using wpa_supplicant. More on that later.
  * Our internet gateway is reachable through wlan0. It has 192.168.178.1 as its IP address.
 
-Here's how '''/etc/network/interfaces''' looks:
+Here's how `/etc/network/interfaces` looks:
 
 <pre>
 # interfaces(5) file used by ifup(8) and ifdown(8)
@@ -38,7 +43,7 @@ pre-up iptables-restore < /etc/network/iptables
 
 # Wpa2 enterprise client configuration
 
-Let's set the wpa_supplicant configuration in ´´´/etc/wpa_supplicant/wpa_supplicant.conf´´´:
+Let's set the wpa_supplicant configuration in `/etc/wpa_supplicant/wpa_supplicant.conf`:
 <pre>
 country=BE
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
@@ -60,7 +65,7 @@ network={
 Now let's bring the wireless interface up:
 <pre>service networking restart</pre>
 
-In '''/etc/network/interfaces''', modify the line reading '''auto lo''' to say '''auto lo wlan0'''. This will make the wireless lan come up on boot.
+In `/etc/network/interfaces`, modify the line reading `auto lo` to say `auto lo wlan0`. This will make the wireless lan come up on boot.
 
 Reboot and check.
 <pre>/sbin/ifconfig</pre>
@@ -88,7 +93,7 @@ We want the pi to use these iptables rules every time it boots. Let's first save
 root@raspberry:~# iptables-save > /etc/network/iptables
 </pre>
 
-Now we can add a line to '''/etc/network/interfaces''' so these rules will be set on every boot:
+Now we can add a line to `/etc/network/interfaces` so these rules will be set on every boot:
 <pre>pre-up iptables-restore < /etc/network/iptables</pre>
 
 # DHCP server
@@ -115,3 +120,8 @@ subnet 192.168.2.0 netmask 255.255.255.0 {
 Fairly standard, really. Note that:
 * We use the google public dns servers as the dns servers to share with our dhcp clients.
 * We use eth0 as our router address.
+
+We need to restart the dhcp server service now:
+<pre>root@raspberry:~# service isc-dhcp-server restart</pre>
+
+That's it. You should have a working internet connection now.
