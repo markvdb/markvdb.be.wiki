@@ -111,6 +111,7 @@ subnet 192.168.2.0 netmask 255.255.255.0 {
   option broadcast-address 192.168.2.255;
   option routers 192.168.2.100;
 }
-Fairly standard. Note that:
+</pre>
+Fairly standard, really. Note that:
 * We use the google public dns servers as the dns servers to share with our dhcp clients.
 * We use eth0 as our router address.
