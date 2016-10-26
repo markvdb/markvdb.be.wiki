@@ -1,3 +1,41 @@
+# General network interfaces config
+We have three important ip addresses:
+ * eth0 has 192.168.2.100
+ * wlan0 in our case gets a dhcp lease, so no static ip. It gets configured using wpa_supplicant. More on that later.
+ * Our internet gateway is reachable through wlan0. It has 192.168.178.1 as its IP address.
+
+Here's how '''/etc/network/interfaces''' looks:
+
+<pre>
+# interfaces(5) file used by ifup(8) and ifdown(8)
+
+# Please note that this file is written to be used with dhcpcd
+# For static IP, consult /etc/dhcpcd.conf and 'man dhcpcd.conf'
+
+# Include files from /etc/network/interfaces.d:
+source-directory /etc/network/interfaces.d
+
+auto lo wlan0 
+iface lo inet loopback
+
+iface eth0 inet manual
+
+iface eth0 inet static
+  metric 1
+  address 192.168.2.100
+  netmask 255.255.255.0
+  broadcast 192.168.2.255
+  gateway 192.168.178.1
+
+allow-hotplug eth0 wlan0
+
+iface wlan0 inet manual
+    metric 0
+    wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+
+pre-up iptables-restore < /etc/network/iptables
+</pre>
+
 # Wpa2 enterprise client configuration
 
 Let's set the wpa_supplicant configuration in ´´´/etc/wpa_supplicant/wpa_supplicant.conf´´´:
