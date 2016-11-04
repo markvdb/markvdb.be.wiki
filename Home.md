@@ -5,6 +5,7 @@
 
 ## Read this
 * https://en.wikipedia.org/wiki/Bohumil_Hrabal
+* https://en.wikipedia.org/wiki/The_Bathhouse
 
 ## Philosophy
 * https://en.wikipedia.org/wiki/John_Rawls#The_Original_Position - John Rawls, the original position 
