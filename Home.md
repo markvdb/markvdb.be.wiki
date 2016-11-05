@@ -71,6 +71,7 @@ http://nautil.us - science magazine
 * sewer "press" in Latvian: Kas Jauns, delfi, tvnet
 * weekly news in Latvian: http://ir.lv (high quality and research journalism)
 * research journalism: http://rebaltica.lv
+* unclear how to classify, but looks like they did(?) good work: http://www.pietiek.com
  
 ### Other
 * http://www.valoda.lv/Papildus_Materiali/eapmaciba2/00/01.htm
