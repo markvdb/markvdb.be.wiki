@@ -7,3 +7,5 @@
 <pre>rsync --partial --progress --rsh=ssh local_file remote_server:/remote/dir</pre>
 * List of nicknames in an irc channel:
 <pre>/names</pre>
+* Autossh reverse ssh explained really well:
+https://raymii.org/s/tutorials/Autossh_persistent_tunnels.html
