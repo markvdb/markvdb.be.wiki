@@ -72,6 +72,9 @@ http://nautil.us - science magazine
 * weekly news in Latvian: http://ir.lv (high quality and research journalism)
 * research journalism: http://rebaltica.lv
 * unclear how to classify, but looks like they did(?) good work: http://www.pietiek.com
+
+### Citizenship
+* http://www.baltic-course.com/eng/direct_speech/?doc=125607
  
 ### Other
 * http://www.valoda.lv/Papildus_Materiali/eapmaciba2/00/01.htm
