@@ -4,7 +4,7 @@ Aanmelden op de server:
 Veranderen naar de speeltuin-map:
 <pre>cd speel...TAB</pre>
 
-De inleiding volgen op https://docs.djangoproject.com/en/1.10/intro/tutorial01/ .
+De inleiding volgen op https://docs.djangoproject.com/en/1.8/intro/tutorial01/ .
 
 <pre>django-admin startproject speeltuin</pre>
 
