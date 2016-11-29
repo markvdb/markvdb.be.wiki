@@ -10,6 +10,6 @@ De inleiding volgen op https://docs.djangoproject.com/en/1.10/intro/tutorial01/ 
 
 <pre>cd speeltuin</pre>
 
-<pre>python manage.py runserver 10.1.0.128:9000</pre>
+<pre>python manage.py runserver 0.0.0.0:9000</pre>
 
 Nu controleren in de browser of alles werkt. Browser openen en `computerklas.be:9000` in het adresveld invullen.
