@@ -1,6 +1,6 @@
 Lokaal op uw mac het bestandssysteem van de server op afstand aankoppelen. In de terminal:
 
-<pre>sshfs computerklas.be:/home/jan/ /Users/jan/Desktop/server/ -o defer_permisions -o volname=Server</pre>
+<pre>sshfs computerklas.be:/home/jan/ /Users/jan/Desktop/server/ -o defer_permissions -o volname=Server</pre>
 
 Aanmelden op de server:
 <pre>ssh jan@computerklas.be</pre>
