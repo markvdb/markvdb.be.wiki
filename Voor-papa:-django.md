@@ -1,3 +1,7 @@
+Het bestandssysteem van de server op afstand aankoppelen:
+
+<pre>sshfs computerklas.be:/home/jan/ /Users/jan/Desktop/server/ -o defer_permisions -o volname=Server</pre>
+
 Aanmelden op de server:
 <pre>ssh jan@computerklas.be</pre>
 
@@ -6,9 +10,15 @@ Veranderen naar de speeltuin-map:
 
 De inleiding volgen op https://docs.djangoproject.com/en/1.8/intro/tutorial01/ .
 
+Enkel als er nog geen django-project is(!), een nieuw django-project aanmaken:
+
 <pre>django-admin startproject speeltuin</pre>
 
+In de projectmap stappen:
+
 <pre>cd speeltuin</pre>
+
+De django-ontwikkelserver starten:
 
 <pre>python manage.py runserver 0.0.0.0:9000</pre>
 
