@@ -5,8 +5,11 @@ Lokaal op uw mac het bestandssysteem van de server op afstand aankoppelen. In de
 Aanmelden op de server:
 <pre>ssh jan@computerklas.be</pre>
 
-Veranderen naar de speeltuin-map:
-<pre>cd speel...TAB</pre>
+Kijken welke mappen er zijn:
+<pre>ls</pre>
+
+Veranderen naar de map speeltuin.computerklas.be:
+<pre>cd speel...<TAB></pre>
 
 De inleiding volgen op https://docs.djangoproject.com/en/1.8/intro/tutorial01/ .
 
