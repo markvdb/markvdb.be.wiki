@@ -21,6 +21,11 @@ In de projectmap stappen:
 
 <pre>cd speeltuin</pre>
 
+De instellingen wat soepeler zetten. speeltuin/speeltuin/settings.py veranderen van:
+<pre>ALLOWED_HOSTS = []</pre> naar:
+
+<pre>ALLOWED_HOSTS = ['*.computerklas.be']</pre>
+
 De django-ontwikkelserver starten:
 
 <pre>python manage.py runserver 0.0.0.0:9000</pre>
