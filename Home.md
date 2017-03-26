@@ -47,6 +47,9 @@ http://nautil.us - science magazine
 * http://en.wikipedia.org/wiki/Status_quo_bias
 * http://blog.bufferapp.com/10-scientifically-proven-ways-to-make-yourself-happier
 
+## Sociology
+* https://hbr.org/2016/12/research-how-subtle-class-cues-can-backfire-on-your-resume
+
 ## [Housing experiments](Housing)
 
 ## [[Media]]
