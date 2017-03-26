@@ -49,6 +49,7 @@ http://nautil.us - science magazine
 
 ## Sociology
 * https://hbr.org/2016/12/research-how-subtle-class-cues-can-backfire-on-your-resume
+* https://slatestarcodex.com/2014/09/30/i-can-tolerate-anything-except-the-outgroup/
 
 ## [Housing experiments](Housing)
 
