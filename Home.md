@@ -36,6 +36,7 @@ http://nautil.us - science magazine
 * https://www.flexport.com
 
 ### FI
+* https://www.bogleheads.org/wiki/Investing_from_Belgium
 * https://www.reddit.com/r/financialindependence/
 
 ## Maker economy & design
