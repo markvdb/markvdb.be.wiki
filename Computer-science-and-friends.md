@@ -24,3 +24,6 @@ man() {
 			man "$@"
 }
 </pre>
+* full page screenshot in Firefox:
+  * press Shift-F2 (opens GCLI)
+  * screenshot filename.png --fullpage
