@@ -24,6 +24,7 @@
 * https://en.wikipedia.org/wiki/I-joist
 
 ## Straw
+* http://www.envisioneer.net/media/index.php?/category/36 - site _looks_ very flying club, but contents surprisingly down to earth 
 * wrapping an existing structure: http://thewoodlouse.blogspot.co.uk/2015/02/how-to-wrap-house-in-strawbales.html
 * straw panels: stramentech, stramit
 * http://ecococon.lt
