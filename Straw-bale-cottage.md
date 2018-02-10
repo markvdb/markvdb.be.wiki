@@ -59,5 +59,8 @@
 <pre>
 * * * * *
 *       *
+*       *
 * * * * *
 </pre>
+* distance between pile centers long side= 10.5/4=2625mm
+* distance between pile centers short side= 5.5/3=1833mm
