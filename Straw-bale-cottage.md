@@ -23,12 +23,13 @@
 
 ## House weight scenario 1
 ###  two-storey 5x10m straw bale house:
- * weight: 41.3 ton (excludes foundations)
- * imposed loads: 21 ton (roof, ceiling and floors)
-  * does not include Latvian snow loads, rough safe calculation: 1 ton/ 10m²
- * TOTAL: 62.3 ton
- * foundation length: ~30m
- * average foundation load: ~2 ton/m
+* weight: 41.3 ton (excludes foundations)
+* imposed loads: 21 ton (roof, ceiling and floors)
+ * does not include Latvian snow loads, rough safe calculation: 1 ton/ 10m²
+* TOTAL: 62.3 ton
+* foundation length: ~30m
+* average foundation load: ~2 ton/m
+* source: Building with straw bales, Barbara Jones, ISBN 9780857842282
 
 ### Number of tires needed
 * clay: 62.3/2.5= 24.92 tires (30/24 = every 1.25m)
