@@ -30,7 +30,7 @@
 * .3136m² surface * .205m height =.0642 m³ per tire
 * .5m² gravel bed per tire pile * .1 height = .05 m³ per tire pile
 
-## A conservative house weight scenario
+## A conservative foundations scenario
 ###  two-storey 5x10m straw bale house:
 * weight: 41.3 ton (excludes foundations)
 * imposed loads: 21 ton (roof, ceiling and floors)
@@ -39,7 +39,7 @@
 * foundation length: ~32m
 * average foundation load: ~2 ton/m
 * source: Building with straw bales, Barbara Jones, ISBN 9780857842282
-
+* note: we're actually planning a single story here, with an onduline roof, so a _lot_ lighter!!!
 
 ### tires needed
 * clay: 62.3/2.5= 24.92 ~=25 tire piles (32/24 = every 1.33m) => 175 tires + 12.5 m³ gravel
