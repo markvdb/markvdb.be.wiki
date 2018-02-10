@@ -26,6 +26,10 @@
 * 205mm height per tire+ expansion by 20-30mm vertically after filling
 * pea gravel bed (100mm)+ 7 tires (1452.5mm) ~= 1552.5mm ~= 15 cm above ground
 
+## Gravel needed per tire
+* .3136m² surface * .205m height =.0642 m³ per tire
+* .5m² gravel bed per tire pile * .1 height = .05 m³ per tire pile
+
 ## A conservative house weight scenario
 ###  two-storey 5x10m straw bale house:
 * weight: 41.3 ton (excludes foundations)
@@ -38,6 +42,6 @@
 
 
 ### tires needed
-* clay: 62.3/2.5= 24.92 ~=25 tire piles (32/24 = every 1.33m) => 175 tires
-* sand: 62.3/3.3= 18.87 ~=19 tire piles (32/18 = every 1.77m) => 133 tires
-* sandy gravel/gravel (good bearing soil) 12.46 ~=13 tire piles (32/12= every 2.66m) => 91 tires
+* clay: 62.3/2.5= 24.92 ~=25 tire piles (32/24 = every 1.33m) => 175 tires + 12.5 m³ gravel
+* sand: 62.3/3.3= 18.87 ~=19 tire piles (32/18 = every 1.77m) => 133 tires + 9.5m³ gravel
+* sandy gravel/gravel (good bearing soil) 12.46 ~=13 tire piles (32/12= every 2.66m) => 91 tires + 6.5 m³ pea gravel
