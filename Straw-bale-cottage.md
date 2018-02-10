@@ -45,3 +45,19 @@
 * clay: 62.3/2.5= 24.92 ~=25 tire piles (32/24 = every 1.33m) => 175 tires + 12.5 m³ gravel
 * sand: 62.3/3.3= 18.87 ~=19 tire piles (32/18 = every 1.77m) => 133 tires + 9.5m³ gravel
 * sandy gravel/gravel (good bearing soil) 12.46 ~=13 tire piles (32/12= every 2.66m) => 91 tires + 6.5 m³ pea gravel
+
+* but! we have a rectangular house, and we need to spread the foundation load evenly, so we need even numbers of tire piles!
+* clay: 26 tire piles => 182 tires + 13 m³ gravel
+* sand: 20 tire piles => 140 tires + 10m³ gravel
+* sandy gravel/gravel 14 tire piles => 98 tires + 7 m³ pea gravel
+
+### tire spacing
+* inside dimensions ~= 5*10m
+* plastered bale ~=0.5m
+* center length of foundations: 10.5m long side, 5.5m short side
+* 14 piles, divided as below
+<pre>
+* * * * *
+*       *
+* * * * *
+</pre>
