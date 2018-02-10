@@ -21,17 +21,23 @@
 * sediment rock: 6.6 ton
 * crystalline rock: 20 ton
 
-## House weight scenario 1
+## Number of tires needed per pile
+* Latvian foundation depth recommendation: 1.2 or 1.4m, depending on subsoil & area
+* 205mm height per tire+ expansion by 20-30mm vertically after filling
+* pea gravel bed (100mm)+ 7 tires (1452.5mm) ~= 1552.5mm ~= 15 cm above ground
+
+## A conservative house weight scenario
 ###  two-storey 5x10m straw bale house:
 * weight: 41.3 ton (excludes foundations)
 * imposed loads: 21 ton (roof, ceiling and floors)
  * does not include Latvian snow loads, rough safe calculation: 1 ton/ 10m²
 * TOTAL: 62.3 ton
-* foundation length: ~30m
+* foundation length: ~32m
 * average foundation load: ~2 ton/m
 * source: Building with straw bales, Barbara Jones, ISBN 9780857842282
 
-### Number of tires needed
-* clay: 62.3/2.5= 24.92 tires (30/24 = every 1.25m)
-* sand: 62.3/3.3= 18.87 tires (30/18 = every 1.66m)
-* sandy gravel/gravel (good bearing soil): 12.46 tires (30/12= every 2.5m)
+
+### tires needed
+* clay: 62.3/2.5= 24.92 ~=25 tire piles (32/24 = every 1.33m) => 175 tires
+* sand: 62.3/3.3= 18.87 ~=19 tire piles (32/18 = every 1.77m) => 133 tires
+* sandy gravel/gravel (good bearing soil) 12.46 ~=13 tire piles (32/12= every 2.66m) => 91 tires
