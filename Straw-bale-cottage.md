@@ -7,6 +7,7 @@
 * ~15 ton/m² sandy gravel/gravel
 * ~20 ton/m² sediment rock
 * ~60 ton/m² crystalline rock
+
 (source: conversion to SI units of https://web.archive.org/web/20170517084856/http://www.helicalpileworld.com/How%20Many%20Piers.pdf)
 
 ## Tire properties
