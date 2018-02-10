@@ -34,4 +34,4 @@
 ### Number of tires needed
 * clay: 62.3/2.5= 24.92 tires (30/24 = every 1.25m)
 * sand: 62.3/3.3= 18.87 tires (30/18 = every 1.66m)
-* sandy gravel/gravel (good bearing soil): 12.46 tires (every 2.5m)
+* sandy gravel/gravel (good bearing soil): 12.46 tires (30/12= every 2.5m)
