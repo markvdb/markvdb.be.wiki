@@ -66,8 +66,10 @@
 * distance between pile centers short side= 5.5/3=1833mm
 
 ## Straw bales
-For producing custom low profile bales on site, http://thelaststraw.org/manual-bale-press/ or similar might come in handy.
+For producing custom low profile bales on site, / or similar might come in handy.
 
-http://www.naturalbuildingblog.com/manual-straw-bale-press/
-http://web.archive.org/web/20160406221718/http://essmextension.tamu.edu/pinestraw/baling.html
-http://essmextension.tamu.edu:80/pinestraw/pdfs/Pinestraw805-113.pdf
+* http://thelaststraw.org/manual-bale-press
+* http://www.naturalbuildingblog.com/manual-straw-bale-press/
+* http://web.archive.org/web/20160406221718/
+* http://essmextension.tamu.edu/pinestraw/baling.html
+* http://essmextension.tamu.edu:80/pinestraw/pdfs/Pinestraw805-113.pdf
