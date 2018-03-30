@@ -69,3 +69,5 @@
 For producing custom low profile bales on site, http://thelaststraw.org/manual-bale-press/ or similar might come in handy.
 
 http://www.naturalbuildingblog.com/manual-straw-bale-press/
+http://web.archive.org/web/20160406221718/http://essmextension.tamu.edu/pinestraw/baling.html
+http://essmextension.tamu.edu:80/pinestraw/pdfs/Pinestraw805-113.pdf
