@@ -64,3 +64,8 @@
 </pre>
 * distance between pile centers long side= 10.5/4=2625mm
 * distance between pile centers short side= 5.5/3=1833mm
+
+## Straw bales
+For producing custom low profile bales on site, http://thelaststraw.org/manual-bale-press/ or similar might come in handy.
+
+http://www.naturalbuildingblog.com/manual-straw-bale-press/
