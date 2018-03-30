@@ -73,3 +73,4 @@ For producing custom low profile bales on site, / or similar might come in handy
 * http://web.archive.org/web/20160406221718/
 * http://essmextension.tamu.edu/pinestraw/baling.html
 * http://essmextension.tamu.edu:80/pinestraw/pdfs/Pinestraw805-113.pdf
+* http://www.appropedia.org/A_Hand_Powered_Hay_and_Leaf_Baler
