@@ -78,3 +78,4 @@ For producing custom low profile bales on site, / or similar might come in handy
 * http://web.archive.org/web/20140402153217/http://www.cd3wd.com/cd3wd_40/JF/JF_OTHER/SMALL/A%20simple%20backwoods%20hay%20baler%202%20by%20Rev.%20J.D.pdf
 * http://web.archive.org/web/20100331232600/http://www.paksbab.org/imgs/CompMould_Jack_11_19_08.pdf
 * http://s220.photobucket.com/user/wrfarley/library/Mini%20baler?sort=3&page=1
+* low tech manual baler
