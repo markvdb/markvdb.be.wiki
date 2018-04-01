@@ -81,3 +81,4 @@ For producing custom low profile bales on site, / or similar might come in handy
 * low tech manual baler
 * http://www.tillersinternational.org/s/Themi-Tillers-Manual-Hay-Baler.pdf
 * http://www.tillersinternational.org/s/Themi-Tillers-Manual-Hay-Baler-Plans.pdf
+* manual baler with hydraulic farm jack delivers better quality: https://www.youtube.com/watch?v=-4wvCcqDRNM
