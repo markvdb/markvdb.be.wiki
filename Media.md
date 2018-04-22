@@ -32,6 +32,7 @@
 * 12 http://en.wikipedia.org/wiki/12_%282007_film%29
 * http://www.openculture.com/2010/07/tarkovksy.html
 * Lotte Reiniger, Die Geschichte des Prinzen Achmed, http://www.dailymotion.com/video/x2kooh2
+* Solaris, https://en.wikipedia.org/wiki/Solaris_%281972_film%29
 
 # Series
 * Vetkoekpaleis
