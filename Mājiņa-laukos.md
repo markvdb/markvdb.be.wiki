@@ -1,0 +1,6 @@
+- jaunbūves skices pieejami: https://imgur.com/icyr7Xn
+- tērzēšanas app: https://play.google.com/store/apps/details?id=im.vector.app
+  - taisīt kontu "free" ar matrix.org (standarta izvēle)
+  - ļoti labi saglabāt lietotvārdu un paroli!
+  - looksaus@matrix.org = Markam lietotvārds
+  - https://riot.im/app/#/room/#palmaskandava:matrix.org = istaba/room vārds kur arī Ieva un varbūt nākotnē citi lietotāji
